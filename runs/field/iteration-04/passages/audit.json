@@ -1,0 +1,3995 @@
+{
+  "input": "c31e5b165ac850b4c2e296bb7dcbc7d16a4b68d4018ed8d570dc2f5e5fe59b58",
+  "code": "e048c7a144fb5fa3941247cbdc7fc3ff6463ea830bbf0cffbab164b4ef17aee9",
+  "scenes": {
+    "junction": {
+      "reference": {
+        "-80": [
+          {
+            "id": 70,
+            "frame": 43,
+            "direction": -1,
+            "location": 0.59863
+          },
+          {
+            "id": 67,
+            "frame": 56,
+            "direction": -1,
+            "location": 0.6929
+          },
+          {
+            "id": 66,
+            "frame": 64,
+            "direction": -1,
+            "location": 0.53986
+          },
+          {
+            "id": 65,
+            "frame": 82,
+            "direction": -1,
+            "location": 0.58045
+          },
+          {
+            "id": 35,
+            "frame": 110,
+            "direction": -1,
+            "location": 0.48407
+          }
+        ],
+        "-40": [
+          {
+            "id": 66,
+            "frame": 9,
+            "direction": -1,
+            "location": 0.46779
+          },
+          {
+            "id": 65,
+            "frame": 21,
+            "direction": -1,
+            "location": 0.62487
+          },
+          {
+            "id": 35,
+            "frame": 60,
+            "direction": -1,
+            "location": 0.51786
+          }
+        ],
+        "0": [],
+        "40": [],
+        "80": []
+      },
+      "unique_pedestrians": 5,
+      "source_tracks": 54,
+      "pedestrian_boxes": 8458,
+      "no_detection_match": 3061,
+      "methods": {
+        "current": {
+          "matched_boxes": 4711,
+          "missed_with_candidate": 686,
+          "pedestrian_switches": 189,
+          "counts": {
+            "any_person": {
+              "total": {
+                "tp": 6,
+                "missed": 2,
+                "extra": 17,
+                "reference": 8,
+                "precision": 0.26087,
+                "recall": 0.75
+              },
+              "lines": {
+                "-80": {
+                  "tp": 4,
+                  "missed": 1,
+                  "extra": 6,
+                  "reference": 5,
+                  "precision": 0.4,
+                  "recall": 0.8,
+                  "paired": [
+                    [
+                      1,
+                      4
+                    ],
+                    [
+                      2,
+                      5
+                    ],
+                    [
+                      3,
+                      6
+                    ],
+                    [
+                      4,
+                      8
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 24,
+                      "frame": 10,
+                      "direction": -1,
+                      "location": 0.05128
+                    },
+                    {
+                      "id": 43,
+                      "frame": 19,
+                      "direction": -1,
+                      "location": 0.08553
+                    },
+                    {
+                      "id": 45,
+                      "frame": 38,
+                      "direction": -1,
+                      "location": 0.08647
+                    },
+                    {
+                      "id": 46,
+                      "frame": 43,
+                      "direction": -1,
+                      "location": 0.51418
+                    },
+                    {
+                      "id": 59,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.7796
+                    },
+                    {
+                      "id": 65,
+                      "frame": 64,
+                      "direction": -1,
+                      "location": 0.55395
+                    },
+                    {
+                      "id": 29,
+                      "frame": 81,
+                      "direction": -1,
+                      "location": 0.53423
+                    },
+                    {
+                      "id": 101,
+                      "frame": 87,
+                      "direction": -1,
+                      "location": 0.05733
+                    },
+                    {
+                      "id": 23,
+                      "frame": 109,
+                      "direction": -1,
+                      "location": 0.49393
+                    },
+                    {
+                      "id": 104,
+                      "frame": 122,
+                      "direction": -1,
+                      "location": 0.10367
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 2,
+                  "missed": 1,
+                  "extra": 5,
+                  "reference": 3,
+                  "precision": 0.285714,
+                  "recall": 0.666667,
+                  "paired": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 23,
+                      "frame": 6,
+                      "direction": 1,
+                      "location": 0.45707
+                    },
+                    {
+                      "id": 29,
+                      "frame": 20,
+                      "direction": -1,
+                      "location": 0.59567
+                    },
+                    {
+                      "id": 65,
+                      "frame": 35,
+                      "direction": -1,
+                      "location": 0.30368
+                    },
+                    {
+                      "id": 5,
+                      "frame": 52,
+                      "direction": -1,
+                      "location": 0.15322
+                    },
+                    {
+                      "id": 23,
+                      "frame": 58,
+                      "direction": -1,
+                      "location": 0.52149
+                    },
+                    {
+                      "id": 104,
+                      "frame": 94,
+                      "direction": -1,
+                      "location": 0.08331
+                    },
+                    {
+                      "id": 121,
+                      "frame": 135,
+                      "direction": -1,
+                      "location": 0.05387
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 2,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 5,
+                      "frame": 21,
+                      "direction": -1,
+                      "location": 0.14683
+                    },
+                    {
+                      "id": 121,
+                      "frame": 118,
+                      "direction": -1,
+                      "location": 0.02776
+                    }
+                  ]
+                },
+                "40": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 3,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 53,
+                      "frame": 17,
+                      "direction": -1,
+                      "location": 0.1521
+                    },
+                    {
+                      "id": 55,
+                      "frame": 40,
+                      "direction": -1,
+                      "location": 0.13869
+                    },
+                    {
+                      "id": 86,
+                      "frame": 74,
+                      "direction": 1,
+                      "location": 0.36827
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 1,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 12,
+                      "frame": 36,
+                      "direction": 1,
+                      "location": 0.96136
+                    }
+                  ]
+                }
+              }
+            },
+            "geometry": {
+              "total": {
+                "tp": 6,
+                "missed": 2,
+                "extra": 3,
+                "reference": 8,
+                "precision": 0.666667,
+                "recall": 0.75
+              },
+              "lines": {
+                "-80": {
+                  "tp": 4,
+                  "missed": 1,
+                  "extra": 1,
+                  "reference": 5,
+                  "precision": 0.8,
+                  "recall": 0.8,
+                  "paired": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 46,
+                      "frame": 43,
+                      "direction": -1,
+                      "location": 0.51418
+                    },
+                    {
+                      "id": 59,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.7796
+                    },
+                    {
+                      "id": 65,
+                      "frame": 64,
+                      "direction": -1,
+                      "location": 0.55395
+                    },
+                    {
+                      "id": 29,
+                      "frame": 81,
+                      "direction": -1,
+                      "location": 0.53423
+                    },
+                    {
+                      "id": 23,
+                      "frame": 109,
+                      "direction": -1,
+                      "location": 0.49393
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 2,
+                  "missed": 1,
+                  "extra": 1,
+                  "reference": 3,
+                  "precision": 0.666667,
+                  "recall": 0.666667,
+                  "paired": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 23,
+                      "frame": 6,
+                      "direction": 1,
+                      "location": 0.45707
+                    },
+                    {
+                      "id": 29,
+                      "frame": 20,
+                      "direction": -1,
+                      "location": 0.59567
+                    },
+                    {
+                      "id": 23,
+                      "frame": 58,
+                      "direction": -1,
+                      "location": 0.52149
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 1,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 5,
+                      "frame": 21,
+                      "direction": -1,
+                      "location": 0.14683
+                    }
+                  ]
+                },
+                "40": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                }
+              }
+            },
+            "native": {
+              "total": {
+                "tp": 4,
+                "missed": 4,
+                "extra": 0,
+                "reference": 8,
+                "precision": 1.0,
+                "recall": 0.5
+              },
+              "lines": {
+                "-80": {
+                  "tp": 2,
+                  "missed": 3,
+                  "extra": 0,
+                  "reference": 5,
+                  "precision": 1.0,
+                  "recall": 0.4,
+                  "paired": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      4,
+                      1
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 59,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.7796
+                    },
+                    {
+                      "id": 23,
+                      "frame": 109,
+                      "direction": -1,
+                      "location": 0.49393
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 2,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 3,
+                  "precision": 1.0,
+                  "recall": 0.666667,
+                  "paired": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      1
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 29,
+                      "frame": 20,
+                      "direction": -1,
+                      "location": 0.59567
+                    },
+                    {
+                      "id": 23,
+                      "frame": 58,
+                      "direction": -1,
+                      "location": 0.52149
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "40": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                }
+              }
+            }
+          }
+        },
+        "longer": {
+          "matched_boxes": 4800,
+          "missed_with_candidate": 597,
+          "pedestrian_switches": 197,
+          "counts": {
+            "any_person": {
+              "total": {
+                "tp": 6,
+                "missed": 2,
+                "extra": 16,
+                "reference": 8,
+                "precision": 0.272727,
+                "recall": 0.75
+              },
+              "lines": {
+                "-80": {
+                  "tp": 4,
+                  "missed": 1,
+                  "extra": 6,
+                  "reference": 5,
+                  "precision": 0.4,
+                  "recall": 0.8,
+                  "paired": [
+                    [
+                      1,
+                      4
+                    ],
+                    [
+                      2,
+                      5
+                    ],
+                    [
+                      3,
+                      6
+                    ],
+                    [
+                      4,
+                      8
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 24,
+                      "frame": 10,
+                      "direction": -1,
+                      "location": 0.05128
+                    },
+                    {
+                      "id": 43,
+                      "frame": 19,
+                      "direction": -1,
+                      "location": 0.08553
+                    },
+                    {
+                      "id": 45,
+                      "frame": 38,
+                      "direction": -1,
+                      "location": 0.08647
+                    },
+                    {
+                      "id": 46,
+                      "frame": 43,
+                      "direction": -1,
+                      "location": 0.51418
+                    },
+                    {
+                      "id": 59,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.7796
+                    },
+                    {
+                      "id": 16,
+                      "frame": 64,
+                      "direction": -1,
+                      "location": 0.55395
+                    },
+                    {
+                      "id": 29,
+                      "frame": 81,
+                      "direction": -1,
+                      "location": 0.53423
+                    },
+                    {
+                      "id": 92,
+                      "frame": 87,
+                      "direction": -1,
+                      "location": 0.05733
+                    },
+                    {
+                      "id": 31,
+                      "frame": 109,
+                      "direction": -1,
+                      "location": 0.49393
+                    },
+                    {
+                      "id": 55,
+                      "frame": 122,
+                      "direction": -1,
+                      "location": 0.10367
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 2,
+                  "missed": 1,
+                  "extra": 4,
+                  "reference": 3,
+                  "precision": 0.333333,
+                  "recall": 0.666667,
+                  "paired": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      3
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 23,
+                      "frame": 6,
+                      "direction": 1,
+                      "location": 0.45707
+                    },
+                    {
+                      "id": 29,
+                      "frame": 20,
+                      "direction": -1,
+                      "location": 0.59567
+                    },
+                    {
+                      "id": 16,
+                      "frame": 35,
+                      "direction": -1,
+                      "location": 0.30368
+                    },
+                    {
+                      "id": 31,
+                      "frame": 58,
+                      "direction": -1,
+                      "location": 0.52149
+                    },
+                    {
+                      "id": 55,
+                      "frame": 94,
+                      "direction": -1,
+                      "location": 0.08331
+                    },
+                    {
+                      "id": 107,
+                      "frame": 135,
+                      "direction": -1,
+                      "location": 0.05387
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 2,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 5,
+                      "frame": 21,
+                      "direction": -1,
+                      "location": 0.14683
+                    },
+                    {
+                      "id": 107,
+                      "frame": 118,
+                      "direction": -1,
+                      "location": 0.02776
+                    }
+                  ]
+                },
+                "40": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 3,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 53,
+                      "frame": 17,
+                      "direction": -1,
+                      "location": 0.1521
+                    },
+                    {
+                      "id": 55,
+                      "frame": 40,
+                      "direction": -1,
+                      "location": 0.13869
+                    },
+                    {
+                      "id": 80,
+                      "frame": 74,
+                      "direction": 1,
+                      "location": 0.36827
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 1,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 12,
+                      "frame": 36,
+                      "direction": 1,
+                      "location": 0.96136
+                    }
+                  ]
+                }
+              }
+            },
+            "geometry": {
+              "total": {
+                "tp": 6,
+                "missed": 2,
+                "extra": 3,
+                "reference": 8,
+                "precision": 0.666667,
+                "recall": 0.75
+              },
+              "lines": {
+                "-80": {
+                  "tp": 4,
+                  "missed": 1,
+                  "extra": 1,
+                  "reference": 5,
+                  "precision": 0.8,
+                  "recall": 0.8,
+                  "paired": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 46,
+                      "frame": 43,
+                      "direction": -1,
+                      "location": 0.51418
+                    },
+                    {
+                      "id": 59,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.7796
+                    },
+                    {
+                      "id": 16,
+                      "frame": 64,
+                      "direction": -1,
+                      "location": 0.55395
+                    },
+                    {
+                      "id": 29,
+                      "frame": 81,
+                      "direction": -1,
+                      "location": 0.53423
+                    },
+                    {
+                      "id": 31,
+                      "frame": 109,
+                      "direction": -1,
+                      "location": 0.49393
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 2,
+                  "missed": 1,
+                  "extra": 1,
+                  "reference": 3,
+                  "precision": 0.666667,
+                  "recall": 0.666667,
+                  "paired": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 23,
+                      "frame": 6,
+                      "direction": 1,
+                      "location": 0.45707
+                    },
+                    {
+                      "id": 29,
+                      "frame": 20,
+                      "direction": -1,
+                      "location": 0.59567
+                    },
+                    {
+                      "id": 31,
+                      "frame": 58,
+                      "direction": -1,
+                      "location": 0.52149
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 1,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 5,
+                      "frame": 21,
+                      "direction": -1,
+                      "location": 0.14683
+                    }
+                  ]
+                },
+                "40": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                }
+              }
+            },
+            "native": {
+              "total": {
+                "tp": 4,
+                "missed": 4,
+                "extra": 0,
+                "reference": 8,
+                "precision": 1.0,
+                "recall": 0.5
+              },
+              "lines": {
+                "-80": {
+                  "tp": 2,
+                  "missed": 3,
+                  "extra": 0,
+                  "reference": 5,
+                  "precision": 1.0,
+                  "recall": 0.4,
+                  "paired": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      4,
+                      1
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 59,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.7796
+                    },
+                    {
+                      "id": 31,
+                      "frame": 109,
+                      "direction": -1,
+                      "location": 0.49393
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 2,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 3,
+                  "precision": 1.0,
+                  "recall": 0.666667,
+                  "paired": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      1
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 29,
+                      "frame": 20,
+                      "direction": -1,
+                      "location": 0.59567
+                    },
+                    {
+                      "id": 31,
+                      "frame": 58,
+                      "direction": -1,
+                      "location": 0.52149
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "40": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                }
+              }
+            }
+          }
+        },
+        "oc_short": {
+          "matched_boxes": 4763,
+          "missed_with_candidate": 634,
+          "pedestrian_switches": 223,
+          "counts": {
+            "any_person": {
+              "total": {
+                "tp": 5,
+                "missed": 3,
+                "extra": 18,
+                "reference": 8,
+                "precision": 0.217391,
+                "recall": 0.625
+              },
+              "lines": {
+                "-80": {
+                  "tp": 3,
+                  "missed": 2,
+                  "extra": 7,
+                  "reference": 5,
+                  "precision": 0.3,
+                  "recall": 0.6,
+                  "paired": [
+                    [
+                      1,
+                      4
+                    ],
+                    [
+                      3,
+                      6
+                    ],
+                    [
+                      4,
+                      8
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 24,
+                      "frame": 10,
+                      "direction": -1,
+                      "location": 0.05128
+                    },
+                    {
+                      "id": 54,
+                      "frame": 19,
+                      "direction": -1,
+                      "location": 0.08553
+                    },
+                    {
+                      "id": 69,
+                      "frame": 38,
+                      "direction": -1,
+                      "location": 0.08647
+                    },
+                    {
+                      "id": 48,
+                      "frame": 49,
+                      "direction": -1,
+                      "location": 0.31869
+                    },
+                    {
+                      "id": 65,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.7796
+                    },
+                    {
+                      "id": 73,
+                      "frame": 60,
+                      "direction": -1,
+                      "location": 0.51967
+                    },
+                    {
+                      "id": 29,
+                      "frame": 81,
+                      "direction": -1,
+                      "location": 0.53423
+                    },
+                    {
+                      "id": 5,
+                      "frame": 87,
+                      "direction": -1,
+                      "location": 0.05733
+                    },
+                    {
+                      "id": 80,
+                      "frame": 109,
+                      "direction": -1,
+                      "location": 0.49393
+                    },
+                    {
+                      "id": 119,
+                      "frame": 122,
+                      "direction": -1,
+                      "location": 0.10367
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 2,
+                  "missed": 1,
+                  "extra": 5,
+                  "reference": 3,
+                  "precision": 0.285714,
+                  "recall": 0.666667,
+                  "paired": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 23,
+                      "frame": 6,
+                      "direction": 1,
+                      "location": 0.45707
+                    },
+                    {
+                      "id": 29,
+                      "frame": 20,
+                      "direction": -1,
+                      "location": 0.59567
+                    },
+                    {
+                      "id": 73,
+                      "frame": 35,
+                      "direction": -1,
+                      "location": 0.30368
+                    },
+                    {
+                      "id": 5,
+                      "frame": 52,
+                      "direction": -1,
+                      "location": 0.15322
+                    },
+                    {
+                      "id": 80,
+                      "frame": 58,
+                      "direction": -1,
+                      "location": 0.52149
+                    },
+                    {
+                      "id": 119,
+                      "frame": 94,
+                      "direction": -1,
+                      "location": 0.08331
+                    },
+                    {
+                      "id": 139,
+                      "frame": 135,
+                      "direction": -1,
+                      "location": 0.05387
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 2,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 5,
+                      "frame": 21,
+                      "direction": -1,
+                      "location": 0.14683
+                    },
+                    {
+                      "id": 139,
+                      "frame": 118,
+                      "direction": -1,
+                      "location": 0.02776
+                    }
+                  ]
+                },
+                "40": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 3,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 59,
+                      "frame": 17,
+                      "direction": -1,
+                      "location": 0.13055
+                    },
+                    {
+                      "id": 61,
+                      "frame": 40,
+                      "direction": -1,
+                      "location": 0.13869
+                    },
+                    {
+                      "id": 98,
+                      "frame": 74,
+                      "direction": 1,
+                      "location": 0.36827
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 1,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 12,
+                      "frame": 36,
+                      "direction": 1,
+                      "location": 0.96136
+                    }
+                  ]
+                }
+              }
+            },
+            "geometry": {
+              "total": {
+                "tp": 5,
+                "missed": 3,
+                "extra": 4,
+                "reference": 8,
+                "precision": 0.555556,
+                "recall": 0.625
+              },
+              "lines": {
+                "-80": {
+                  "tp": 3,
+                  "missed": 2,
+                  "extra": 2,
+                  "reference": 5,
+                  "precision": 0.6,
+                  "recall": 0.6,
+                  "paired": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 48,
+                      "frame": 49,
+                      "direction": -1,
+                      "location": 0.31869
+                    },
+                    {
+                      "id": 65,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.7796
+                    },
+                    {
+                      "id": 73,
+                      "frame": 60,
+                      "direction": -1,
+                      "location": 0.51967
+                    },
+                    {
+                      "id": 29,
+                      "frame": 81,
+                      "direction": -1,
+                      "location": 0.53423
+                    },
+                    {
+                      "id": 80,
+                      "frame": 109,
+                      "direction": -1,
+                      "location": 0.49393
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 2,
+                  "missed": 1,
+                  "extra": 1,
+                  "reference": 3,
+                  "precision": 0.666667,
+                  "recall": 0.666667,
+                  "paired": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 23,
+                      "frame": 6,
+                      "direction": 1,
+                      "location": 0.45707
+                    },
+                    {
+                      "id": 29,
+                      "frame": 20,
+                      "direction": -1,
+                      "location": 0.59567
+                    },
+                    {
+                      "id": 80,
+                      "frame": 58,
+                      "direction": -1,
+                      "location": 0.52149
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 1,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 5,
+                      "frame": 21,
+                      "direction": -1,
+                      "location": 0.14683
+                    }
+                  ]
+                },
+                "40": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                }
+              }
+            },
+            "native": {
+              "total": {
+                "tp": 4,
+                "missed": 4,
+                "extra": 1,
+                "reference": 8,
+                "precision": 0.8,
+                "recall": 0.5
+              },
+              "lines": {
+                "-80": {
+                  "tp": 2,
+                  "missed": 3,
+                  "extra": 1,
+                  "reference": 5,
+                  "precision": 0.666667,
+                  "recall": 0.4,
+                  "paired": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      4,
+                      2
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 48,
+                      "frame": 49,
+                      "direction": -1,
+                      "location": 0.31869
+                    },
+                    {
+                      "id": 65,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.7796
+                    },
+                    {
+                      "id": 80,
+                      "frame": 109,
+                      "direction": -1,
+                      "location": 0.49393
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 2,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 3,
+                  "precision": 1.0,
+                  "recall": 0.666667,
+                  "paired": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      1
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 29,
+                      "frame": 20,
+                      "direction": -1,
+                      "location": 0.59567
+                    },
+                    {
+                      "id": 80,
+                      "frame": 58,
+                      "direction": -1,
+                      "location": 0.52149
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "40": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                }
+              }
+            }
+          }
+        },
+        "oc_long": {
+          "matched_boxes": 4849,
+          "missed_with_candidate": 548,
+          "pedestrian_switches": 254,
+          "counts": {
+            "any_person": {
+              "total": {
+                "tp": 5,
+                "missed": 3,
+                "extra": 18,
+                "reference": 8,
+                "precision": 0.217391,
+                "recall": 0.625
+              },
+              "lines": {
+                "-80": {
+                  "tp": 3,
+                  "missed": 2,
+                  "extra": 7,
+                  "reference": 5,
+                  "precision": 0.3,
+                  "recall": 0.6,
+                  "paired": [
+                    [
+                      1,
+                      4
+                    ],
+                    [
+                      3,
+                      6
+                    ],
+                    [
+                      4,
+                      8
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 24,
+                      "frame": 10,
+                      "direction": -1,
+                      "location": 0.05128
+                    },
+                    {
+                      "id": 54,
+                      "frame": 19,
+                      "direction": -1,
+                      "location": 0.08553
+                    },
+                    {
+                      "id": 69,
+                      "frame": 38,
+                      "direction": -1,
+                      "location": 0.08647
+                    },
+                    {
+                      "id": 48,
+                      "frame": 49,
+                      "direction": -1,
+                      "location": 0.31869
+                    },
+                    {
+                      "id": 65,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.7796
+                    },
+                    {
+                      "id": 73,
+                      "frame": 58,
+                      "direction": -1,
+                      "location": 0.43082
+                    },
+                    {
+                      "id": 29,
+                      "frame": 81,
+                      "direction": -1,
+                      "location": 0.53423
+                    },
+                    {
+                      "id": 5,
+                      "frame": 87,
+                      "direction": -1,
+                      "location": 0.05733
+                    },
+                    {
+                      "id": 31,
+                      "frame": 109,
+                      "direction": -1,
+                      "location": 0.49393
+                    },
+                    {
+                      "id": 61,
+                      "frame": 122,
+                      "direction": -1,
+                      "location": 0.10367
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 2,
+                  "missed": 1,
+                  "extra": 5,
+                  "reference": 3,
+                  "precision": 0.285714,
+                  "recall": 0.666667,
+                  "paired": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 23,
+                      "frame": 6,
+                      "direction": 1,
+                      "location": 0.45707
+                    },
+                    {
+                      "id": 29,
+                      "frame": 20,
+                      "direction": -1,
+                      "location": 0.59567
+                    },
+                    {
+                      "id": 73,
+                      "frame": 35,
+                      "direction": -1,
+                      "location": 0.30368
+                    },
+                    {
+                      "id": 5,
+                      "frame": 52,
+                      "direction": -1,
+                      "location": 0.15322
+                    },
+                    {
+                      "id": 31,
+                      "frame": 58,
+                      "direction": -1,
+                      "location": 0.52149
+                    },
+                    {
+                      "id": 61,
+                      "frame": 94,
+                      "direction": -1,
+                      "location": 0.08331
+                    },
+                    {
+                      "id": 104,
+                      "frame": 135,
+                      "direction": -1,
+                      "location": 0.05387
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 2,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 5,
+                      "frame": 21,
+                      "direction": -1,
+                      "location": 0.14683
+                    },
+                    {
+                      "id": 104,
+                      "frame": 118,
+                      "direction": -1,
+                      "location": 0.02776
+                    }
+                  ]
+                },
+                "40": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 3,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 59,
+                      "frame": 17,
+                      "direction": -1,
+                      "location": 0.13055
+                    },
+                    {
+                      "id": 61,
+                      "frame": 40,
+                      "direction": -1,
+                      "location": 0.13869
+                    },
+                    {
+                      "id": 95,
+                      "frame": 74,
+                      "direction": 1,
+                      "location": 0.36827
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 1,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 12,
+                      "frame": 36,
+                      "direction": 1,
+                      "location": 0.96136
+                    }
+                  ]
+                }
+              }
+            },
+            "geometry": {
+              "total": {
+                "tp": 5,
+                "missed": 3,
+                "extra": 4,
+                "reference": 8,
+                "precision": 0.555556,
+                "recall": 0.625
+              },
+              "lines": {
+                "-80": {
+                  "tp": 3,
+                  "missed": 2,
+                  "extra": 2,
+                  "reference": 5,
+                  "precision": 0.6,
+                  "recall": 0.6,
+                  "paired": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 48,
+                      "frame": 49,
+                      "direction": -1,
+                      "location": 0.31869
+                    },
+                    {
+                      "id": 65,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.7796
+                    },
+                    {
+                      "id": 73,
+                      "frame": 58,
+                      "direction": -1,
+                      "location": 0.43082
+                    },
+                    {
+                      "id": 29,
+                      "frame": 81,
+                      "direction": -1,
+                      "location": 0.53423
+                    },
+                    {
+                      "id": 31,
+                      "frame": 109,
+                      "direction": -1,
+                      "location": 0.49393
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 2,
+                  "missed": 1,
+                  "extra": 1,
+                  "reference": 3,
+                  "precision": 0.666667,
+                  "recall": 0.666667,
+                  "paired": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 23,
+                      "frame": 6,
+                      "direction": 1,
+                      "location": 0.45707
+                    },
+                    {
+                      "id": 29,
+                      "frame": 20,
+                      "direction": -1,
+                      "location": 0.59567
+                    },
+                    {
+                      "id": 31,
+                      "frame": 58,
+                      "direction": -1,
+                      "location": 0.52149
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 1,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 5,
+                      "frame": 21,
+                      "direction": -1,
+                      "location": 0.14683
+                    }
+                  ]
+                },
+                "40": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                }
+              }
+            },
+            "native": {
+              "total": {
+                "tp": 4,
+                "missed": 4,
+                "extra": 1,
+                "reference": 8,
+                "precision": 0.8,
+                "recall": 0.5
+              },
+              "lines": {
+                "-80": {
+                  "tp": 2,
+                  "missed": 3,
+                  "extra": 1,
+                  "reference": 5,
+                  "precision": 0.666667,
+                  "recall": 0.4,
+                  "paired": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      4,
+                      2
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 48,
+                      "frame": 49,
+                      "direction": -1,
+                      "location": 0.31869
+                    },
+                    {
+                      "id": 65,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.7796
+                    },
+                    {
+                      "id": 31,
+                      "frame": 109,
+                      "direction": -1,
+                      "location": 0.49393
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 2,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 3,
+                  "precision": 1.0,
+                  "recall": 0.666667,
+                  "paired": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      1
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 29,
+                      "frame": 20,
+                      "direction": -1,
+                      "location": 0.59567
+                    },
+                    {
+                      "id": 31,
+                      "frame": 58,
+                      "direction": -1,
+                      "location": 0.52149
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "40": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "crossing": {
+      "reference": {
+        "-80": [
+          {
+            "id": 162,
+            "frame": 116,
+            "direction": 1,
+            "location": 0.2999
+          }
+        ],
+        "-40": [
+          {
+            "id": 62,
+            "frame": 64,
+            "direction": 1,
+            "location": 0.03189
+          }
+        ],
+        "0": [],
+        "40": [
+          {
+            "id": 57,
+            "frame": 29,
+            "direction": 1,
+            "location": 0.2314
+          },
+          {
+            "id": 42,
+            "frame": 64,
+            "direction": -1,
+            "location": 0.47592
+          }
+        ],
+        "80": [
+          {
+            "id": 34,
+            "frame": 69,
+            "direction": -1,
+            "location": 0.26713
+          },
+          {
+            "id": 57,
+            "frame": 72,
+            "direction": 1,
+            "location": 0.33481
+          },
+          {
+            "id": 33,
+            "frame": 77,
+            "direction": -1,
+            "location": 0.26258
+          },
+          {
+            "id": 32,
+            "frame": 85,
+            "direction": -1,
+            "location": 0.21644
+          }
+        ]
+      },
+      "unique_pedestrians": 7,
+      "source_tracks": 37,
+      "pedestrian_boxes": 3792,
+      "no_detection_match": 1120,
+      "methods": {
+        "current": {
+          "matched_boxes": 2392,
+          "missed_with_candidate": 280,
+          "pedestrian_switches": 73,
+          "counts": {
+            "any_person": {
+              "total": {
+                "tp": 5,
+                "missed": 3,
+                "extra": 28,
+                "reference": 8,
+                "precision": 0.151515,
+                "recall": 0.625
+              },
+              "lines": {
+                "-80": {
+                  "tp": 1,
+                  "missed": 0,
+                  "extra": 4,
+                  "reference": 1,
+                  "precision": 0.2,
+                  "recall": 1.0,
+                  "paired": [
+                    [
+                      0,
+                      2
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 61,
+                      "frame": 44,
+                      "direction": 1,
+                      "location": 0.16814
+                    },
+                    {
+                      "id": 10,
+                      "frame": 57,
+                      "direction": 1,
+                      "location": 0.22969
+                    },
+                    {
+                      "id": 36,
+                      "frame": 107,
+                      "direction": 1,
+                      "location": 0.3336
+                    },
+                    {
+                      "id": 30,
+                      "frame": 114,
+                      "direction": -1,
+                      "location": 0.08562
+                    },
+                    {
+                      "id": 102,
+                      "frame": 117,
+                      "direction": -1,
+                      "location": 0.44013
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 1,
+                  "missed": 0,
+                  "extra": 7,
+                  "reference": 1,
+                  "precision": 0.125,
+                  "recall": 1.0,
+                  "paired": [
+                    [
+                      0,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 23,
+                      "frame": 28,
+                      "direction": 1,
+                      "location": 0.37912
+                    },
+                    {
+                      "id": 11,
+                      "frame": 32,
+                      "direction": 1,
+                      "location": 0.09624
+                    },
+                    {
+                      "id": 55,
+                      "frame": 40,
+                      "direction": 1,
+                      "location": 0.72008
+                    },
+                    {
+                      "id": 65,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.71773
+                    },
+                    {
+                      "id": 8,
+                      "frame": 62,
+                      "direction": 1,
+                      "location": 0.03495
+                    },
+                    {
+                      "id": 61,
+                      "frame": 97,
+                      "direction": 1,
+                      "location": 0.03941
+                    },
+                    {
+                      "id": 22,
+                      "frame": 98,
+                      "direction": -1,
+                      "location": 0.14017
+                    },
+                    {
+                      "id": 10,
+                      "frame": 106,
+                      "direction": 1,
+                      "location": 0.48405
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 5,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 13,
+                      "frame": 9,
+                      "direction": 1,
+                      "location": 0.16302
+                    },
+                    {
+                      "id": 22,
+                      "frame": 29,
+                      "direction": -1,
+                      "location": 0.23165
+                    },
+                    {
+                      "id": 11,
+                      "frame": 69,
+                      "direction": 1,
+                      "location": 0.03155
+                    },
+                    {
+                      "id": 23,
+                      "frame": 85,
+                      "direction": 1,
+                      "location": 0.26616
+                    },
+                    {
+                      "id": 77,
+                      "frame": 145,
+                      "direction": -1,
+                      "location": 0.70649
+                    }
+                  ]
+                },
+                "40": {
+                  "tp": 1,
+                  "missed": 1,
+                  "extra": 4,
+                  "reference": 2,
+                  "precision": 0.2,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 30,
+                      "direction": 1,
+                      "location": 0.2331
+                    },
+                    {
+                      "id": 13,
+                      "frame": 32,
+                      "direction": 1,
+                      "location": 0.17727
+                    },
+                    {
+                      "id": 53,
+                      "frame": 50,
+                      "direction": -1,
+                      "location": 0.51265
+                    },
+                    {
+                      "id": 11,
+                      "frame": 89,
+                      "direction": 1,
+                      "location": 0.03554
+                    },
+                    {
+                      "id": 23,
+                      "frame": 134,
+                      "direction": 1,
+                      "location": 0.28552
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 2,
+                  "missed": 2,
+                  "extra": 8,
+                  "reference": 4,
+                  "precision": 0.2,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      1,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 43,
+                      "frame": 18,
+                      "direction": 1,
+                      "location": 0.50965
+                    },
+                    {
+                      "id": 28,
+                      "frame": 41,
+                      "direction": -1,
+                      "location": 0.08375
+                    },
+                    {
+                      "id": 13,
+                      "frame": 52,
+                      "direction": 1,
+                      "location": 0.22303
+                    },
+                    {
+                      "id": 32,
+                      "frame": 67,
+                      "direction": -1,
+                      "location": 0.2742
+                    },
+                    {
+                      "id": 3,
+                      "frame": 71,
+                      "direction": 1,
+                      "location": 0.3283
+                    },
+                    {
+                      "id": 11,
+                      "frame": 103,
+                      "direction": 1,
+                      "location": 0.06666
+                    },
+                    {
+                      "id": 82,
+                      "frame": 122,
+                      "direction": -1,
+                      "location": 0.81395
+                    },
+                    {
+                      "id": 83,
+                      "frame": 126,
+                      "direction": -1,
+                      "location": 0.87093
+                    },
+                    {
+                      "id": 106,
+                      "frame": 135,
+                      "direction": -1,
+                      "location": 0.22763
+                    },
+                    {
+                      "id": 23,
+                      "frame": 154,
+                      "direction": 1,
+                      "location": 0.34614
+                    }
+                  ]
+                }
+              }
+            },
+            "geometry": {
+              "total": {
+                "tp": 2,
+                "missed": 6,
+                "extra": 0,
+                "reference": 8,
+                "precision": 1.0,
+                "recall": 0.25
+              },
+              "lines": {
+                "-80": {
+                  "tp": 0,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 1,
+                  "precision": null,
+                  "recall": 0.0,
+                  "paired": [],
+                  "predicted": []
+                },
+                "-40": {
+                  "tp": 1,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 1,
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 8,
+                      "frame": 62,
+                      "direction": 1,
+                      "location": 0.03495
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "40": {
+                  "tp": 1,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 2,
+                  "precision": 1.0,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 30,
+                      "direction": 1,
+                      "location": 0.2331
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 4,
+                  "extra": 0,
+                  "reference": 4,
+                  "precision": null,
+                  "recall": 0.0,
+                  "paired": [],
+                  "predicted": []
+                }
+              }
+            },
+            "native": {
+              "total": {
+                "tp": 3,
+                "missed": 5,
+                "extra": 2,
+                "reference": 8,
+                "precision": 0.6,
+                "recall": 0.375
+              },
+              "lines": {
+                "-80": {
+                  "tp": 0,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 1,
+                  "precision": null,
+                  "recall": 0.0,
+                  "paired": [],
+                  "predicted": []
+                },
+                "-40": {
+                  "tp": 1,
+                  "missed": 0,
+                  "extra": 1,
+                  "reference": 1,
+                  "precision": 0.5,
+                  "recall": 1.0,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 8,
+                      "frame": 62,
+                      "direction": 1,
+                      "location": 0.03495
+                    },
+                    {
+                      "id": 61,
+                      "frame": 97,
+                      "direction": 1,
+                      "location": 0.03941
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "40": {
+                  "tp": 1,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 2,
+                  "precision": 1.0,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 30,
+                      "direction": 1,
+                      "location": 0.2331
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 1,
+                  "missed": 3,
+                  "extra": 1,
+                  "reference": 4,
+                  "precision": 0.5,
+                  "recall": 0.25,
+                  "paired": [
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 71,
+                      "direction": 1,
+                      "location": 0.3283
+                    },
+                    {
+                      "id": 106,
+                      "frame": 135,
+                      "direction": -1,
+                      "location": 0.22763
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "longer": {
+          "matched_boxes": 2428,
+          "missed_with_candidate": 244,
+          "pedestrian_switches": 67,
+          "counts": {
+            "any_person": {
+              "total": {
+                "tp": 5,
+                "missed": 3,
+                "extra": 28,
+                "reference": 8,
+                "precision": 0.151515,
+                "recall": 0.625
+              },
+              "lines": {
+                "-80": {
+                  "tp": 1,
+                  "missed": 0,
+                  "extra": 4,
+                  "reference": 1,
+                  "precision": 0.2,
+                  "recall": 1.0,
+                  "paired": [
+                    [
+                      0,
+                      2
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 60,
+                      "frame": 44,
+                      "direction": 1,
+                      "location": 0.16814
+                    },
+                    {
+                      "id": 10,
+                      "frame": 57,
+                      "direction": 1,
+                      "location": 0.22969
+                    },
+                    {
+                      "id": 36,
+                      "frame": 107,
+                      "direction": 1,
+                      "location": 0.3336
+                    },
+                    {
+                      "id": 30,
+                      "frame": 114,
+                      "direction": -1,
+                      "location": 0.08562
+                    },
+                    {
+                      "id": 38,
+                      "frame": 117,
+                      "direction": -1,
+                      "location": 0.44013
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 1,
+                  "missed": 0,
+                  "extra": 7,
+                  "reference": 1,
+                  "precision": 0.125,
+                  "recall": 1.0,
+                  "paired": [
+                    [
+                      0,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 23,
+                      "frame": 28,
+                      "direction": 1,
+                      "location": 0.37912
+                    },
+                    {
+                      "id": 11,
+                      "frame": 32,
+                      "direction": 1,
+                      "location": 0.09624
+                    },
+                    {
+                      "id": 55,
+                      "frame": 40,
+                      "direction": 1,
+                      "location": 0.72008
+                    },
+                    {
+                      "id": 38,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.71773
+                    },
+                    {
+                      "id": 8,
+                      "frame": 62,
+                      "direction": 1,
+                      "location": 0.03495
+                    },
+                    {
+                      "id": 60,
+                      "frame": 97,
+                      "direction": 1,
+                      "location": 0.03941
+                    },
+                    {
+                      "id": 22,
+                      "frame": 98,
+                      "direction": -1,
+                      "location": 0.14017
+                    },
+                    {
+                      "id": 10,
+                      "frame": 106,
+                      "direction": 1,
+                      "location": 0.48405
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 5,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 13,
+                      "frame": 9,
+                      "direction": 1,
+                      "location": 0.16302
+                    },
+                    {
+                      "id": 22,
+                      "frame": 29,
+                      "direction": -1,
+                      "location": 0.23165
+                    },
+                    {
+                      "id": 11,
+                      "frame": 69,
+                      "direction": 1,
+                      "location": 0.03155
+                    },
+                    {
+                      "id": 23,
+                      "frame": 85,
+                      "direction": 1,
+                      "location": 0.26616
+                    },
+                    {
+                      "id": 25,
+                      "frame": 145,
+                      "direction": -1,
+                      "location": 0.70649
+                    }
+                  ]
+                },
+                "40": {
+                  "tp": 1,
+                  "missed": 1,
+                  "extra": 4,
+                  "reference": 2,
+                  "precision": 0.2,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 30,
+                      "direction": 1,
+                      "location": 0.2331
+                    },
+                    {
+                      "id": 13,
+                      "frame": 32,
+                      "direction": 1,
+                      "location": 0.17727
+                    },
+                    {
+                      "id": 53,
+                      "frame": 50,
+                      "direction": -1,
+                      "location": 0.51265
+                    },
+                    {
+                      "id": 11,
+                      "frame": 89,
+                      "direction": 1,
+                      "location": 0.03554
+                    },
+                    {
+                      "id": 23,
+                      "frame": 134,
+                      "direction": 1,
+                      "location": 0.28552
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 2,
+                  "missed": 2,
+                  "extra": 8,
+                  "reference": 4,
+                  "precision": 0.2,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      1,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 43,
+                      "frame": 18,
+                      "direction": 1,
+                      "location": 0.50965
+                    },
+                    {
+                      "id": 28,
+                      "frame": 41,
+                      "direction": -1,
+                      "location": 0.08375
+                    },
+                    {
+                      "id": 13,
+                      "frame": 52,
+                      "direction": 1,
+                      "location": 0.22303
+                    },
+                    {
+                      "id": 32,
+                      "frame": 65,
+                      "direction": -1,
+                      "location": 0.30831
+                    },
+                    {
+                      "id": 3,
+                      "frame": 71,
+                      "direction": 1,
+                      "location": 0.3283
+                    },
+                    {
+                      "id": 11,
+                      "frame": 103,
+                      "direction": 1,
+                      "location": 0.06666
+                    },
+                    {
+                      "id": 75,
+                      "frame": 122,
+                      "direction": -1,
+                      "location": 0.81395
+                    },
+                    {
+                      "id": 76,
+                      "frame": 126,
+                      "direction": -1,
+                      "location": 0.87093
+                    },
+                    {
+                      "id": 92,
+                      "frame": 135,
+                      "direction": -1,
+                      "location": 0.22763
+                    },
+                    {
+                      "id": 23,
+                      "frame": 154,
+                      "direction": 1,
+                      "location": 0.34614
+                    }
+                  ]
+                }
+              }
+            },
+            "geometry": {
+              "total": {
+                "tp": 2,
+                "missed": 6,
+                "extra": 0,
+                "reference": 8,
+                "precision": 1.0,
+                "recall": 0.25
+              },
+              "lines": {
+                "-80": {
+                  "tp": 0,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 1,
+                  "precision": null,
+                  "recall": 0.0,
+                  "paired": [],
+                  "predicted": []
+                },
+                "-40": {
+                  "tp": 1,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 1,
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 8,
+                      "frame": 62,
+                      "direction": 1,
+                      "location": 0.03495
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "40": {
+                  "tp": 1,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 2,
+                  "precision": 1.0,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 30,
+                      "direction": 1,
+                      "location": 0.2331
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 4,
+                  "extra": 0,
+                  "reference": 4,
+                  "precision": null,
+                  "recall": 0.0,
+                  "paired": [],
+                  "predicted": []
+                }
+              }
+            },
+            "native": {
+              "total": {
+                "tp": 3,
+                "missed": 5,
+                "extra": 2,
+                "reference": 8,
+                "precision": 0.6,
+                "recall": 0.375
+              },
+              "lines": {
+                "-80": {
+                  "tp": 0,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 1,
+                  "precision": null,
+                  "recall": 0.0,
+                  "paired": [],
+                  "predicted": []
+                },
+                "-40": {
+                  "tp": 1,
+                  "missed": 0,
+                  "extra": 1,
+                  "reference": 1,
+                  "precision": 0.5,
+                  "recall": 1.0,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 8,
+                      "frame": 62,
+                      "direction": 1,
+                      "location": 0.03495
+                    },
+                    {
+                      "id": 60,
+                      "frame": 97,
+                      "direction": 1,
+                      "location": 0.03941
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "40": {
+                  "tp": 1,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 2,
+                  "precision": 1.0,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 30,
+                      "direction": 1,
+                      "location": 0.2331
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 1,
+                  "missed": 3,
+                  "extra": 1,
+                  "reference": 4,
+                  "precision": 0.5,
+                  "recall": 0.25,
+                  "paired": [
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 71,
+                      "direction": 1,
+                      "location": 0.3283
+                    },
+                    {
+                      "id": 92,
+                      "frame": 135,
+                      "direction": -1,
+                      "location": 0.22763
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "oc_short": {
+          "matched_boxes": 2366,
+          "missed_with_candidate": 306,
+          "pedestrian_switches": 187,
+          "counts": {
+            "any_person": {
+              "total": {
+                "tp": 4,
+                "missed": 4,
+                "extra": 25,
+                "reference": 8,
+                "precision": 0.137931,
+                "recall": 0.5
+              },
+              "lines": {
+                "-80": {
+                  "tp": 0,
+                  "missed": 1,
+                  "extra": 2,
+                  "reference": 1,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 62,
+                      "frame": 44,
+                      "direction": 1,
+                      "location": 0.16814
+                    },
+                    {
+                      "id": 10,
+                      "frame": 57,
+                      "direction": 1,
+                      "location": 0.22969
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 1,
+                  "missed": 0,
+                  "extra": 7,
+                  "reference": 1,
+                  "precision": 0.125,
+                  "recall": 1.0,
+                  "paired": [
+                    [
+                      0,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 23,
+                      "frame": 28,
+                      "direction": 1,
+                      "location": 0.37912
+                    },
+                    {
+                      "id": 11,
+                      "frame": 32,
+                      "direction": 1,
+                      "location": 0.09624
+                    },
+                    {
+                      "id": 55,
+                      "frame": 40,
+                      "direction": 1,
+                      "location": 0.72008
+                    },
+                    {
+                      "id": 67,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.71773
+                    },
+                    {
+                      "id": 8,
+                      "frame": 62,
+                      "direction": 1,
+                      "location": 0.03495
+                    },
+                    {
+                      "id": 62,
+                      "frame": 97,
+                      "direction": 1,
+                      "location": 0.03941
+                    },
+                    {
+                      "id": 22,
+                      "frame": 98,
+                      "direction": -1,
+                      "location": 0.14017
+                    },
+                    {
+                      "id": 10,
+                      "frame": 106,
+                      "direction": 1,
+                      "location": 0.48405
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 4,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 13,
+                      "frame": 9,
+                      "direction": 1,
+                      "location": 0.16302
+                    },
+                    {
+                      "id": 22,
+                      "frame": 29,
+                      "direction": -1,
+                      "location": 0.23165
+                    },
+                    {
+                      "id": 11,
+                      "frame": 69,
+                      "direction": 1,
+                      "location": 0.03155
+                    },
+                    {
+                      "id": 23,
+                      "frame": 85,
+                      "direction": 1,
+                      "location": 0.26616
+                    }
+                  ]
+                },
+                "40": {
+                  "tp": 1,
+                  "missed": 1,
+                  "extra": 4,
+                  "reference": 2,
+                  "precision": 0.2,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 30,
+                      "direction": 1,
+                      "location": 0.2331
+                    },
+                    {
+                      "id": 13,
+                      "frame": 32,
+                      "direction": 1,
+                      "location": 0.17727
+                    },
+                    {
+                      "id": 54,
+                      "frame": 50,
+                      "direction": -1,
+                      "location": 0.51265
+                    },
+                    {
+                      "id": 11,
+                      "frame": 89,
+                      "direction": 1,
+                      "location": 0.03554
+                    },
+                    {
+                      "id": 23,
+                      "frame": 134,
+                      "direction": 1,
+                      "location": 0.28552
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 2,
+                  "missed": 2,
+                  "extra": 8,
+                  "reference": 4,
+                  "precision": 0.2,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      1,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 43,
+                      "frame": 18,
+                      "direction": 1,
+                      "location": 0.50965
+                    },
+                    {
+                      "id": 28,
+                      "frame": 41,
+                      "direction": -1,
+                      "location": 0.08375
+                    },
+                    {
+                      "id": 13,
+                      "frame": 52,
+                      "direction": 1,
+                      "location": 0.22303
+                    },
+                    {
+                      "id": 32,
+                      "frame": 65,
+                      "direction": -1,
+                      "location": 0.30831
+                    },
+                    {
+                      "id": 3,
+                      "frame": 71,
+                      "direction": 1,
+                      "location": 0.3283
+                    },
+                    {
+                      "id": 11,
+                      "frame": 103,
+                      "direction": 1,
+                      "location": 0.06666
+                    },
+                    {
+                      "id": 84,
+                      "frame": 122,
+                      "direction": -1,
+                      "location": 0.81395
+                    },
+                    {
+                      "id": 85,
+                      "frame": 126,
+                      "direction": -1,
+                      "location": 0.87093
+                    },
+                    {
+                      "id": 109,
+                      "frame": 135,
+                      "direction": -1,
+                      "location": 0.22763
+                    },
+                    {
+                      "id": 23,
+                      "frame": 154,
+                      "direction": 1,
+                      "location": 0.34614
+                    }
+                  ]
+                }
+              }
+            },
+            "geometry": {
+              "total": {
+                "tp": 2,
+                "missed": 6,
+                "extra": 0,
+                "reference": 8,
+                "precision": 1.0,
+                "recall": 0.25
+              },
+              "lines": {
+                "-80": {
+                  "tp": 0,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 1,
+                  "precision": null,
+                  "recall": 0.0,
+                  "paired": [],
+                  "predicted": []
+                },
+                "-40": {
+                  "tp": 1,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 1,
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 8,
+                      "frame": 62,
+                      "direction": 1,
+                      "location": 0.03495
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "40": {
+                  "tp": 1,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 2,
+                  "precision": 1.0,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 30,
+                      "direction": 1,
+                      "location": 0.2331
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 4,
+                  "extra": 0,
+                  "reference": 4,
+                  "precision": null,
+                  "recall": 0.0,
+                  "paired": [],
+                  "predicted": []
+                }
+              }
+            },
+            "native": {
+              "total": {
+                "tp": 3,
+                "missed": 5,
+                "extra": 2,
+                "reference": 8,
+                "precision": 0.6,
+                "recall": 0.375
+              },
+              "lines": {
+                "-80": {
+                  "tp": 0,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 1,
+                  "precision": null,
+                  "recall": 0.0,
+                  "paired": [],
+                  "predicted": []
+                },
+                "-40": {
+                  "tp": 1,
+                  "missed": 0,
+                  "extra": 1,
+                  "reference": 1,
+                  "precision": 0.5,
+                  "recall": 1.0,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 8,
+                      "frame": 62,
+                      "direction": 1,
+                      "location": 0.03495
+                    },
+                    {
+                      "id": 62,
+                      "frame": 97,
+                      "direction": 1,
+                      "location": 0.03941
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "40": {
+                  "tp": 1,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 2,
+                  "precision": 1.0,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 30,
+                      "direction": 1,
+                      "location": 0.2331
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 1,
+                  "missed": 3,
+                  "extra": 1,
+                  "reference": 4,
+                  "precision": 0.5,
+                  "recall": 0.25,
+                  "paired": [
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 71,
+                      "direction": 1,
+                      "location": 0.3283
+                    },
+                    {
+                      "id": 109,
+                      "frame": 135,
+                      "direction": -1,
+                      "location": 0.22763
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "oc_long": {
+          "matched_boxes": 2411,
+          "missed_with_candidate": 261,
+          "pedestrian_switches": 202,
+          "counts": {
+            "any_person": {
+              "total": {
+                "tp": 4,
+                "missed": 4,
+                "extra": 25,
+                "reference": 8,
+                "precision": 0.137931,
+                "recall": 0.5
+              },
+              "lines": {
+                "-80": {
+                  "tp": 0,
+                  "missed": 1,
+                  "extra": 2,
+                  "reference": 1,
+                  "precision": 0.0,
+                  "recall": 0.0,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 61,
+                      "frame": 44,
+                      "direction": 1,
+                      "location": 0.16814
+                    },
+                    {
+                      "id": 10,
+                      "frame": 57,
+                      "direction": 1,
+                      "location": 0.22969
+                    }
+                  ]
+                },
+                "-40": {
+                  "tp": 1,
+                  "missed": 0,
+                  "extra": 7,
+                  "reference": 1,
+                  "precision": 0.125,
+                  "recall": 1.0,
+                  "paired": [
+                    [
+                      0,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 23,
+                      "frame": 28,
+                      "direction": 1,
+                      "location": 0.37912
+                    },
+                    {
+                      "id": 11,
+                      "frame": 32,
+                      "direction": 1,
+                      "location": 0.09624
+                    },
+                    {
+                      "id": 55,
+                      "frame": 40,
+                      "direction": 1,
+                      "location": 0.72008
+                    },
+                    {
+                      "id": 64,
+                      "frame": 54,
+                      "direction": -1,
+                      "location": 0.71773
+                    },
+                    {
+                      "id": 8,
+                      "frame": 62,
+                      "direction": 1,
+                      "location": 0.03495
+                    },
+                    {
+                      "id": 61,
+                      "frame": 97,
+                      "direction": 1,
+                      "location": 0.03941
+                    },
+                    {
+                      "id": 22,
+                      "frame": 98,
+                      "direction": -1,
+                      "location": 0.14017
+                    },
+                    {
+                      "id": 10,
+                      "frame": 106,
+                      "direction": 1,
+                      "location": 0.48405
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 4,
+                  "reference": 0,
+                  "precision": 0.0,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": [
+                    {
+                      "id": 13,
+                      "frame": 9,
+                      "direction": 1,
+                      "location": 0.16302
+                    },
+                    {
+                      "id": 22,
+                      "frame": 29,
+                      "direction": -1,
+                      "location": 0.23165
+                    },
+                    {
+                      "id": 11,
+                      "frame": 69,
+                      "direction": 1,
+                      "location": 0.03155
+                    },
+                    {
+                      "id": 23,
+                      "frame": 85,
+                      "direction": 1,
+                      "location": 0.26616
+                    }
+                  ]
+                },
+                "40": {
+                  "tp": 1,
+                  "missed": 1,
+                  "extra": 4,
+                  "reference": 2,
+                  "precision": 0.2,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 30,
+                      "direction": 1,
+                      "location": 0.2331
+                    },
+                    {
+                      "id": 13,
+                      "frame": 32,
+                      "direction": 1,
+                      "location": 0.17727
+                    },
+                    {
+                      "id": 48,
+                      "frame": 50,
+                      "direction": -1,
+                      "location": 0.51265
+                    },
+                    {
+                      "id": 11,
+                      "frame": 89,
+                      "direction": 1,
+                      "location": 0.03554
+                    },
+                    {
+                      "id": 23,
+                      "frame": 134,
+                      "direction": 1,
+                      "location": 0.28552
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 2,
+                  "missed": 2,
+                  "extra": 8,
+                  "reference": 4,
+                  "precision": 0.2,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      3
+                    ],
+                    [
+                      1,
+                      4
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 43,
+                      "frame": 18,
+                      "direction": 1,
+                      "location": 0.50965
+                    },
+                    {
+                      "id": 28,
+                      "frame": 41,
+                      "direction": -1,
+                      "location": 0.08375
+                    },
+                    {
+                      "id": 13,
+                      "frame": 52,
+                      "direction": 1,
+                      "location": 0.22303
+                    },
+                    {
+                      "id": 32,
+                      "frame": 65,
+                      "direction": -1,
+                      "location": 0.30831
+                    },
+                    {
+                      "id": 3,
+                      "frame": 71,
+                      "direction": 1,
+                      "location": 0.3283
+                    },
+                    {
+                      "id": 11,
+                      "frame": 103,
+                      "direction": 1,
+                      "location": 0.06666
+                    },
+                    {
+                      "id": 76,
+                      "frame": 122,
+                      "direction": -1,
+                      "location": 0.81395
+                    },
+                    {
+                      "id": 77,
+                      "frame": 126,
+                      "direction": -1,
+                      "location": 0.87093
+                    },
+                    {
+                      "id": 97,
+                      "frame": 135,
+                      "direction": -1,
+                      "location": 0.22763
+                    },
+                    {
+                      "id": 23,
+                      "frame": 154,
+                      "direction": 1,
+                      "location": 0.34614
+                    }
+                  ]
+                }
+              }
+            },
+            "geometry": {
+              "total": {
+                "tp": 2,
+                "missed": 6,
+                "extra": 0,
+                "reference": 8,
+                "precision": 1.0,
+                "recall": 0.25
+              },
+              "lines": {
+                "-80": {
+                  "tp": 0,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 1,
+                  "precision": null,
+                  "recall": 0.0,
+                  "paired": [],
+                  "predicted": []
+                },
+                "-40": {
+                  "tp": 1,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 1,
+                  "precision": 1.0,
+                  "recall": 1.0,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 8,
+                      "frame": 62,
+                      "direction": 1,
+                      "location": 0.03495
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "40": {
+                  "tp": 1,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 2,
+                  "precision": 1.0,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 30,
+                      "direction": 1,
+                      "location": 0.2331
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 0,
+                  "missed": 4,
+                  "extra": 0,
+                  "reference": 4,
+                  "precision": null,
+                  "recall": 0.0,
+                  "paired": [],
+                  "predicted": []
+                }
+              }
+            },
+            "native": {
+              "total": {
+                "tp": 3,
+                "missed": 5,
+                "extra": 2,
+                "reference": 8,
+                "precision": 0.6,
+                "recall": 0.375
+              },
+              "lines": {
+                "-80": {
+                  "tp": 0,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 1,
+                  "precision": null,
+                  "recall": 0.0,
+                  "paired": [],
+                  "predicted": []
+                },
+                "-40": {
+                  "tp": 1,
+                  "missed": 0,
+                  "extra": 1,
+                  "reference": 1,
+                  "precision": 0.5,
+                  "recall": 1.0,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 8,
+                      "frame": 62,
+                      "direction": 1,
+                      "location": 0.03495
+                    },
+                    {
+                      "id": 61,
+                      "frame": 97,
+                      "direction": 1,
+                      "location": 0.03941
+                    }
+                  ]
+                },
+                "0": {
+                  "tp": 0,
+                  "missed": 0,
+                  "extra": 0,
+                  "reference": 0,
+                  "precision": null,
+                  "recall": null,
+                  "paired": [],
+                  "predicted": []
+                },
+                "40": {
+                  "tp": 1,
+                  "missed": 1,
+                  "extra": 0,
+                  "reference": 2,
+                  "precision": 1.0,
+                  "recall": 0.5,
+                  "paired": [
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 30,
+                      "direction": 1,
+                      "location": 0.2331
+                    }
+                  ]
+                },
+                "80": {
+                  "tp": 1,
+                  "missed": 3,
+                  "extra": 1,
+                  "reference": 4,
+                  "precision": 0.5,
+                  "recall": 0.25,
+                  "paired": [
+                    [
+                      1,
+                      0
+                    ]
+                  ],
+                  "predicted": [
+                    {
+                      "id": 3,
+                      "frame": 71,
+                      "direction": 1,
+                      "location": 0.3283
+                    },
+                    {
+                      "id": 97,
+                      "frame": 135,
+                      "direction": -1,
+                      "location": 0.22763
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "limitations": "Exploratory parallel lines chosen after the primary test. A walker can contribute multiple times. Native votes use VisDrone-specific detector outputs, unavailable in the Bengaluru model. Gate times are offline estimates requiring subsequent observations. No collision or visibility labels."
+}

@@ -1,0 +1,100 @@
+{
+  "frames": 446,
+  "fps": 20,
+  "video": "af7b8cd3e9f32ed60a34d580befa0726bfa8b7cc3d4260e54e09b6d8badda173",
+  "report": "c31e5b165ac850b4c2e296bb7dcbc7d16a4b68d4018ed8d570dc2f5e5fe59b58",
+  "code": "c7666385c23d00206ba80fd6e829bc98f8fd1467abc7096f462e03b1748ace23",
+  "notes": "Two illustrative pedestrians selected after scoring, shown for the full length of each clip. Reference labels select crops and matches at IoU >= 0.50. Grey boxes are labels only. Short trails use matched screen coordinates, including camera movement. All people includes the separate VisDrone people category. Second method uses max_age=9.",
+  "scenes": {
+    "junction": {
+      "source": {
+        "scene": "uav0000138_00000_v",
+        "split": "train",
+        "frames": 213,
+        "source": "https://github.com/VisDrone/VisDrone-Dataset",
+        "labels": "b74b3b640d9324b794a9dad7769307694e1855c8ac2f1d328b3c98dd3d13f352",
+        "detections": "7ded366e27178f335f4f2e2b9c055d88aae56d2c5188477cdc8ac64e842c4bbf",
+        "fps": 20,
+        "clock": "preview",
+        "video": "9ee54cf8dac673ff5216757b92173d5e36d10ec4bea55730005e129d8daffcf0"
+      },
+      "reference": 57,
+      "last_line_frame": 192,
+      "measurements": {
+        "current": {
+          "all_changes": 256,
+          "through_line_window": 191,
+          "selected_changes": [
+            16,
+            84,
+            90,
+            91,
+            200,
+            201,
+            202
+          ],
+          "matched_frames": 167
+        },
+        "oc_long": {
+          "all_changes": 332,
+          "through_line_window": 193,
+          "selected_changes": [
+            16,
+            199,
+            200,
+            201,
+            202,
+            203
+          ],
+          "matched_frames": 167
+        }
+      }
+    },
+    "crossing": {
+      "source": {
+        "scene": "uav0000137_00458_v",
+        "split": "val",
+        "frames": 233,
+        "source": "https://github.com/VisDrone/VisDrone-Dataset",
+        "labels": "99b44aeaee322618f87d53ae36e5b6a3848a4f4de495f7076237bb6c4ff24679",
+        "detections": "3c0066989a0f93c98ebe3b5beec64aa452e30504539638fd57a70aa15f4883ec",
+        "fps": 20,
+        "clock": "preview",
+        "video": "073a04730ed3932ffffa055761225117a9f6248b1da4abd0acaee0bf4c9299ba"
+      },
+      "reference": 62,
+      "last_line_frame": 160,
+      "measurements": {
+        "current": {
+          "all_changes": 183,
+          "through_line_window": 67,
+          "selected_changes": [],
+          "matched_frames": 231
+        },
+        "oc_long": {
+          "all_changes": 543,
+          "through_line_window": 159,
+          "selected_changes": [
+            116,
+            117,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210,
+            211,
+            212
+          ],
+          "matched_frames": 231
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7156 @@
+{
+  "site": "Subedar Chatram Road",
+  "reference": "7717fd5d249590da2a5a6e9659a6fb1dd5e077805ae99dc30bdb06f1c21708f1",
+  "reference_frame": 0,
+  "primary": "rider-hold-v3",
+  "seconds": 119.533,
+  "status": "candidate",
+  "selected": {
+    "bounds": [
+      1.875,
+      2.375
+    ],
+    "polygon_in_reference": [
+      [
+        258.5,
+        881.1
+      ],
+      [
+        843.0,
+        941.3
+      ],
+      [
+        989.1,
+        1114.4
+      ],
+      [
+        277.5,
+        1040.0
+      ]
+    ],
+    "traces": [
+      "blr3-2-162",
+      "blr3-171-437",
+      "blr3-256-672",
+      "blr3-242-703",
+      "blr3-274-749",
+      "blr3-291-1074",
+      "blr3-374-1131",
+      "blr3-394-1195",
+      "blr3-463-1537",
+      "blr3-549-1849",
+      "blr3-555-1972",
+      "blr3-645-2302",
+      "blr15-105-180",
+      "blr15-152-319",
+      "blr15-150-506"
+    ],
+    "check": "Walk both kerbs opposite this band. Count where people enter and leave. Check whether waiting vehicles screen walking routes from turning traffic. Repeat at other times before proposing any street change."
+  },
+  "sensitivity": {
+    "shifted_grid": {
+      "status": "candidate",
+      "leaders": [
+        [
+          1.8125,
+          2.3125
+        ]
+      ]
+    },
+    "fixed_bands": {
+      "status": "candidate",
+      "leaders": [
+        [
+          2.0,
+          2.5
+        ]
+      ]
+    },
+    "double_width": {
+      "status": "tied",
+      "leaders": [
+        [
+          1.375,
+          2.375
+        ],
+        [
+          1.5,
+          2.5
+        ]
+      ]
+    },
+    "blr3": {
+      "status": "candidate",
+      "leaders": [
+        [
+          1.875,
+          2.375
+        ]
+      ]
+    },
+    "blr15": {
+      "status": "candidate",
+      "leaders": [
+        [
+          1.875,
+          2.375
+        ]
+      ]
+    },
+    "rider-hold-v3": {
+      "status": "candidate",
+      "leaders": [
+        [
+          1.875,
+          2.375
+        ]
+      ]
+    },
+    "focus-same-settings": {
+      "status": "candidate",
+      "leaders": [
+        [
+          1.625,
+          2.125
+        ]
+      ]
+    },
+    "speed-replay-960": {
+      "status": "candidate",
+      "leaders": [
+        [
+          1.875,
+          2.375
+        ]
+      ]
+    },
+    "speed-replay-768": {
+      "status": "candidate",
+      "leaders": [
+        [
+          1.875,
+          2.375
+        ]
+      ]
+    }
+  },
+  "inputs": {
+    "rider-hold-v3": {
+      "blr3": {
+        "model": "yolo26m-seg.pt",
+        "side": 1536,
+        "hash": "16b636f04e8fb6a325b3370f22dc5e5535ff473e384f4d041fd28d788f6ee9f5",
+        "report": "3aef35fb913a817d2bca3e6c6a2c4e80790a300116ae94d3d18e419bc0bacde5",
+        "evidence_id": "8b3807b12b94cb6e471f546f6c61695187077c6a6c8cc35c541df5a55f8d8fc8",
+        "source": "7717fd5d249590da2a5a6e9659a6fb1dd5e077805ae99dc30bdb06f1c21708f1",
+        "time_s": 86.033,
+        "frames": 2581,
+        "partial": 8,
+        "registered": 2581,
+        "unlinked_events": [
+          "E001",
+          "E008",
+          "E009",
+          "E010",
+          "E012",
+          "E013",
+          "E015",
+          "E018",
+          "E019",
+          "E020",
+          "E021",
+          "E023",
+          "E025"
+        ],
+        "passages": 30,
+        "flagged": 5,
+        "actors": 29,
+        "pairs": 12,
+        "cues": 12,
+        "share": 0.1667,
+        "descriptive_95": [
+          0.0734,
+          0.3356
+        ],
+        "increasing": 19
+      },
+      "blr15": {
+        "model": "yolo26m-seg.pt",
+        "side": 1536,
+        "hash": "16b636f04e8fb6a325b3370f22dc5e5535ff473e384f4d041fd28d788f6ee9f5",
+        "report": "5803067be8375b57a388299919fd4ef73deb560a3510fd8cb719072900f95ae5",
+        "evidence_id": "81fb2f1a2112bcc93cf7c18a6e32d20709fabc9c6012f632d898cfdbc38227d5",
+        "source": "53917d26228a651bcf2a3f355c487067d782262819c203f9fb20b7ea2899c7b9",
+        "time_s": 33.5,
+        "frames": 1005,
+        "partial": 2,
+        "registered": 1005,
+        "unlinked_events": [
+          "E001",
+          "E003",
+          "E007",
+          "E008",
+          "E012",
+          "E014",
+          "E016",
+          "E017",
+          "E018",
+          "E019"
+        ],
+        "passages": 7,
+        "flagged": 5,
+        "actors": 7,
+        "pairs": 9,
+        "cues": 9,
+        "share": 0.7143,
+        "descriptive_95": [
+          0.3589,
+          0.9178
+        ],
+        "increasing": 2
+      }
+    },
+    "focus-same-settings": {
+      "blr3": {
+        "model": "yolo11l.pt",
+        "side": 960,
+        "hash": "9ebd0e09d59811db4b1d61e2bc6730649608b1ac47f8dd01e2da6bca7c20023f",
+        "report": "a6523dc166e6ffd265a1fdc5b13880fba4948ba62eae68e932cc62c02556f11d",
+        "evidence_id": "008403770d92b3e79c6176f2e0ec27c5b409b367030ea56668b1cf5424115cba",
+        "source": "7717fd5d249590da2a5a6e9659a6fb1dd5e077805ae99dc30bdb06f1c21708f1",
+        "time_s": 86.033,
+        "frames": 2581,
+        "partial": 5,
+        "registered": 2581,
+        "unlinked_events": [
+          "E002",
+          "E011",
+          "E012",
+          "E013",
+          "E014",
+          "E018",
+          "E019",
+          "E020",
+          "E021",
+          "E022"
+        ],
+        "passages": 31,
+        "flagged": 7,
+        "actors": 31,
+        "pairs": 13,
+        "cues": 13,
+        "share": 0.2258,
+        "descriptive_95": [
+          0.114,
+          0.3981
+        ],
+        "increasing": 21
+      },
+      "blr15": {
+        "model": "yolo11l.pt",
+        "side": 960,
+        "hash": "9ebd0e09d59811db4b1d61e2bc6730649608b1ac47f8dd01e2da6bca7c20023f",
+        "report": "2c4d7c24fe22ff647f3d905fb5d9b825c7c2a58c60f3e92072b2c6ae4a3968f2",
+        "evidence_id": "dee4a3a68eb177362dff4ccd836ce59003c98e27ed787fc3ba211f1464f41e86",
+        "source": "53917d26228a651bcf2a3f355c487067d782262819c203f9fb20b7ea2899c7b9",
+        "time_s": 33.5,
+        "frames": 1005,
+        "partial": 1,
+        "registered": 1005,
+        "unlinked_events": [
+          "E002",
+          "E004",
+          "E008",
+          "E011",
+          "E012",
+          "E013",
+          "E014",
+          "E015"
+        ],
+        "passages": 10,
+        "flagged": 5,
+        "actors": 10,
+        "pairs": 7,
+        "cues": 7,
+        "share": 0.5,
+        "descriptive_95": [
+          0.2366,
+          0.7634
+        ],
+        "increasing": 4
+      }
+    },
+    "speed-replay-960": {
+      "blr3": {
+        "model": "yolo26s.pt",
+        "side": 960,
+        "hash": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+        "report": "400e6524a05b01a3f3271ff0fe6718c6ece017369e46c8df57130d3477c388d9",
+        "evidence_id": "e7aee71c453ecb21b624b231b50f974851d1e97e82e539d09a01a2d2f7f090bc",
+        "source": "7717fd5d249590da2a5a6e9659a6fb1dd5e077805ae99dc30bdb06f1c21708f1",
+        "time_s": 86.033,
+        "frames": 2581,
+        "partial": 5,
+        "registered": 2581,
+        "unlinked_events": [
+          "E001",
+          "E002",
+          "E010",
+          "E013",
+          "E014",
+          "E015",
+          "E016",
+          "E017"
+        ],
+        "passages": 30,
+        "flagged": 4,
+        "actors": 30,
+        "pairs": 9,
+        "cues": 9,
+        "share": 0.1333,
+        "descriptive_95": [
+          0.0531,
+          0.2968
+        ],
+        "increasing": 21
+      },
+      "blr15": {
+        "model": "yolo26s.pt",
+        "side": 960,
+        "hash": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+        "report": "8fa8dc086f0f5ce305caa6483c8468737e0373d54ccfab9f0a5938f592d9bfda",
+        "evidence_id": "45ea685f12cef82240fb521831416b6d4d2ba42f4cf92e8d4d75a05867c93b0e",
+        "source": "53917d26228a651bcf2a3f355c487067d782262819c203f9fb20b7ea2899c7b9",
+        "time_s": 33.5,
+        "frames": 1005,
+        "partial": 3,
+        "registered": 1005,
+        "unlinked_events": [
+          "E001",
+          "E005",
+          "E006",
+          "E007"
+        ],
+        "passages": 9,
+        "flagged": 3,
+        "actors": 9,
+        "pairs": 3,
+        "cues": 3,
+        "share": 0.3333,
+        "descriptive_95": [
+          0.1206,
+          0.6458
+        ],
+        "increasing": 3
+      }
+    },
+    "speed-replay-768": {
+      "blr3": {
+        "model": "yolo26s.pt",
+        "side": 768,
+        "hash": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+        "report": "fc69954384fb30e5c5ebd902f22c83e9ea1afbd5eaa5e5ff2e34b0518f68f486",
+        "evidence_id": "3930e67b64cb28414b0c27a432084dcb899bed70bf9f257f3b74b73f827a6318",
+        "source": "7717fd5d249590da2a5a6e9659a6fb1dd5e077805ae99dc30bdb06f1c21708f1",
+        "time_s": 86.033,
+        "frames": 2581,
+        "partial": 8,
+        "registered": 2581,
+        "unlinked_events": [
+          "E001",
+          "E002",
+          "E009",
+          "E010",
+          "E011",
+          "E013",
+          "E014",
+          "E015",
+          "E017"
+        ],
+        "passages": 25,
+        "flagged": 5,
+        "actors": 25,
+        "pairs": 9,
+        "cues": 9,
+        "share": 0.2,
+        "descriptive_95": [
+          0.0886,
+          0.3913
+        ],
+        "increasing": 18
+      },
+      "blr15": {
+        "model": "yolo26s.pt",
+        "side": 768,
+        "hash": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+        "report": "4cb85eee0bfbfdb316013c4d681f6e34167186f15b860c52670eeff095de6b23",
+        "evidence_id": "03855c159cf6f965f654318099c27e5befc94c55f71eed87c5e45b126cbfa459",
+        "source": "53917d26228a651bcf2a3f355c487067d782262819c203f9fb20b7ea2899c7b9",
+        "time_s": 33.5,
+        "frames": 1005,
+        "partial": 1,
+        "registered": 1005,
+        "unlinked_events": [
+          "E001",
+          "E002",
+          "E006",
+          "E007",
+          "E008",
+          "E009"
+        ],
+        "passages": 8,
+        "flagged": 3,
+        "actors": 8,
+        "pairs": 3,
+        "cues": 3,
+        "share": 0.375,
+        "descriptive_95": [
+          0.1368,
+          0.6943
+        ],
+        "increasing": 3
+      }
+    }
+  },
+  "method": "Exploratory scan. A passage crosses the modelled road centre during a continuous lateral track. A flag is a moving-vehicle cue anywhere on that passage. Count each passage once. Slide a half-road-width band every eighth of a width. Require evidence in each clip and run. Rank by the smallest flagged count across runs, then the smallest passage count. Abstain on a tie.",
+  "limits": "Two recordings of one street. Counts can split or miss people. Midpoints do not determine kerb entry. Windows overlap. Wilson intervals describe sample proportions only. Clips, detector runs and walkers are correlated. No validated conflict rate or safe crossing location.",
+  "scan": {
+    "status": "candidate",
+    "leaders": [
+      [
+        1.875,
+        2.375
+      ]
+    ],
+    "windows": [
+      {
+        "bounds": [
+          1.875,
+          2.375
+        ],
+        "repeated": true,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 15,
+            "flagged": 6,
+            "actors": 15,
+            "pairs": 15,
+            "cues": 15,
+            "share": 0.4,
+            "descriptive_95": [
+              0.1982,
+              0.6425
+            ],
+            "increasing": 10,
+            "by_clip": {
+              "blr3": {
+                "passages": 12,
+                "flagged": 3,
+                "actors": 12,
+                "pairs": 9,
+                "cues": 9,
+                "share": 0.25,
+                "descriptive_95": [
+                  0.0889,
+                  0.5323
+                ],
+                "increasing": 9
+              },
+              "blr15": {
+                "passages": 3,
+                "flagged": 3,
+                "actors": 3,
+                "pairs": 6,
+                "cues": 6,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.4385,
+                  1.0
+                ],
+                "increasing": 1
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 20,
+            "flagged": 8,
+            "actors": 20,
+            "pairs": 16,
+            "cues": 16,
+            "share": 0.4,
+            "descriptive_95": [
+              0.2188,
+              0.6134
+            ],
+            "increasing": 13,
+            "by_clip": {
+              "blr3": {
+                "passages": 17,
+                "flagged": 5,
+                "actors": 17,
+                "pairs": 11,
+                "cues": 11,
+                "share": 0.2941,
+                "descriptive_95": [
+                  0.1328,
+                  0.5313
+                ],
+                "increasing": 12
+              },
+              "blr15": {
+                "passages": 3,
+                "flagged": 3,
+                "actors": 3,
+                "pairs": 5,
+                "cues": 5,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.4385,
+                  1.0
+                ],
+                "increasing": 1
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 17,
+            "flagged": 6,
+            "actors": 17,
+            "pairs": 11,
+            "cues": 11,
+            "share": 0.3529,
+            "descriptive_95": [
+              0.1731,
+              0.587
+            ],
+            "increasing": 11,
+            "by_clip": {
+              "blr3": {
+                "passages": 14,
+                "flagged": 4,
+                "actors": 14,
+                "pairs": 9,
+                "cues": 9,
+                "share": 0.2857,
+                "descriptive_95": [
+                  0.1172,
+                  0.5465
+                ],
+                "increasing": 10
+              },
+              "blr15": {
+                "passages": 3,
+                "flagged": 2,
+                "actors": 3,
+                "pairs": 2,
+                "cues": 2,
+                "share": 0.6667,
+                "descriptive_95": [
+                  0.2077,
+                  0.9385
+                ],
+                "increasing": 1
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 13,
+            "flagged": 6,
+            "actors": 13,
+            "pairs": 10,
+            "cues": 10,
+            "share": 0.4615,
+            "descriptive_95": [
+              0.2321,
+              0.7086
+            ],
+            "increasing": 9,
+            "by_clip": {
+              "blr3": {
+                "passages": 10,
+                "flagged": 4,
+                "actors": 10,
+                "pairs": 8,
+                "cues": 8,
+                "share": 0.4,
+                "descriptive_95": [
+                  0.1682,
+                  0.6873
+                ],
+                "increasing": 8
+              },
+              "blr15": {
+                "passages": 3,
+                "flagged": 2,
+                "actors": 3,
+                "pairs": 2,
+                "cues": 2,
+                "share": 0.6667,
+                "descriptive_95": [
+                  0.2077,
+                  0.9385
+                ],
+                "increasing": 1
+              }
+            }
+          }
+        },
+        "minimum_flagged": 6,
+        "minimum_passages": 13
+      },
+      {
+        "bounds": [
+          1.75,
+          2.25
+        ],
+        "repeated": true,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 16,
+            "flagged": 4,
+            "actors": 16,
+            "pairs": 8,
+            "cues": 8,
+            "share": 0.25,
+            "descriptive_95": [
+              0.1018,
+              0.495
+            ],
+            "increasing": 13,
+            "by_clip": {
+              "blr3": {
+                "passages": 14,
+                "flagged": 2,
+                "actors": 14,
+                "pairs": 4,
+                "cues": 4,
+                "share": 0.1429,
+                "descriptive_95": [
+                  0.0401,
+                  0.3994
+                ],
+                "increasing": 12
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 2,
+                "actors": 2,
+                "pairs": 4,
+                "cues": 4,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.3424,
+                  1.0
+                ],
+                "increasing": 1
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 22,
+            "flagged": 7,
+            "actors": 22,
+            "pairs": 9,
+            "cues": 9,
+            "share": 0.3182,
+            "descriptive_95": [
+              0.1636,
+              0.5268
+            ],
+            "increasing": 17,
+            "by_clip": {
+              "blr3": {
+                "passages": 18,
+                "flagged": 4,
+                "actors": 18,
+                "pairs": 5,
+                "cues": 5,
+                "share": 0.2222,
+                "descriptive_95": [
+                  0.09,
+                  0.4521
+                ],
+                "increasing": 14
+              },
+              "blr15": {
+                "passages": 4,
+                "flagged": 3,
+                "actors": 4,
+                "pairs": 4,
+                "cues": 4,
+                "share": 0.75,
+                "descriptive_95": [
+                  0.3006,
+                  0.9544
+                ],
+                "increasing": 3
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 19,
+            "flagged": 4,
+            "actors": 19,
+            "pairs": 4,
+            "cues": 4,
+            "share": 0.2105,
+            "descriptive_95": [
+              0.0851,
+              0.4333
+            ],
+            "increasing": 15,
+            "by_clip": {
+              "blr3": {
+                "passages": 16,
+                "flagged": 3,
+                "actors": 16,
+                "pairs": 3,
+                "cues": 3,
+                "share": 0.1875,
+                "descriptive_95": [
+                  0.0659,
+                  0.4301
+                ],
+                "increasing": 13
+              },
+              "blr15": {
+                "passages": 3,
+                "flagged": 1,
+                "actors": 3,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.3333,
+                "descriptive_95": [
+                  0.0615,
+                  0.7923
+                ],
+                "increasing": 2
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 16,
+            "flagged": 4,
+            "actors": 16,
+            "pairs": 4,
+            "cues": 4,
+            "share": 0.25,
+            "descriptive_95": [
+              0.1018,
+              0.495
+            ],
+            "increasing": 14,
+            "by_clip": {
+              "blr3": {
+                "passages": 13,
+                "flagged": 3,
+                "actors": 13,
+                "pairs": 3,
+                "cues": 3,
+                "share": 0.2308,
+                "descriptive_95": [
+                  0.0818,
+                  0.5026
+                ],
+                "increasing": 12
+              },
+              "blr15": {
+                "passages": 3,
+                "flagged": 1,
+                "actors": 3,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.3333,
+                "descriptive_95": [
+                  0.0615,
+                  0.7923
+                ],
+                "increasing": 2
+              }
+            }
+          }
+        },
+        "minimum_flagged": 4,
+        "minimum_passages": 16
+      },
+      {
+        "bounds": [
+          1.625,
+          2.125
+        ],
+        "repeated": true,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 14,
+            "flagged": 4,
+            "actors": 14,
+            "pairs": 8,
+            "cues": 8,
+            "share": 0.2857,
+            "descriptive_95": [
+              0.1172,
+              0.5465
+            ],
+            "increasing": 13,
+            "by_clip": {
+              "blr3": {
+                "passages": 12,
+                "flagged": 2,
+                "actors": 12,
+                "pairs": 4,
+                "cues": 4,
+                "share": 0.1667,
+                "descriptive_95": [
+                  0.047,
+                  0.448
+                ],
+                "increasing": 11
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 2,
+                "actors": 2,
+                "pairs": 4,
+                "cues": 4,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.3424,
+                  1.0
+                ],
+                "increasing": 2
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 22,
+            "flagged": 8,
+            "actors": 22,
+            "pairs": 10,
+            "cues": 10,
+            "share": 0.3636,
+            "descriptive_95": [
+              0.1973,
+              0.5705
+            ],
+            "increasing": 19,
+            "by_clip": {
+              "blr3": {
+                "passages": 18,
+                "flagged": 5,
+                "actors": 18,
+                "pairs": 6,
+                "cues": 6,
+                "share": 0.2778,
+                "descriptive_95": [
+                  0.125,
+                  0.5087
+                ],
+                "increasing": 15
+              },
+              "blr15": {
+                "passages": 4,
+                "flagged": 3,
+                "actors": 4,
+                "pairs": 4,
+                "cues": 4,
+                "share": 0.75,
+                "descriptive_95": [
+                  0.3006,
+                  0.9544
+                ],
+                "increasing": 4
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 18,
+            "flagged": 5,
+            "actors": 18,
+            "pairs": 5,
+            "cues": 5,
+            "share": 0.2778,
+            "descriptive_95": [
+              0.125,
+              0.5087
+            ],
+            "increasing": 16,
+            "by_clip": {
+              "blr3": {
+                "passages": 15,
+                "flagged": 3,
+                "actors": 15,
+                "pairs": 3,
+                "cues": 3,
+                "share": 0.2,
+                "descriptive_95": [
+                  0.0705,
+                  0.4519
+                ],
+                "increasing": 13
+              },
+              "blr15": {
+                "passages": 3,
+                "flagged": 2,
+                "actors": 3,
+                "pairs": 2,
+                "cues": 2,
+                "share": 0.6667,
+                "descriptive_95": [
+                  0.2077,
+                  0.9385
+                ],
+                "increasing": 3
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 16,
+            "flagged": 4,
+            "actors": 16,
+            "pairs": 4,
+            "cues": 4,
+            "share": 0.25,
+            "descriptive_95": [
+              0.1018,
+              0.495
+            ],
+            "increasing": 15,
+            "by_clip": {
+              "blr3": {
+                "passages": 13,
+                "flagged": 2,
+                "actors": 13,
+                "pairs": 2,
+                "cues": 2,
+                "share": 0.1538,
+                "descriptive_95": [
+                  0.0433,
+                  0.4223
+                ],
+                "increasing": 12
+              },
+              "blr15": {
+                "passages": 3,
+                "flagged": 2,
+                "actors": 3,
+                "pairs": 2,
+                "cues": 2,
+                "share": 0.6667,
+                "descriptive_95": [
+                  0.2077,
+                  0.9385
+                ],
+                "increasing": 3
+              }
+            }
+          }
+        },
+        "minimum_flagged": 4,
+        "minimum_passages": 14
+      },
+      {
+        "bounds": [
+          2.0,
+          2.5
+        ],
+        "repeated": true,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 10,
+            "flagged": 5,
+            "actors": 9,
+            "pairs": 12,
+            "cues": 12,
+            "share": 0.5,
+            "descriptive_95": [
+              0.2366,
+              0.7634
+            ],
+            "increasing": 5,
+            "by_clip": {
+              "blr3": {
+                "passages": 8,
+                "flagged": 3,
+                "actors": 7,
+                "pairs": 9,
+                "cues": 9,
+                "share": 0.375,
+                "descriptive_95": [
+                  0.1368,
+                  0.6943
+                ],
+                "increasing": 5
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 2,
+                "actors": 2,
+                "pairs": 3,
+                "cues": 3,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.3424,
+                  1.0
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 10,
+            "flagged": 5,
+            "actors": 10,
+            "pairs": 12,
+            "cues": 12,
+            "share": 0.5,
+            "descriptive_95": [
+              0.2366,
+              0.7634
+            ],
+            "increasing": 5,
+            "by_clip": {
+              "blr3": {
+                "passages": 8,
+                "flagged": 3,
+                "actors": 8,
+                "pairs": 9,
+                "cues": 9,
+                "share": 0.375,
+                "descriptive_95": [
+                  0.1368,
+                  0.6943
+                ],
+                "increasing": 5
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 2,
+                "actors": 2,
+                "pairs": 3,
+                "cues": 3,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.3424,
+                  1.0
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 9,
+            "flagged": 4,
+            "actors": 9,
+            "pairs": 9,
+            "cues": 9,
+            "share": 0.4444,
+            "descriptive_95": [
+              0.1888,
+              0.7333
+            ],
+            "increasing": 5,
+            "by_clip": {
+              "blr3": {
+                "passages": 7,
+                "flagged": 3,
+                "actors": 7,
+                "pairs": 8,
+                "cues": 8,
+                "share": 0.4286,
+                "descriptive_95": [
+                  0.1582,
+                  0.7495
+                ],
+                "increasing": 5
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 6,
+            "flagged": 4,
+            "actors": 6,
+            "pairs": 8,
+            "cues": 8,
+            "share": 0.6667,
+            "descriptive_95": [
+              0.3,
+              0.9032
+            ],
+            "increasing": 3,
+            "by_clip": {
+              "blr3": {
+                "passages": 4,
+                "flagged": 3,
+                "actors": 4,
+                "pairs": 7,
+                "cues": 7,
+                "share": 0.75,
+                "descriptive_95": [
+                  0.3006,
+                  0.9544
+                ],
+                "increasing": 3
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 4,
+        "minimum_passages": 6
+      },
+      {
+        "bounds": [
+          2.125,
+          2.625
+        ],
+        "repeated": true,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 6,
+            "flagged": 3,
+            "actors": 6,
+            "pairs": 8,
+            "cues": 8,
+            "share": 0.5,
+            "descriptive_95": [
+              0.1876,
+              0.8124
+            ],
+            "increasing": 1,
+            "by_clip": {
+              "blr3": {
+                "passages": 4,
+                "flagged": 1,
+                "actors": 4,
+                "pairs": 5,
+                "cues": 5,
+                "share": 0.25,
+                "descriptive_95": [
+                  0.0456,
+                  0.6994
+                ],
+                "increasing": 1
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 2,
+                "actors": 2,
+                "pairs": 3,
+                "cues": 3,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.3424,
+                  1.0
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 5,
+            "flagged": 3,
+            "actors": 5,
+            "pairs": 9,
+            "cues": 9,
+            "share": 0.6,
+            "descriptive_95": [
+              0.2307,
+              0.8824
+            ],
+            "increasing": 1,
+            "by_clip": {
+              "blr3": {
+                "passages": 3,
+                "flagged": 1,
+                "actors": 3,
+                "pairs": 6,
+                "cues": 6,
+                "share": 0.3333,
+                "descriptive_95": [
+                  0.0615,
+                  0.7923
+                ],
+                "increasing": 1
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 2,
+                "actors": 2,
+                "pairs": 3,
+                "cues": 3,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.3424,
+                  1.0
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 5,
+            "flagged": 2,
+            "actors": 5,
+            "pairs": 7,
+            "cues": 7,
+            "share": 0.4,
+            "descriptive_95": [
+              0.1176,
+              0.7693
+            ],
+            "increasing": 1,
+            "by_clip": {
+              "blr3": {
+                "passages": 3,
+                "flagged": 1,
+                "actors": 3,
+                "pairs": 6,
+                "cues": 6,
+                "share": 0.3333,
+                "descriptive_95": [
+                  0.0615,
+                  0.7923
+                ],
+                "increasing": 1
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 4,
+            "flagged": 3,
+            "actors": 4,
+            "pairs": 7,
+            "cues": 7,
+            "share": 0.75,
+            "descriptive_95": [
+              0.3006,
+              0.9544
+            ],
+            "increasing": 1,
+            "by_clip": {
+              "blr3": {
+                "passages": 2,
+                "flagged": 2,
+                "actors": 2,
+                "pairs": 6,
+                "cues": 6,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.3424,
+                  1.0
+                ],
+                "increasing": 1
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 2,
+        "minimum_passages": 4
+      },
+      {
+        "bounds": [
+          2.25,
+          2.75
+        ],
+        "repeated": true,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 5,
+            "flagged": 4,
+            "actors": 5,
+            "pairs": 11,
+            "cues": 11,
+            "share": 0.8,
+            "descriptive_95": [
+              0.3755,
+              0.9638
+            ],
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 3,
+                "flagged": 2,
+                "actors": 3,
+                "pairs": 7,
+                "cues": 7,
+                "share": 0.6667,
+                "descriptive_95": [
+                  0.2077,
+                  0.9385
+                ],
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 2,
+                "actors": 2,
+                "pairs": 4,
+                "cues": 4,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.3424,
+                  1.0
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 4,
+            "flagged": 2,
+            "actors": 4,
+            "pairs": 8,
+            "cues": 8,
+            "share": 0.5,
+            "descriptive_95": [
+              0.15,
+              0.85
+            ],
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 6,
+                "cues": 6,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 2,
+                "cues": 2,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 4,
+            "flagged": 2,
+            "actors": 4,
+            "pairs": 7,
+            "cues": 7,
+            "share": 0.5,
+            "descriptive_95": [
+              0.15,
+              0.85
+            ],
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 6,
+                "cues": 6,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 4,
+            "flagged": 2,
+            "actors": 4,
+            "pairs": 6,
+            "cues": 6,
+            "share": 0.5,
+            "descriptive_95": [
+              0.15,
+              0.85
+            ],
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 5,
+                "cues": 5,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 2,
+        "minimum_passages": 4
+      },
+      {
+        "bounds": [
+          1.5,
+          2.0
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 15,
+            "flagged": 2,
+            "actors": 15,
+            "pairs": 4,
+            "cues": 4,
+            "share": 0.1333,
+            "descriptive_95": [
+              0.0374,
+              0.3788
+            ],
+            "increasing": 12,
+            "by_clip": {
+              "blr3": {
+                "passages": 13,
+                "flagged": 0,
+                "actors": 13,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.2281
+                ],
+                "increasing": 10
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 2,
+                "actors": 2,
+                "pairs": 4,
+                "cues": 4,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.3424,
+                  1.0
+                ],
+                "increasing": 2
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 20,
+            "flagged": 6,
+            "actors": 20,
+            "pairs": 7,
+            "cues": 7,
+            "share": 0.3,
+            "descriptive_95": [
+              0.1455,
+              0.519
+            ],
+            "increasing": 17,
+            "by_clip": {
+              "blr3": {
+                "passages": 16,
+                "flagged": 3,
+                "actors": 16,
+                "pairs": 3,
+                "cues": 3,
+                "share": 0.1875,
+                "descriptive_95": [
+                  0.0659,
+                  0.4301
+                ],
+                "increasing": 13
+              },
+              "blr15": {
+                "passages": 4,
+                "flagged": 3,
+                "actors": 4,
+                "pairs": 4,
+                "cues": 4,
+                "share": 0.75,
+                "descriptive_95": [
+                  0.3006,
+                  0.9544
+                ],
+                "increasing": 4
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 18,
+            "flagged": 3,
+            "actors": 18,
+            "pairs": 3,
+            "cues": 3,
+            "share": 0.1667,
+            "descriptive_95": [
+              0.0584,
+              0.3922
+            ],
+            "increasing": 15,
+            "by_clip": {
+              "blr3": {
+                "passages": 15,
+                "flagged": 1,
+                "actors": 15,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.0667,
+                "descriptive_95": [
+                  0.0119,
+                  0.2982
+                ],
+                "increasing": 12
+              },
+              "blr15": {
+                "passages": 3,
+                "flagged": 2,
+                "actors": 3,
+                "pairs": 2,
+                "cues": 2,
+                "share": 0.6667,
+                "descriptive_95": [
+                  0.2077,
+                  0.9385
+                ],
+                "increasing": 3
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 17,
+            "flagged": 3,
+            "actors": 17,
+            "pairs": 3,
+            "cues": 3,
+            "share": 0.1765,
+            "descriptive_95": [
+              0.0619,
+              0.4103
+            ],
+            "increasing": 15,
+            "by_clip": {
+              "blr3": {
+                "passages": 14,
+                "flagged": 1,
+                "actors": 14,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.0714,
+                "descriptive_95": [
+                  0.0127,
+                  0.3147
+                ],
+                "increasing": 12
+              },
+              "blr15": {
+                "passages": 3,
+                "flagged": 2,
+                "actors": 3,
+                "pairs": 2,
+                "cues": 2,
+                "share": 0.6667,
+                "descriptive_95": [
+                  0.2077,
+                  0.9385
+                ],
+                "increasing": 3
+              }
+            }
+          }
+        },
+        "minimum_flagged": 2,
+        "minimum_passages": 15
+      },
+      {
+        "bounds": [
+          1.375,
+          1.875
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 9,
+            "flagged": 1,
+            "actors": 9,
+            "pairs": 1,
+            "cues": 1,
+            "share": 0.1111,
+            "descriptive_95": [
+              0.0199,
+              0.435
+            ],
+            "increasing": 7,
+            "by_clip": {
+              "blr3": {
+                "passages": 8,
+                "flagged": 0,
+                "actors": 8,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.3244
+                ],
+                "increasing": 6
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 1,
+                "actors": 1,
+                "pairs": 1,
+                "cues": 1,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.2065,
+                  1.0
+                ],
+                "increasing": 1
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 10,
+            "flagged": 3,
+            "actors": 10,
+            "pairs": 3,
+            "cues": 3,
+            "share": 0.3,
+            "descriptive_95": [
+              0.1078,
+              0.6032
+            ],
+            "increasing": 9,
+            "by_clip": {
+              "blr3": {
+                "passages": 7,
+                "flagged": 1,
+                "actors": 7,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.1429,
+                "descriptive_95": [
+                  0.0257,
+                  0.5131
+                ],
+                "increasing": 6
+              },
+              "blr15": {
+                "passages": 3,
+                "flagged": 2,
+                "actors": 3,
+                "pairs": 2,
+                "cues": 2,
+                "share": 0.6667,
+                "descriptive_95": [
+                  0.2077,
+                  0.9385
+                ],
+                "increasing": 3
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 10,
+            "flagged": 1,
+            "actors": 10,
+            "pairs": 1,
+            "cues": 1,
+            "share": 0.1,
+            "descriptive_95": [
+              0.0179,
+              0.4042
+            ],
+            "increasing": 9,
+            "by_clip": {
+              "blr3": {
+                "passages": 8,
+                "flagged": 0,
+                "actors": 8,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.3244
+                ],
+                "increasing": 7
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 2
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 10,
+            "flagged": 1,
+            "actors": 10,
+            "pairs": 1,
+            "cues": 1,
+            "share": 0.1,
+            "descriptive_95": [
+              0.0179,
+              0.4042
+            ],
+            "increasing": 9,
+            "by_clip": {
+              "blr3": {
+                "passages": 8,
+                "flagged": 0,
+                "actors": 8,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.3244
+                ],
+                "increasing": 7
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 2
+              }
+            }
+          }
+        },
+        "minimum_flagged": 1,
+        "minimum_passages": 9
+      },
+      {
+        "bounds": [
+          1.25,
+          1.75
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 6,
+            "flagged": 1,
+            "actors": 6,
+            "pairs": 1,
+            "cues": 1,
+            "share": 0.1667,
+            "descriptive_95": [
+              0.0301,
+              0.5635
+            ],
+            "increasing": 4,
+            "by_clip": {
+              "blr3": {
+                "passages": 5,
+                "flagged": 0,
+                "actors": 5,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.4345
+                ],
+                "increasing": 3
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 1,
+                "actors": 1,
+                "pairs": 1,
+                "cues": 1,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.2065,
+                  1.0
+                ],
+                "increasing": 1
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 7,
+            "flagged": 2,
+            "actors": 7,
+            "pairs": 2,
+            "cues": 2,
+            "share": 0.2857,
+            "descriptive_95": [
+              0.0822,
+              0.6411
+            ],
+            "increasing": 5,
+            "by_clip": {
+              "blr3": {
+                "passages": 5,
+                "flagged": 1,
+                "actors": 5,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.2,
+                "descriptive_95": [
+                  0.0362,
+                  0.6245
+                ],
+                "increasing": 4
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 1
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 7,
+            "flagged": 1,
+            "actors": 7,
+            "pairs": 1,
+            "cues": 1,
+            "share": 0.1429,
+            "descriptive_95": [
+              0.0257,
+              0.5131
+            ],
+            "increasing": 5,
+            "by_clip": {
+              "blr3": {
+                "passages": 5,
+                "flagged": 0,
+                "actors": 5,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.4345
+                ],
+                "increasing": 4
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 1
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 5,
+            "flagged": 1,
+            "actors": 5,
+            "pairs": 1,
+            "cues": 1,
+            "share": 0.2,
+            "descriptive_95": [
+              0.0362,
+              0.6245
+            ],
+            "increasing": 4,
+            "by_clip": {
+              "blr3": {
+                "passages": 4,
+                "flagged": 0,
+                "actors": 4,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.4899
+                ],
+                "increasing": 3
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 1,
+                "actors": 1,
+                "pairs": 1,
+                "cues": 1,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.2065,
+                  1.0
+                ],
+                "increasing": 1
+              }
+            }
+          }
+        },
+        "minimum_flagged": 1,
+        "minimum_passages": 5
+      },
+      {
+        "bounds": [
+          2.625,
+          3.125
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 8,
+            "flagged": 3,
+            "actors": 8,
+            "pairs": 5,
+            "cues": 5,
+            "share": 0.375,
+            "descriptive_95": [
+              0.1368,
+              0.6943
+            ],
+            "increasing": 1,
+            "by_clip": {
+              "blr3": {
+                "passages": 6,
+                "flagged": 2,
+                "actors": 6,
+                "pairs": 3,
+                "cues": 3,
+                "share": 0.3333,
+                "descriptive_95": [
+                  0.0968,
+                  0.7
+                ],
+                "increasing": 1
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 2,
+                "cues": 2,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 7,
+            "flagged": 0,
+            "actors": 7,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.3543
+            ],
+            "increasing": 1,
+            "by_clip": {
+              "blr3": {
+                "passages": 5,
+                "flagged": 0,
+                "actors": 5,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.4345
+                ],
+                "increasing": 1
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 0,
+                "actors": 2,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.6576
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 7,
+            "flagged": 0,
+            "actors": 7,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.3543
+            ],
+            "increasing": 1,
+            "by_clip": {
+              "blr3": {
+                "passages": 5,
+                "flagged": 0,
+                "actors": 5,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.4345
+                ],
+                "increasing": 1
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 0,
+                "actors": 2,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.6576
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 7,
+            "flagged": 1,
+            "actors": 7,
+            "pairs": 1,
+            "cues": 1,
+            "share": 0.1429,
+            "descriptive_95": [
+              0.0257,
+              0.5131
+            ],
+            "increasing": 1,
+            "by_clip": {
+              "blr3": {
+                "passages": 5,
+                "flagged": 1,
+                "actors": 5,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.2,
+                "descriptive_95": [
+                  0.0362,
+                  0.6245
+                ],
+                "increasing": 1
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 0,
+                "actors": 2,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.6576
+                ],
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 0,
+        "minimum_passages": 7
+      },
+      {
+        "bounds": [
+          2.5,
+          3.0
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 6,
+            "flagged": 3,
+            "actors": 6,
+            "pairs": 5,
+            "cues": 5,
+            "share": 0.5,
+            "descriptive_95": [
+              0.1876,
+              0.8124
+            ],
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 4,
+                "flagged": 2,
+                "actors": 4,
+                "pairs": 3,
+                "cues": 3,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.15,
+                  0.85
+                ],
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 2,
+                "cues": 2,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 5,
+            "flagged": 0,
+            "actors": 5,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.4345
+            ],
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 3,
+                "flagged": 0,
+                "actors": 3,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.5615
+                ],
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 0,
+                "actors": 2,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.6576
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 5,
+            "flagged": 0,
+            "actors": 5,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.4345
+            ],
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 3,
+                "flagged": 0,
+                "actors": 3,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.5615
+                ],
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 0,
+                "actors": 2,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.6576
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 5,
+            "flagged": 1,
+            "actors": 5,
+            "pairs": 1,
+            "cues": 1,
+            "share": 0.2,
+            "descriptive_95": [
+              0.0362,
+              0.6245
+            ],
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 3,
+                "flagged": 1,
+                "actors": 3,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.3333,
+                "descriptive_95": [
+                  0.0615,
+                  0.7923
+                ],
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 0,
+                "actors": 2,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.6576
+                ],
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 0,
+        "minimum_passages": 5
+      },
+      {
+        "bounds": [
+          1.125,
+          1.625
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 7,
+            "flagged": 0,
+            "actors": 7,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.3543
+            ],
+            "increasing": 5,
+            "by_clip": {
+              "blr3": {
+                "passages": 7,
+                "flagged": 0,
+                "actors": 7,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.3543
+                ],
+                "increasing": 5
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 5,
+            "flagged": 1,
+            "actors": 5,
+            "pairs": 1,
+            "cues": 1,
+            "share": 0.2,
+            "descriptive_95": [
+              0.0362,
+              0.6245
+            ],
+            "increasing": 3,
+            "by_clip": {
+              "blr3": {
+                "passages": 4,
+                "flagged": 1,
+                "actors": 4,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.25,
+                "descriptive_95": [
+                  0.0456,
+                  0.6994
+                ],
+                "increasing": 3
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 7,
+            "flagged": 0,
+            "actors": 7,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.3543
+            ],
+            "increasing": 5,
+            "by_clip": {
+              "blr3": {
+                "passages": 6,
+                "flagged": 0,
+                "actors": 6,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.3903
+                ],
+                "increasing": 5
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 4,
+            "flagged": 0,
+            "actors": 4,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.4899
+            ],
+            "increasing": 3,
+            "by_clip": {
+              "blr3": {
+                "passages": 4,
+                "flagged": 0,
+                "actors": 4,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.4899
+                ],
+                "increasing": 3
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 0,
+        "minimum_passages": 4
+      },
+      {
+        "bounds": [
+          0.75,
+          1.25
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 4,
+            "flagged": 0,
+            "actors": 4,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.4899
+            ],
+            "increasing": 3,
+            "by_clip": {
+              "blr3": {
+                "passages": 3,
+                "flagged": 0,
+                "actors": 3,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.5615
+                ],
+                "increasing": 3
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 3,
+            "flagged": 1,
+            "actors": 3,
+            "pairs": 1,
+            "cues": 1,
+            "share": 0.3333,
+            "descriptive_95": [
+              0.0615,
+              0.7923
+            ],
+            "increasing": 2,
+            "by_clip": {
+              "blr3": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 2
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 4,
+            "flagged": 0,
+            "actors": 4,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.4899
+            ],
+            "increasing": 3,
+            "by_clip": {
+              "blr3": {
+                "passages": 3,
+                "flagged": 0,
+                "actors": 3,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.5615
+                ],
+                "increasing": 3
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 3,
+            "flagged": 0,
+            "actors": 3,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.5615
+            ],
+            "increasing": 2,
+            "by_clip": {
+              "blr3": {
+                "passages": 2,
+                "flagged": 0,
+                "actors": 2,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.6576
+                ],
+                "increasing": 2
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 0,
+        "minimum_passages": 3
+      },
+      {
+        "bounds": [
+          0.875,
+          1.375
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 4,
+            "flagged": 0,
+            "actors": 4,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.4899
+            ],
+            "increasing": 3,
+            "by_clip": {
+              "blr3": {
+                "passages": 3,
+                "flagged": 0,
+                "actors": 3,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.5615
+                ],
+                "increasing": 3
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 4,
+            "flagged": 1,
+            "actors": 4,
+            "pairs": 1,
+            "cues": 1,
+            "share": 0.25,
+            "descriptive_95": [
+              0.0456,
+              0.6994
+            ],
+            "increasing": 2,
+            "by_clip": {
+              "blr3": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 2
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 0,
+                "actors": 2,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.6576
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 5,
+            "flagged": 0,
+            "actors": 5,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.4345
+            ],
+            "increasing": 3,
+            "by_clip": {
+              "blr3": {
+                "passages": 3,
+                "flagged": 0,
+                "actors": 3,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.5615
+                ],
+                "increasing": 3
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 0,
+                "actors": 2,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.6576
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 3,
+            "flagged": 0,
+            "actors": 3,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.5615
+            ],
+            "increasing": 2,
+            "by_clip": {
+              "blr3": {
+                "passages": 2,
+                "flagged": 0,
+                "actors": 2,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.6576
+                ],
+                "increasing": 2
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 0,
+        "minimum_passages": 3
+      },
+      {
+        "bounds": [
+          1.0,
+          1.5
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 4,
+            "flagged": 0,
+            "actors": 4,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.4899
+            ],
+            "increasing": 3,
+            "by_clip": {
+              "blr3": {
+                "passages": 3,
+                "flagged": 0,
+                "actors": 3,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.5615
+                ],
+                "increasing": 3
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 4,
+            "flagged": 1,
+            "actors": 4,
+            "pairs": 1,
+            "cues": 1,
+            "share": 0.25,
+            "descriptive_95": [
+              0.0456,
+              0.6994
+            ],
+            "increasing": 2,
+            "by_clip": {
+              "blr3": {
+                "passages": 2,
+                "flagged": 1,
+                "actors": 2,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.0945,
+                  0.9055
+                ],
+                "increasing": 2
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 0,
+                "actors": 2,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.6576
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 5,
+            "flagged": 0,
+            "actors": 5,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.4345
+            ],
+            "increasing": 3,
+            "by_clip": {
+              "blr3": {
+                "passages": 3,
+                "flagged": 0,
+                "actors": 3,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.5615
+                ],
+                "increasing": 3
+              },
+              "blr15": {
+                "passages": 2,
+                "flagged": 0,
+                "actors": 2,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.6576
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 3,
+            "flagged": 0,
+            "actors": 3,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.5615
+            ],
+            "increasing": 2,
+            "by_clip": {
+              "blr3": {
+                "passages": 2,
+                "flagged": 0,
+                "actors": 2,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.6576
+                ],
+                "increasing": 2
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 0,
+        "minimum_passages": 3
+      },
+      {
+        "bounds": [
+          2.375,
+          2.875
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 5,
+            "flagged": 3,
+            "actors": 5,
+            "pairs": 5,
+            "cues": 5,
+            "share": 0.6,
+            "descriptive_95": [
+              0.2307,
+              0.8824
+            ],
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 4,
+                "flagged": 2,
+                "actors": 4,
+                "pairs": 3,
+                "cues": 3,
+                "share": 0.5,
+                "descriptive_95": [
+                  0.15,
+                  0.85
+                ],
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 1,
+                "actors": 1,
+                "pairs": 2,
+                "cues": 2,
+                "share": 1.0,
+                "descriptive_95": [
+                  0.2065,
+                  1.0
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 4,
+            "flagged": 0,
+            "actors": 4,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.4899
+            ],
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 3,
+                "flagged": 0,
+                "actors": 3,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.5615
+                ],
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 3,
+            "flagged": 0,
+            "actors": 3,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.5615
+            ],
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 2,
+                "flagged": 0,
+                "actors": 2,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.6576
+                ],
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 4,
+            "flagged": 1,
+            "actors": 4,
+            "pairs": 1,
+            "cues": 1,
+            "share": 0.25,
+            "descriptive_95": [
+              0.0456,
+              0.6994
+            ],
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 3,
+                "flagged": 1,
+                "actors": 3,
+                "pairs": 1,
+                "cues": 1,
+                "share": 0.3333,
+                "descriptive_95": [
+                  0.0615,
+                  0.7923
+                ],
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 0,
+        "minimum_passages": 3
+      },
+      {
+        "bounds": [
+          0.625,
+          1.125
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 2,
+            "flagged": 0,
+            "actors": 2,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.6576
+            ],
+            "increasing": 1,
+            "by_clip": {
+              "blr3": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 1
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 2,
+            "flagged": 0,
+            "actors": 2,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.6576
+            ],
+            "increasing": 1,
+            "by_clip": {
+              "blr3": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 1
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 2,
+            "flagged": 0,
+            "actors": 2,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.6576
+            ],
+            "increasing": 1,
+            "by_clip": {
+              "blr3": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 1
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 2,
+            "flagged": 0,
+            "actors": 2,
+            "pairs": 0,
+            "cues": 0,
+            "share": 0.0,
+            "descriptive_95": [
+              0.0,
+              0.6576
+            ],
+            "increasing": 1,
+            "by_clip": {
+              "blr3": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 1
+              },
+              "blr15": {
+                "passages": 1,
+                "flagged": 0,
+                "actors": 1,
+                "pairs": 0,
+                "cues": 0,
+                "share": 0.0,
+                "descriptive_95": [
+                  0.0,
+                  0.7935
+                ],
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 0,
+        "minimum_passages": 2
+      },
+      {
+        "bounds": [
+          0.0,
+          0.5
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 0,
+        "minimum_passages": 0
+      },
+      {
+        "bounds": [
+          0.125,
+          0.625
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 0,
+        "minimum_passages": 0
+      },
+      {
+        "bounds": [
+          0.25,
+          0.75
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 0,
+        "minimum_passages": 0
+      },
+      {
+        "bounds": [
+          0.375,
+          0.875
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 0,
+        "minimum_passages": 0
+      },
+      {
+        "bounds": [
+          0.5,
+          1.0
+        ],
+        "repeated": false,
+        "models": {
+          "rider-hold-v3": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "focus-same-settings": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-960": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          },
+          "speed-replay-768": {
+            "passages": 0,
+            "flagged": 0,
+            "actors": 0,
+            "pairs": 0,
+            "cues": 0,
+            "share": null,
+            "descriptive_95": null,
+            "increasing": 0,
+            "by_clip": {
+              "blr3": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              },
+              "blr15": {
+                "passages": 0,
+                "flagged": 0,
+                "actors": 0,
+                "pairs": 0,
+                "cues": 0,
+                "share": null,
+                "descriptive_95": null,
+                "increasing": 0
+              }
+            }
+          }
+        },
+        "minimum_flagged": 0,
+        "minimum_passages": 0
+      }
+    ]
+  },
+  "passages": {
+    "rider-hold-v3": [
+      {
+        "key": "blr3-10-0",
+        "recording": "blr3",
+        "walker": 10,
+        "first": 0,
+        "last": 203,
+        "direction": "increasing_x",
+        "depth": 1.2403,
+        "start": [
+          0.3062,
+          1.3569
+        ],
+        "end": [
+          0.8468,
+          1.9161
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-12-0",
+        "recording": "blr3",
+        "walker": 12,
+        "first": 0,
+        "last": 327,
+        "direction": "increasing_x",
+        "depth": 1.8482,
+        "start": [
+          0.3915,
+          1.7837
+        ],
+        "end": [
+          0.9472,
+          2.386
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-84-132",
+        "recording": "blr3",
+        "walker": 84,
+        "first": 132,
+        "last": 582,
+        "direction": "decreasing_x",
+        "depth": 3.0639,
+        "start": [
+          0.7627,
+          3.0319
+        ],
+        "end": [
+          -0.0354,
+          2.8121
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-93-158",
+        "recording": "blr3",
+        "walker": 93,
+        "first": 158,
+        "last": 571,
+        "direction": "decreasing_x",
+        "depth": 2.78,
+        "start": [
+          0.851,
+          2.8659
+        ],
+        "end": [
+          -0.0888,
+          2.6144
+        ],
+        "events": [
+          "E006"
+        ],
+        "vehicles": [
+          161
+        ]
+      },
+      {
+        "key": "blr3-2-162",
+        "recording": "blr3",
+        "walker": 2,
+        "first": 162,
+        "last": 571,
+        "direction": "decreasing_x",
+        "depth": 2.2932,
+        "start": [
+          0.9561,
+          2.3585
+        ],
+        "end": [
+          -0.225,
+          2.0059
+        ],
+        "events": [
+          "E002",
+          "E003",
+          "E004",
+          "E005",
+          "E007"
+        ],
+        "vehicles": [
+          98,
+          127,
+          141,
+          149,
+          161
+        ]
+      },
+      {
+        "key": "blr3-169-426",
+        "recording": "blr3",
+        "walker": 169,
+        "first": 426,
+        "last": 766,
+        "direction": "increasing_x",
+        "depth": 1.5452,
+        "start": [
+          0.0584,
+          1.2183
+        ],
+        "end": [
+          0.9373,
+          2.155
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-171-437",
+        "recording": "blr3",
+        "walker": 171,
+        "first": 437,
+        "last": 764,
+        "direction": "decreasing_x",
+        "depth": 2.1943,
+        "start": [
+          0.8398,
+          2.8696
+        ],
+        "end": [
+          -0.2314,
+          1.8302
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-173-442",
+        "recording": "blr3",
+        "walker": 173,
+        "first": 442,
+        "last": 560,
+        "direction": "decreasing_x",
+        "depth": 2.9447,
+        "start": [
+          0.5526,
+          2.9199
+        ],
+        "end": [
+          0.0258,
+          2.8631
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-180-482",
+        "recording": "blr3",
+        "walker": 180,
+        "first": 482,
+        "last": 720,
+        "direction": "increasing_x",
+        "depth": 1.5714,
+        "start": [
+          0.042,
+          1.1992
+        ],
+        "end": [
+          0.8521,
+          1.9479
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-214-553",
+        "recording": "blr3",
+        "walker": 214,
+        "first": 553,
+        "last": 741,
+        "direction": "increasing_x",
+        "depth": 1.0341,
+        "start": [
+          0.116,
+          0.9002
+        ],
+        "end": [
+          0.8909,
+          1.2388
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-256-672",
+        "recording": "blr3",
+        "walker": 256,
+        "first": 672,
+        "last": 905,
+        "direction": "increasing_x",
+        "depth": 1.9932,
+        "start": [
+          0.4378,
+          1.7622
+        ],
+        "end": [
+          0.9393,
+          2.4117
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-242-703",
+        "recording": "blr3",
+        "walker": 242,
+        "first": 703,
+        "last": 1160,
+        "direction": "increasing_x",
+        "depth": 2.0402,
+        "start": [
+          -0.1288,
+          1.6798
+        ],
+        "end": [
+          0.8177,
+          2.8965
+        ],
+        "events": [
+          "E011",
+          "E014",
+          "E017"
+        ],
+        "vehicles": [
+          177,
+          301,
+          312
+        ]
+      },
+      {
+        "key": "blr3-274-749",
+        "recording": "blr3",
+        "walker": 274,
+        "first": 749,
+        "last": 1399,
+        "direction": "increasing_x",
+        "depth": 2.0189,
+        "start": [
+          -0.0953,
+          1.7739
+        ],
+        "end": [
+          0.8422,
+          2.2151
+        ],
+        "events": [
+          "E016"
+        ],
+        "vehicles": [
+          301
+        ]
+      },
+      {
+        "key": "blr3-313-907",
+        "recording": "blr3",
+        "walker": 313,
+        "first": 907,
+        "last": 1334,
+        "direction": "decreasing_x",
+        "depth": 2.7443,
+        "start": [
+          0.7726,
+          2.8212
+        ],
+        "end": [
+          -0.0858,
+          2.6088
+        ],
+        "events": [
+          "E022",
+          "E024"
+        ],
+        "vehicles": [
+          364,
+          351
+        ]
+      },
+      {
+        "key": "blr3-333-990",
+        "recording": "blr3",
+        "walker": 333,
+        "first": 990,
+        "last": 1227,
+        "direction": "decreasing_x",
+        "depth": 2.83,
+        "start": [
+          0.7874,
+          2.8199
+        ],
+        "end": [
+          0.3061,
+          2.8097
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-326-1071",
+        "recording": "blr3",
+        "walker": 326,
+        "first": 1071,
+        "last": 1257,
+        "direction": "increasing_x",
+        "depth": 3.0519,
+        "start": [
+          -0.0362,
+          2.8199
+        ],
+        "end": [
+          0.6594,
+          3.0928
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-291-1074",
+        "recording": "blr3",
+        "walker": 291,
+        "first": 1074,
+        "last": 1671,
+        "direction": "decreasing_x",
+        "depth": 1.9166,
+        "start": [
+          0.9418,
+          2.1259
+        ],
+        "end": [
+          -0.173,
+          1.7515
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-374-1131",
+        "recording": "blr3",
+        "walker": 374,
+        "first": 1131,
+        "last": 1364,
+        "direction": "increasing_x",
+        "depth": 2.0078,
+        "start": [
+          -0.0257,
+          1.8875
+        ],
+        "end": [
+          0.905,
+          2.1194
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-394-1195",
+        "recording": "blr3",
+        "walker": 394,
+        "first": 1195,
+        "last": 1526,
+        "direction": "increasing_x",
+        "depth": 2.1641,
+        "start": [
+          -0.0588,
+          1.917
+        ],
+        "end": [
+          0.9507,
+          2.5384
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-376-1221",
+        "recording": "blr3",
+        "walker": 376,
+        "first": 1221,
+        "last": 1427,
+        "direction": "increasing_x",
+        "depth": 1.7993,
+        "start": [
+          -0.0778,
+          1.6636
+        ],
+        "end": [
+          0.7875,
+          1.8368
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-274-1413",
+        "recording": "blr3",
+        "walker": 274,
+        "first": 1413,
+        "last": 2082,
+        "direction": "decreasing_x",
+        "depth": 2.4716,
+        "start": [
+          0.9582,
+          2.0167
+        ],
+        "end": [
+          -0.2257,
+          2.0201
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-441-1433",
+        "recording": "blr3",
+        "walker": 441,
+        "first": 1433,
+        "last": 1774,
+        "direction": "decreasing_x",
+        "depth": 1.6083,
+        "start": [
+          0.9158,
+          2.0759
+        ],
+        "end": [
+          0.4671,
+          1.5481
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-463-1537",
+        "recording": "blr3",
+        "walker": 463,
+        "first": 1537,
+        "last": 1717,
+        "direction": "increasing_x",
+        "depth": 1.8949,
+        "start": [
+          0.3228,
+          1.845
+        ],
+        "end": [
+          0.8829,
+          1.7347
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-524-1772",
+        "recording": "blr3",
+        "walker": 524,
+        "first": 1772,
+        "last": 2016,
+        "direction": "increasing_x",
+        "depth": 1.7882,
+        "start": [
+          0.2905,
+          1.3872
+        ],
+        "end": [
+          0.9322,
+          2.1625
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-549-1849",
+        "recording": "blr3",
+        "walker": 549,
+        "first": 1849,
+        "last": 1935,
+        "direction": "increasing_x",
+        "depth": 1.893,
+        "start": [
+          0.154,
+          1.7735
+        ],
+        "end": [
+          0.5654,
+          1.6992
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-564-1900",
+        "recording": "blr3",
+        "walker": 564,
+        "first": 1900,
+        "last": 2351,
+        "direction": "increasing_x",
+        "depth": 1.5824,
+        "start": [
+          0.3708,
+          1.7779
+        ],
+        "end": [
+          0.9222,
+          1.9092
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-555-1972",
+        "recording": "blr3",
+        "walker": 555,
+        "first": 1972,
+        "last": 2344,
+        "direction": "increasing_x",
+        "depth": 1.9713,
+        "start": [
+          -0.1901,
+          1.7699
+        ],
+        "end": [
+          0.9116,
+          2.3876
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-615-2144",
+        "recording": "blr3",
+        "walker": 615,
+        "first": 2144,
+        "last": 2316,
+        "direction": "decreasing_x",
+        "depth": 1.5407,
+        "start": [
+          0.9002,
+          1.5307
+        ],
+        "end": [
+          -0.0192,
+          1.5747
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-536-2228",
+        "recording": "blr3",
+        "walker": 536,
+        "first": 2228,
+        "last": 2569,
+        "direction": "increasing_x",
+        "depth": 1.1739,
+        "start": [
+          -0.0002,
+          1.0711
+        ],
+        "end": [
+          0.8823,
+          1.1806
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-645-2302",
+        "recording": "blr3",
+        "walker": 645,
+        "first": 2302,
+        "last": 2541,
+        "direction": "increasing_x",
+        "depth": 2.0079,
+        "start": [
+          0.2427,
+          1.9209
+        ],
+        "end": [
+          0.9534,
+          2.4133
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-13-129",
+        "recording": "blr15",
+        "walker": 13,
+        "first": 129,
+        "last": 583,
+        "direction": "decreasing_x",
+        "depth": 2.9667,
+        "start": [
+          0.9671,
+          2.5296
+        ],
+        "end": [
+          -0.0122,
+          2.8918
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-105-180",
+        "recording": "blr15",
+        "walker": 105,
+        "first": 180,
+        "last": 434,
+        "direction": "decreasing_x",
+        "depth": 2.2858,
+        "start": [
+          0.944,
+          2.4414
+        ],
+        "end": [
+          0.0871,
+          1.7898
+        ],
+        "events": [
+          "E002",
+          "E004"
+        ],
+        "vehicles": [
+          69,
+          133
+        ]
+      },
+      {
+        "key": "blr15-128-231",
+        "recording": "blr15",
+        "walker": 128,
+        "first": 231,
+        "last": 303,
+        "direction": "decreasing_x",
+        "depth": 1.0426,
+        "start": [
+          0.8852,
+          1.0797
+        ],
+        "end": [
+          0.3671,
+          0.8289
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-152-319",
+        "recording": "blr15",
+        "walker": 152,
+        "first": 319,
+        "last": 683,
+        "direction": "increasing_x",
+        "depth": 1.9461,
+        "start": [
+          -0.074,
+          1.616
+        ],
+        "end": [
+          0.8587,
+          2.8468
+        ],
+        "events": [
+          "E005",
+          "E006",
+          "E009"
+        ],
+        "vehicles": [
+          129,
+          176,
+          196
+        ]
+      },
+      {
+        "key": "blr15-172-436",
+        "recording": "blr15",
+        "walker": 172,
+        "first": 436,
+        "last": 826,
+        "direction": "increasing_x",
+        "depth": 1.7031,
+        "start": [
+          -0.0873,
+          1.655
+        ],
+        "end": [
+          0.9301,
+          2.1399
+        ],
+        "events": [
+          "E010"
+        ],
+        "vehicles": [
+          159
+        ]
+      },
+      {
+        "key": "blr15-150-506",
+        "recording": "blr15",
+        "walker": 150,
+        "first": 506,
+        "last": 681,
+        "direction": "decreasing_x",
+        "depth": 2.1962,
+        "start": [
+          0.9469,
+          2.1001
+        ],
+        "end": [
+          -0.2128,
+          2.1679
+        ],
+        "events": [
+          "E011"
+        ],
+        "vehicles": [
+          196
+        ]
+      },
+      {
+        "key": "blr15-207-536",
+        "recording": "blr15",
+        "walker": 207,
+        "first": 536,
+        "last": 951,
+        "direction": "decreasing_x",
+        "depth": 2.7418,
+        "start": [
+          0.8419,
+          2.8917
+        ],
+        "end": [
+          -0.0369,
+          2.8384
+        ],
+        "events": [
+          "E013",
+          "E015"
+        ],
+        "vehicles": [
+          222,
+          239
+        ]
+      }
+    ],
+    "focus-same-settings": [
+      {
+        "key": "blr3-8-0",
+        "recording": "blr3",
+        "walker": 8,
+        "first": 0,
+        "last": 236,
+        "direction": "increasing_x",
+        "depth": 1.8501,
+        "start": [
+          0.3902,
+          1.7871
+        ],
+        "end": [
+          0.8823,
+          2.1136
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-21-0",
+        "recording": "blr3",
+        "walker": 21,
+        "first": 0,
+        "last": 119,
+        "direction": "increasing_x",
+        "depth": 1.7277,
+        "start": [
+          0.2038,
+          1.5249
+        ],
+        "end": [
+          0.6436,
+          1.6329
+        ],
+        "events": [
+          "E001"
+        ],
+        "vehicles": [
+          1
+        ]
+      },
+      {
+        "key": "blr3-74-122",
+        "recording": "blr3",
+        "walker": 74,
+        "first": 122,
+        "last": 582,
+        "direction": "decreasing_x",
+        "depth": 3.0656,
+        "start": [
+          0.761,
+          3.0324
+        ],
+        "end": [
+          -0.0401,
+          2.8232
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-85-157",
+        "recording": "blr3",
+        "walker": 85,
+        "first": 157,
+        "last": 571,
+        "direction": "decreasing_x",
+        "depth": 2.7797,
+        "start": [
+          0.859,
+          2.8582
+        ],
+        "end": [
+          -0.0892,
+          2.6134
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-3-161",
+        "recording": "blr3",
+        "walker": 3,
+        "first": 161,
+        "last": 573,
+        "direction": "decreasing_x",
+        "depth": 2.2942,
+        "start": [
+          0.9561,
+          2.3599
+        ],
+        "end": [
+          -0.2374,
+          1.9567
+        ],
+        "events": [
+          "E003",
+          "E004",
+          "E005",
+          "E006",
+          "E007",
+          "E008"
+        ],
+        "vehicles": [
+          93,
+          106,
+          118,
+          114,
+          131,
+          135
+        ]
+      },
+      {
+        "key": "blr3-137-424",
+        "recording": "blr3",
+        "walker": 137,
+        "first": 424,
+        "last": 765,
+        "direction": "increasing_x",
+        "depth": 1.5605,
+        "start": [
+          0.0518,
+          1.2202
+        ],
+        "end": [
+          0.934,
+          2.153
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-144-443",
+        "recording": "blr3",
+        "walker": 144,
+        "first": 443,
+        "last": 763,
+        "direction": "decreasing_x",
+        "depth": 2.1974,
+        "start": [
+          0.8476,
+          2.8546
+        ],
+        "end": [
+          -0.2224,
+          1.832
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-148-458",
+        "recording": "blr3",
+        "walker": 148,
+        "first": 458,
+        "last": 769,
+        "direction": "increasing_x",
+        "depth": 1.6449,
+        "start": [
+          0.0534,
+          1.2474
+        ],
+        "end": [
+          0.8882,
+          2.159
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-151-487",
+        "recording": "blr3",
+        "walker": 151,
+        "first": 487,
+        "last": 719,
+        "direction": "increasing_x",
+        "depth": 1.5643,
+        "start": [
+          0.0601,
+          1.2364
+        ],
+        "end": [
+          0.8476,
+          1.9462
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-152-515",
+        "recording": "blr3",
+        "walker": 152,
+        "first": 515,
+        "last": 834,
+        "direction": "increasing_x",
+        "depth": 1.919,
+        "start": [
+          -0.2064,
+          1.7876
+        ],
+        "end": [
+          0.9015,
+          2.4872
+        ],
+        "events": [
+          "E009"
+        ],
+        "vehicles": [
+          166
+        ]
+      },
+      {
+        "key": "blr3-173-547",
+        "recording": "blr3",
+        "walker": 173,
+        "first": 547,
+        "last": 743,
+        "direction": "increasing_x",
+        "depth": 1.0318,
+        "start": [
+          0.1594,
+          0.8356
+        ],
+        "end": [
+          0.8959,
+          1.1375
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-179-553",
+        "recording": "blr3",
+        "walker": 179,
+        "first": 553,
+        "last": 1333,
+        "direction": "decreasing_x",
+        "depth": 2.7451,
+        "start": [
+          0.7612,
+          2.7937
+        ],
+        "end": [
+          -0.0816,
+          2.6083
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-159-557",
+        "recording": "blr3",
+        "walker": 159,
+        "first": 557,
+        "last": 905,
+        "direction": "increasing_x",
+        "depth": 1.9891,
+        "start": [
+          -0.2087,
+          1.7886
+        ],
+        "end": [
+          0.9409,
+          2.405
+        ],
+        "events": [
+          "E010"
+        ],
+        "vehicles": [
+          166
+        ]
+      },
+      {
+        "key": "blr3-201-703",
+        "recording": "blr3",
+        "walker": 201,
+        "first": 703,
+        "last": 1160,
+        "direction": "increasing_x",
+        "depth": 2.0421,
+        "start": [
+          -0.1308,
+          1.6684
+        ],
+        "end": [
+          0.8159,
+          2.8984
+        ],
+        "events": [
+          "E015",
+          "E017"
+        ],
+        "vehicles": [
+          254,
+          265
+        ]
+      },
+      {
+        "key": "blr3-228-748",
+        "recording": "blr3",
+        "walker": 228,
+        "first": 748,
+        "last": 1678,
+        "direction": "increasing_x",
+        "depth": 2.024,
+        "start": [
+          -0.0941,
+          1.7694
+        ],
+        "end": [
+          0.3857,
+          1.2943
+        ],
+        "events": [
+          "E016"
+        ],
+        "vehicles": [
+          254
+        ]
+      },
+      {
+        "key": "blr3-268-907",
+        "recording": "blr3",
+        "walker": 268,
+        "first": 907,
+        "last": 1354,
+        "direction": "decreasing_x",
+        "depth": 2.8299,
+        "start": [
+          0.7732,
+          2.8212
+        ],
+        "end": [
+          -0.1066,
+          2.5187
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-274-1071",
+        "recording": "blr3",
+        "walker": 274,
+        "first": 1071,
+        "last": 1257,
+        "direction": "increasing_x",
+        "depth": 3.0524,
+        "start": [
+          -0.0365,
+          2.8159
+        ],
+        "end": [
+          0.6587,
+          3.0922
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-302-1093",
+        "recording": "blr3",
+        "walker": 302,
+        "first": 1093,
+        "last": 1382,
+        "direction": "increasing_x",
+        "depth": 2.012,
+        "start": [
+          -0.1983,
+          1.7756
+        ],
+        "end": [
+          0.863,
+          2.0985
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-333-1170",
+        "recording": "blr3",
+        "walker": 333,
+        "first": 1170,
+        "last": 1465,
+        "direction": "increasing_x",
+        "depth": 1.9541,
+        "start": [
+          -0.0076,
+          1.7737
+        ],
+        "end": [
+          0.8669,
+          1.9226
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-335-1196",
+        "recording": "blr3",
+        "walker": 335,
+        "first": 1196,
+        "last": 1441,
+        "direction": "increasing_x",
+        "depth": 2.1639,
+        "start": [
+          -0.05,
+          1.9294
+        ],
+        "end": [
+          0.8228,
+          2.4337
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-338-1215",
+        "recording": "blr3",
+        "walker": 338,
+        "first": 1215,
+        "last": 1414,
+        "direction": "increasing_x",
+        "depth": 1.7999,
+        "start": [
+          0.0407,
+          1.7608
+        ],
+        "end": [
+          0.7315,
+          1.8408
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-345-1282",
+        "recording": "blr3",
+        "walker": 345,
+        "first": 1282,
+        "last": 1391,
+        "direction": "increasing_x",
+        "depth": 1.9009,
+        "start": [
+          0.3088,
+          1.8262
+        ],
+        "end": [
+          0.7333,
+          1.9225
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-364-1374",
+        "recording": "blr3",
+        "walker": 364,
+        "first": 1374,
+        "last": 1609,
+        "direction": "decreasing_x",
+        "depth": 2.0479,
+        "start": [
+          0.7534,
+          2.0367
+        ],
+        "end": [
+          -0.0654,
+          1.7637
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-361-1400",
+        "recording": "blr3",
+        "walker": 361,
+        "first": 1400,
+        "last": 1862,
+        "direction": "increasing_x",
+        "depth": 1.8911,
+        "start": [
+          -0.2092,
+          1.7936
+        ],
+        "end": [
+          0.8379,
+          1.2034
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-375-1429",
+        "recording": "blr3",
+        "walker": 375,
+        "first": 1429,
+        "last": 1560,
+        "direction": "decreasing_x",
+        "depth": 1.9553,
+        "start": [
+          0.7185,
+          2.0323
+        ],
+        "end": [
+          0.2853,
+          1.7557
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-377-1437",
+        "recording": "blr3",
+        "walker": 377,
+        "first": 1437,
+        "last": 1673,
+        "direction": "decreasing_x",
+        "depth": 1.9204,
+        "start": [
+          0.7589,
+          1.9762
+        ],
+        "end": [
+          -0.1799,
+          1.7512
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-470-1849",
+        "recording": "blr3",
+        "walker": 470,
+        "first": 1849,
+        "last": 2099,
+        "direction": "increasing_x",
+        "depth": 1.9426,
+        "start": [
+          0.1558,
+          1.7748
+        ],
+        "end": [
+          0.9451,
+          2.3594
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-491-1973",
+        "recording": "blr3",
+        "walker": 491,
+        "first": 1973,
+        "last": 2349,
+        "direction": "increasing_x",
+        "depth": 1.973,
+        "start": [
+          -0.184,
+          1.7667
+        ],
+        "end": [
+          0.9558,
+          2.3492
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-438-2143",
+        "recording": "blr3",
+        "walker": 438,
+        "first": 2143,
+        "last": 2316,
+        "direction": "decreasing_x",
+        "depth": 1.5384,
+        "start": [
+          0.9187,
+          1.5191
+        ],
+        "end": [
+          -0.0188,
+          1.5768
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-537-2186",
+        "recording": "blr3",
+        "walker": 537,
+        "first": 2186,
+        "last": 2537,
+        "direction": "increasing_x",
+        "depth": 2.0083,
+        "start": [
+          -0.1931,
+          1.7783
+        ],
+        "end": [
+          0.9437,
+          2.5064
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-447-2228",
+        "recording": "blr3",
+        "walker": 447,
+        "first": 2228,
+        "last": 2569,
+        "direction": "increasing_x",
+        "depth": 1.1785,
+        "start": [
+          -0.0001,
+          1.0595
+        ],
+        "end": [
+          0.8814,
+          1.1844
+        ],
+        "events": [
+          "E023"
+        ],
+        "vehicles": [
+          546
+        ]
+      },
+      {
+        "key": "blr15-12-134",
+        "recording": "blr15",
+        "walker": 12,
+        "first": 134,
+        "last": 583,
+        "direction": "decreasing_x",
+        "depth": 2.967,
+        "start": [
+          0.9691,
+          2.5031
+        ],
+        "end": [
+          -0.0129,
+          2.8976
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-74-178",
+        "recording": "blr15",
+        "walker": 74,
+        "first": 178,
+        "last": 432,
+        "direction": "decreasing_x",
+        "depth": 2.2852,
+        "start": [
+          0.9551,
+          2.4353
+        ],
+        "end": [
+          0.0858,
+          1.9314
+        ],
+        "events": [
+          "E001",
+          "E003"
+        ],
+        "vehicles": [
+          76,
+          106
+        ]
+      },
+      {
+        "key": "blr15-108-231",
+        "recording": "blr15",
+        "walker": 108,
+        "first": 231,
+        "last": 304,
+        "direction": "decreasing_x",
+        "depth": 1.0425,
+        "start": [
+          0.8819,
+          1.0835
+        ],
+        "end": [
+          0.3624,
+          0.8062
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-122-319",
+        "recording": "blr15",
+        "walker": 122,
+        "first": 319,
+        "last": 683,
+        "direction": "increasing_x",
+        "depth": 1.9461,
+        "start": [
+          -0.0771,
+          1.6309
+        ],
+        "end": [
+          0.8556,
+          2.8514
+        ],
+        "events": [
+          "E005",
+          "E006"
+        ],
+        "vehicles": [
+          112,
+          140
+        ]
+      },
+      {
+        "key": "blr15-152-422",
+        "recording": "blr15",
+        "walker": 152,
+        "first": 422,
+        "last": 665,
+        "direction": "increasing_x",
+        "depth": 1.7648,
+        "start": [
+          0.358,
+          1.6878
+        ],
+        "end": [
+          0.8864,
+          2.1577
+        ],
+        "events": [
+          "E007"
+        ],
+        "vehicles": [
+          140
+        ]
+      },
+      {
+        "key": "blr15-136-436",
+        "recording": "blr15",
+        "walker": 136,
+        "first": 436,
+        "last": 826,
+        "direction": "increasing_x",
+        "depth": 1.7016,
+        "start": [
+          -0.0874,
+          1.6576
+        ],
+        "end": [
+          0.9282,
+          2.1412
+        ],
+        "events": [
+          "E009"
+        ],
+        "vehicles": [
+          127
+        ]
+      },
+      {
+        "key": "blr15-175-495",
+        "recording": "blr15",
+        "walker": 175,
+        "first": 495,
+        "last": 637,
+        "direction": "decreasing_x",
+        "depth": 1.3422,
+        "start": [
+          0.6457,
+          1.4128
+        ],
+        "end": [
+          0.2271,
+          0.8959
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-132-526",
+        "recording": "blr15",
+        "walker": 132,
+        "first": 526,
+        "last": 682,
+        "direction": "decreasing_x",
+        "depth": 2.1965,
+        "start": [
+          0.945,
+          2.0196
+        ],
+        "end": [
+          -0.2262,
+          2.1081
+        ],
+        "events": [
+          "E010"
+        ],
+        "vehicles": [
+          169
+        ]
+      },
+      {
+        "key": "blr15-178-534",
+        "recording": "blr15",
+        "walker": 178,
+        "first": 534,
+        "last": 951,
+        "direction": "decreasing_x",
+        "depth": 2.7425,
+        "start": [
+          0.8347,
+          2.9012
+        ],
+        "end": [
+          -0.0375,
+          2.8396
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-228-769",
+        "recording": "blr15",
+        "walker": 228,
+        "first": 769,
+        "last": 882,
+        "direction": "increasing_x",
+        "depth": 1.7702,
+        "start": [
+          0.3966,
+          1.7458
+        ],
+        "end": [
+          0.911,
+          1.3464
+        ],
+        "events": [],
+        "vehicles": []
+      }
+    ],
+    "speed-replay-960": [
+      {
+        "key": "blr3-8-0",
+        "recording": "blr3",
+        "walker": 8,
+        "first": 0,
+        "last": 110,
+        "direction": "increasing_x",
+        "depth": 1.235,
+        "start": [
+          0.3046,
+          1.3544
+        ],
+        "end": [
+          0.7545,
+          1.1737
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-10-0",
+        "recording": "blr3",
+        "walker": 10,
+        "first": 0,
+        "last": 234,
+        "direction": "increasing_x",
+        "depth": 1.8493,
+        "start": [
+          0.3912,
+          1.7869
+        ],
+        "end": [
+          0.8709,
+          2.1244
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-42-52",
+        "recording": "blr3",
+        "walker": 42,
+        "first": 52,
+        "last": 203,
+        "direction": "increasing_x",
+        "depth": 1.7271,
+        "start": [
+          0.3874,
+          1.6857
+        ],
+        "end": [
+          0.8592,
+          1.8599
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-61-123",
+        "recording": "blr3",
+        "walker": 61,
+        "first": 123,
+        "last": 516,
+        "direction": "decreasing_x",
+        "depth": 3.065,
+        "start": [
+          0.758,
+          3.0338
+        ],
+        "end": [
+          0.2458,
+          2.7846
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-77-147",
+        "recording": "blr3",
+        "walker": 77,
+        "first": 147,
+        "last": 763,
+        "direction": "decreasing_x",
+        "depth": 2.1954,
+        "start": [
+          0.7124,
+          1.7036
+        ],
+        "end": [
+          -0.2247,
+          1.8331
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-78-158",
+        "recording": "blr3",
+        "walker": 78,
+        "first": 158,
+        "last": 571,
+        "direction": "decreasing_x",
+        "depth": 2.7801,
+        "start": [
+          0.853,
+          2.8624
+        ],
+        "end": [
+          -0.0891,
+          2.6136
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-5-162",
+        "recording": "blr3",
+        "walker": 5,
+        "first": 162,
+        "last": 462,
+        "direction": "decreasing_x",
+        "depth": 2.2931,
+        "start": [
+          0.9557,
+          2.3592
+        ],
+        "end": [
+          0.1943,
+          2.3091
+        ],
+        "events": [
+          "E003",
+          "E004",
+          "E005",
+          "E006",
+          "E007",
+          "E008"
+        ],
+        "vehicles": [
+          88,
+          105,
+          116,
+          114,
+          136,
+          137
+        ]
+      },
+      {
+        "key": "blr3-135-426",
+        "recording": "blr3",
+        "walker": 135,
+        "first": 426,
+        "last": 636,
+        "direction": "increasing_x",
+        "depth": 1.552,
+        "start": [
+          0.0689,
+          1.2155
+        ],
+        "end": [
+          0.7449,
+          1.7498
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-142-442",
+        "recording": "blr3",
+        "walker": 142,
+        "first": 442,
+        "last": 581,
+        "direction": "decreasing_x",
+        "depth": 2.9437,
+        "start": [
+          0.553,
+          2.9187
+        ],
+        "end": [
+          -0.0333,
+          2.8195
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-155-485",
+        "recording": "blr3",
+        "walker": 155,
+        "first": 485,
+        "last": 748,
+        "direction": "increasing_x",
+        "depth": 1.5719,
+        "start": [
+          0.0563,
+          1.231
+        ],
+        "end": [
+          0.9318,
+          2.1064
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-156-515",
+        "recording": "blr3",
+        "walker": 156,
+        "first": 515,
+        "last": 783,
+        "direction": "increasing_x",
+        "depth": 1.9163,
+        "start": [
+          -0.2061,
+          1.7849
+        ],
+        "end": [
+          0.8225,
+          2.3425
+        ],
+        "events": [
+          "E009"
+        ],
+        "vehicles": [
+          151
+        ]
+      },
+      {
+        "key": "blr3-164-557",
+        "recording": "blr3",
+        "walker": 164,
+        "first": 557,
+        "last": 903,
+        "direction": "increasing_x",
+        "depth": 1.9932,
+        "start": [
+          -0.2076,
+          1.7892
+        ],
+        "end": [
+          0.925,
+          2.4371
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-187-564",
+        "recording": "blr3",
+        "walker": 187,
+        "first": 564,
+        "last": 741,
+        "direction": "increasing_x",
+        "depth": 1.0254,
+        "start": [
+          0.2348,
+          0.8463
+        ],
+        "end": [
+          0.8978,
+          1.2966
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-212-702",
+        "recording": "blr3",
+        "walker": 212,
+        "first": 702,
+        "last": 1152,
+        "direction": "increasing_x",
+        "depth": 2.0397,
+        "start": [
+          -0.1404,
+          1.6809
+        ],
+        "end": [
+          0.8105,
+          2.9046
+        ],
+        "events": [
+          "E012"
+        ],
+        "vehicles": [
+          280
+        ]
+      },
+      {
+        "key": "blr3-87-751",
+        "recording": "blr3",
+        "walker": 87,
+        "first": 751,
+        "last": 1361,
+        "direction": "increasing_x",
+        "depth": 2.0226,
+        "start": [
+          -0.0812,
+          1.6704
+        ],
+        "end": [
+          0.8321,
+          2.0295
+        ],
+        "events": [
+          "E011"
+        ],
+        "vehicles": [
+          276
+        ]
+      },
+      {
+        "key": "blr3-299-997",
+        "recording": "blr3",
+        "walker": 299,
+        "first": 997,
+        "last": 1334,
+        "direction": "decreasing_x",
+        "depth": 2.7444,
+        "start": [
+          0.7775,
+          2.7768
+        ],
+        "end": [
+          -0.0808,
+          2.603
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-289-1070",
+        "recording": "blr3",
+        "walker": 289,
+        "first": 1070,
+        "last": 1257,
+        "direction": "increasing_x",
+        "depth": 3.0523,
+        "start": [
+          -0.0403,
+          2.8133
+        ],
+        "end": [
+          0.6598,
+          3.0913
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-309-1093",
+        "recording": "blr3",
+        "walker": 309,
+        "first": 1093,
+        "last": 1380,
+        "direction": "increasing_x",
+        "depth": 2.0107,
+        "start": [
+          -0.1762,
+          1.718
+        ],
+        "end": [
+          0.8193,
+          2.1248
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-347-1197",
+        "recording": "blr3",
+        "walker": 347,
+        "first": 1197,
+        "last": 1605,
+        "direction": "increasing_x",
+        "depth": 2.1636,
+        "start": [
+          -0.0432,
+          1.9321
+        ],
+        "end": [
+          0.8546,
+          1.4035
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-354-1233",
+        "recording": "blr3",
+        "walker": 354,
+        "first": 1233,
+        "last": 1414,
+        "direction": "increasing_x",
+        "depth": 1.8002,
+        "start": [
+          -0.0318,
+          1.789
+        ],
+        "end": [
+          0.7328,
+          1.8395
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-358-1262",
+        "recording": "blr3",
+        "walker": 358,
+        "first": 1262,
+        "last": 1390,
+        "direction": "increasing_x",
+        "depth": 1.8994,
+        "start": [
+          0.2844,
+          1.797
+        ],
+        "end": [
+          0.7352,
+          1.9174
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-369-1372",
+        "recording": "blr3",
+        "walker": 369,
+        "first": 1372,
+        "last": 1672,
+        "direction": "decreasing_x",
+        "depth": 1.9164,
+        "start": [
+          0.93,
+          2.0697
+        ],
+        "end": [
+          -0.1756,
+          1.7513
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-396-1445",
+        "recording": "blr3",
+        "walker": 396,
+        "first": 1445,
+        "last": 1528,
+        "direction": "decreasing_x",
+        "depth": 1.9572,
+        "start": [
+          0.6703,
+          2.0008
+        ],
+        "end": [
+          0.2829,
+          1.9416
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-398-1466",
+        "recording": "blr3",
+        "walker": 398,
+        "first": 1466,
+        "last": 1623,
+        "direction": "increasing_x",
+        "depth": 1.8888,
+        "start": [
+          0.0747,
+          1.7815
+        ],
+        "end": [
+          0.7022,
+          1.7592
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-459-1780",
+        "recording": "blr3",
+        "walker": 459,
+        "first": 1780,
+        "last": 2016,
+        "direction": "increasing_x",
+        "depth": 1.8007,
+        "start": [
+          0.2544,
+          1.3462
+        ],
+        "end": [
+          0.9309,
+          2.1664
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-493-1902",
+        "recording": "blr3",
+        "walker": 493,
+        "first": 1902,
+        "last": 2078,
+        "direction": "increasing_x",
+        "depth": 1.562,
+        "start": [
+          0.3732,
+          1.781
+        ],
+        "end": [
+          0.9343,
+          2.2216
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-484-1973",
+        "recording": "blr3",
+        "walker": 484,
+        "first": 1973,
+        "last": 2344,
+        "direction": "increasing_x",
+        "depth": 1.9718,
+        "start": [
+          -0.1852,
+          1.7653
+        ],
+        "end": [
+          0.9107,
+          2.3892
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-536-2145",
+        "recording": "blr3",
+        "walker": 536,
+        "first": 2145,
+        "last": 2316,
+        "direction": "decreasing_x",
+        "depth": 1.5369,
+        "start": [
+          0.9002,
+          1.5294
+        ],
+        "end": [
+          -0.0187,
+          1.5748
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-538-2185",
+        "recording": "blr3",
+        "walker": 538,
+        "first": 2185,
+        "last": 2461,
+        "direction": "increasing_x",
+        "depth": 2.0089,
+        "start": [
+          -0.1982,
+          1.7824
+        ],
+        "end": [
+          0.7784,
+          2.3341
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-469-2227",
+        "recording": "blr3",
+        "walker": 469,
+        "first": 2227,
+        "last": 2569,
+        "direction": "increasing_x",
+        "depth": 1.1751,
+        "start": [
+          0.0008,
+          1.0682
+        ],
+        "end": [
+          0.8803,
+          1.1878
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-19-129",
+        "recording": "blr15",
+        "walker": 19,
+        "first": 129,
+        "last": 583,
+        "direction": "decreasing_x",
+        "depth": 2.9668,
+        "start": [
+          0.9644,
+          2.5527
+        ],
+        "end": [
+          -0.0102,
+          2.8912
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-67-174",
+        "recording": "blr15",
+        "walker": 67,
+        "first": 174,
+        "last": 432,
+        "direction": "decreasing_x",
+        "depth": 2.2759,
+        "start": [
+          0.966,
+          2.4733
+        ],
+        "end": [
+          0.0861,
+          1.931
+        ],
+        "events": [
+          "E002"
+        ],
+        "vehicles": [
+          95
+        ]
+      },
+      {
+        "key": "blr15-100-231",
+        "recording": "blr15",
+        "walker": 100,
+        "first": 231,
+        "last": 301,
+        "direction": "decreasing_x",
+        "depth": 1.0398,
+        "start": [
+          0.8872,
+          1.0726
+        ],
+        "end": [
+          0.3744,
+          0.8898
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-111-319",
+        "recording": "blr15",
+        "walker": 111,
+        "first": 319,
+        "last": 683,
+        "direction": "increasing_x",
+        "depth": 1.9476,
+        "start": [
+          -0.0763,
+          1.6368
+        ],
+        "end": [
+          0.8529,
+          2.8473
+        ],
+        "events": [
+          "E003"
+        ],
+        "vehicles": [
+          102
+        ]
+      },
+      {
+        "key": "blr15-143-422",
+        "recording": "blr15",
+        "walker": 143,
+        "first": 422,
+        "last": 665,
+        "direction": "increasing_x",
+        "depth": 1.7648,
+        "start": [
+          0.36,
+          1.6903
+        ],
+        "end": [
+          0.8813,
+          2.168
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-126-436",
+        "recording": "blr15",
+        "walker": 126,
+        "first": 436,
+        "last": 583,
+        "direction": "increasing_x",
+        "depth": 1.7082,
+        "start": [
+          -0.0871,
+          1.6557
+        ],
+        "end": [
+          0.6076,
+          1.4424
+        ],
+        "events": [
+          "E004"
+        ],
+        "vehicles": [
+          119
+        ]
+      },
+      {
+        "key": "blr15-161-498",
+        "recording": "blr15",
+        "walker": 161,
+        "first": 498,
+        "last": 633,
+        "direction": "decreasing_x",
+        "depth": 1.2719,
+        "start": [
+          0.6444,
+          1.3823
+        ],
+        "end": [
+          0.2338,
+          0.9007
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-146-506",
+        "recording": "blr15",
+        "walker": 146,
+        "first": 506,
+        "last": 680,
+        "direction": "decreasing_x",
+        "depth": 2.2009,
+        "start": [
+          0.9455,
+          2.1076
+        ],
+        "end": [
+          -0.2018,
+          2.217
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-162-534",
+        "recording": "blr15",
+        "walker": 162,
+        "first": 534,
+        "last": 951,
+        "direction": "decreasing_x",
+        "depth": 2.7414,
+        "start": [
+          0.834,
+          2.9048
+        ],
+        "end": [
+          -0.038,
+          2.838
+        ],
+        "events": [],
+        "vehicles": []
+      }
+    ],
+    "speed-replay-768": [
+      {
+        "key": "blr3-8-0",
+        "recording": "blr3",
+        "walker": 8,
+        "first": 0,
+        "last": 236,
+        "direction": "increasing_x",
+        "depth": 1.8501,
+        "start": [
+          0.3906,
+          1.7864
+        ],
+        "end": [
+          0.8817,
+          2.113
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-45-123",
+        "recording": "blr3",
+        "walker": 45,
+        "first": 123,
+        "last": 548,
+        "direction": "decreasing_x",
+        "depth": 3.0666,
+        "start": [
+          0.763,
+          3.0297
+        ],
+        "end": [
+          0.1035,
+          2.7586
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-56-158",
+        "recording": "blr3",
+        "walker": 56,
+        "first": 158,
+        "last": 571,
+        "direction": "decreasing_x",
+        "depth": 2.7799,
+        "start": [
+          0.8537,
+          2.862
+        ],
+        "end": [
+          -0.0894,
+          2.6121
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-5-161",
+        "recording": "blr3",
+        "walker": 5,
+        "first": 161,
+        "last": 569,
+        "direction": "decreasing_x",
+        "depth": 2.2939,
+        "start": [
+          0.9552,
+          2.3609
+        ],
+        "end": [
+          -0.213,
+          2.0636
+        ],
+        "events": [
+          "E003",
+          "E004",
+          "E005",
+          "E006",
+          "E007"
+        ],
+        "vehicles": [
+          64,
+          88,
+          98,
+          93,
+          109
+        ]
+      },
+      {
+        "key": "blr3-113-431",
+        "recording": "blr3",
+        "walker": 113,
+        "first": 431,
+        "last": 634,
+        "direction": "increasing_x",
+        "depth": 1.562,
+        "start": [
+          0.0746,
+          1.214
+        ],
+        "end": [
+          0.7283,
+          1.7796
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-119-464",
+        "recording": "blr3",
+        "walker": 119,
+        "first": 464,
+        "last": 712,
+        "direction": "increasing_x",
+        "depth": 1.6643,
+        "start": [
+          0.0669,
+          1.2532
+        ],
+        "end": [
+          0.8232,
+          1.9306
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-125-488",
+        "recording": "blr3",
+        "walker": 125,
+        "first": 488,
+        "last": 767,
+        "direction": "increasing_x",
+        "depth": 1.5654,
+        "start": [
+          0.0652,
+          1.227
+        ],
+        "end": [
+          0.8978,
+          2.1436
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-126-516",
+        "recording": "blr3",
+        "walker": 126,
+        "first": 516,
+        "last": 855,
+        "direction": "increasing_x",
+        "depth": 1.9067,
+        "start": [
+          -0.205,
+          1.7886
+        ],
+        "end": [
+          0.8748,
+          2.4306
+        ],
+        "events": [
+          "E008"
+        ],
+        "vehicles": [
+          120
+        ]
+      },
+      {
+        "key": "blr3-67-540",
+        "recording": "blr3",
+        "walker": 67,
+        "first": 540,
+        "last": 740,
+        "direction": "increasing_x",
+        "depth": 1.0184,
+        "start": [
+          0.1442,
+          0.5821
+        ],
+        "end": [
+          0.8958,
+          1.2471
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-162-751",
+        "recording": "blr3",
+        "walker": 162,
+        "first": 751,
+        "last": 1018,
+        "direction": "increasing_x",
+        "depth": 2.0259,
+        "start": [
+          -0.0848,
+          1.6926
+        ],
+        "end": [
+          0.8001,
+          2.2262
+        ],
+        "events": [
+          "E012"
+        ],
+        "vehicles": [
+          230
+        ]
+      },
+      {
+        "key": "blr3-244-908",
+        "recording": "blr3",
+        "walker": 244,
+        "first": 908,
+        "last": 1333,
+        "direction": "decreasing_x",
+        "depth": 2.8306,
+        "start": [
+          0.7685,
+          2.8221
+        ],
+        "end": [
+          -0.0802,
+          2.6088
+        ],
+        "events": [
+          "E016"
+        ],
+        "vehicles": [
+          275
+        ]
+      },
+      {
+        "key": "blr3-255-998",
+        "recording": "blr3",
+        "walker": 255,
+        "first": 998,
+        "last": 1227,
+        "direction": "decreasing_x",
+        "depth": 2.7444,
+        "start": [
+          0.7731,
+          2.782
+        ],
+        "end": [
+          0.3688,
+          2.6791
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-251-1071",
+        "recording": "blr3",
+        "walker": 251,
+        "first": 1071,
+        "last": 1257,
+        "direction": "increasing_x",
+        "depth": 3.0519,
+        "start": [
+          -0.0369,
+          2.8184
+        ],
+        "end": [
+          0.6595,
+          3.0922
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-282-1130",
+        "recording": "blr3",
+        "walker": 282,
+        "first": 1130,
+        "last": 1525,
+        "direction": "increasing_x",
+        "depth": 2.1641,
+        "start": [
+          -0.1214,
+          1.6943
+        ],
+        "end": [
+          0.952,
+          2.5383
+        ],
+        "events": [
+          "E018"
+        ],
+        "vehicles": [
+          291
+        ]
+      },
+      {
+        "key": "blr3-299-1177",
+        "recording": "blr3",
+        "walker": 299,
+        "first": 1177,
+        "last": 1377,
+        "direction": "increasing_x",
+        "depth": 1.9557,
+        "start": [
+          0.0203,
+          1.792
+        ],
+        "end": [
+          0.8111,
+          2.1825
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-307-1233",
+        "recording": "blr3",
+        "walker": 307,
+        "first": 1233,
+        "last": 1413,
+        "direction": "increasing_x",
+        "depth": 1.8008,
+        "start": [
+          -0.0329,
+          1.7908
+        ],
+        "end": [
+          0.7312,
+          1.8359
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-308-1238",
+        "recording": "blr3",
+        "walker": 308,
+        "first": 1238,
+        "last": 1390,
+        "direction": "increasing_x",
+        "depth": 1.9004,
+        "start": [
+          0.118,
+          1.8013
+        ],
+        "end": [
+          0.735,
+          1.9172
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-338-1443",
+        "recording": "blr3",
+        "walker": 338,
+        "first": 1443,
+        "last": 1672,
+        "direction": "decreasing_x",
+        "depth": 1.9166,
+        "start": [
+          0.6712,
+          2.0131
+        ],
+        "end": [
+          -0.1725,
+          1.7488
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-392-1786",
+        "recording": "blr3",
+        "walker": 392,
+        "first": 1786,
+        "last": 2016,
+        "direction": "increasing_x",
+        "depth": 1.7915,
+        "start": [
+          0.2794,
+          1.3488
+        ],
+        "end": [
+          0.9317,
+          2.166
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-401-1835",
+        "recording": "blr3",
+        "walker": 401,
+        "first": 1835,
+        "last": 1968,
+        "direction": "increasing_x",
+        "depth": 1.8061,
+        "start": [
+          0.2875,
+          1.7803
+        ],
+        "end": [
+          0.7168,
+          1.9144
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-403-1853",
+        "recording": "blr3",
+        "walker": 403,
+        "first": 1853,
+        "last": 2090,
+        "direction": "increasing_x",
+        "depth": 1.9551,
+        "start": [
+          0.1432,
+          1.7161
+        ],
+        "end": [
+          0.9349,
+          2.311
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-452-2130",
+        "recording": "blr3",
+        "walker": 452,
+        "first": 2130,
+        "last": 2345,
+        "direction": "increasing_x",
+        "depth": 1.9714,
+        "start": [
+          0.4252,
+          1.9867
+        ],
+        "end": [
+          0.9114,
+          2.3915
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-429-2152",
+        "recording": "blr3",
+        "walker": 429,
+        "first": 2152,
+        "last": 2316,
+        "direction": "decreasing_x",
+        "depth": 1.5391,
+        "start": [
+          0.9017,
+          1.5076
+        ],
+        "end": [
+          -0.0196,
+          1.577
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-465-2186",
+        "recording": "blr3",
+        "walker": 465,
+        "first": 2186,
+        "last": 2541,
+        "direction": "increasing_x",
+        "depth": 2.0075,
+        "start": [
+          -0.1934,
+          1.7797
+        ],
+        "end": [
+          0.954,
+          2.4155
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr3-438-2226",
+        "recording": "blr3",
+        "walker": 438,
+        "first": 2226,
+        "last": 2569,
+        "direction": "increasing_x",
+        "depth": 1.1768,
+        "start": [
+          -0.0017,
+          1.0508
+        ],
+        "end": [
+          0.8834,
+          1.1809
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-19-131",
+        "recording": "blr15",
+        "walker": 19,
+        "first": 131,
+        "last": 583,
+        "direction": "decreasing_x",
+        "depth": 2.9667,
+        "start": [
+          0.9412,
+          2.6049
+        ],
+        "end": [
+          -0.0114,
+          2.8992
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-23-191",
+        "recording": "blr15",
+        "walker": 23,
+        "first": 191,
+        "last": 432,
+        "direction": "decreasing_x",
+        "depth": 2.2754,
+        "start": [
+          0.9549,
+          2.2867
+        ],
+        "end": [
+          0.0862,
+          1.9314
+        ],
+        "events": [
+          "E003"
+        ],
+        "vehicles": [
+          76
+        ]
+      },
+      {
+        "key": "blr15-81-231",
+        "recording": "blr15",
+        "walker": 81,
+        "first": 231,
+        "last": 301,
+        "direction": "decreasing_x",
+        "depth": 1.0428,
+        "start": [
+          0.8836,
+          1.0738
+        ],
+        "end": [
+          0.3714,
+          0.9143
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-89-318",
+        "recording": "blr15",
+        "walker": 89,
+        "first": 318,
+        "last": 683,
+        "direction": "increasing_x",
+        "depth": 1.945,
+        "start": [
+          -0.0857,
+          1.6604
+        ],
+        "end": [
+          0.8511,
+          2.8496
+        ],
+        "events": [
+          "E004"
+        ],
+        "vehicles": [
+          79
+        ]
+      },
+      {
+        "key": "blr15-108-436",
+        "recording": "blr15",
+        "walker": 108,
+        "first": 436,
+        "last": 576,
+        "direction": "increasing_x",
+        "depth": 1.7021,
+        "start": [
+          -0.0864,
+          1.6571
+        ],
+        "end": [
+          0.5118,
+          1.6713
+        ],
+        "events": [
+          "E005"
+        ],
+        "vehicles": [
+          94
+        ]
+      },
+      {
+        "key": "blr15-128-527",
+        "recording": "blr15",
+        "walker": 128,
+        "first": 527,
+        "last": 680,
+        "direction": "decreasing_x",
+        "depth": 2.1944,
+        "start": [
+          0.9318,
+          2.0452
+        ],
+        "end": [
+          -0.2013,
+          2.2152
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-124-534",
+        "recording": "blr15",
+        "walker": 124,
+        "first": 534,
+        "last": 878,
+        "direction": "decreasing_x",
+        "depth": 2.7389,
+        "start": [
+          0.8389,
+          2.8939
+        ],
+        "end": [
+          0.1998,
+          2.8433
+        ],
+        "events": [],
+        "vehicles": []
+      },
+      {
+        "key": "blr15-180-775",
+        "recording": "blr15",
+        "walker": 180,
+        "first": 775,
+        "last": 889,
+        "direction": "increasing_x",
+        "depth": 1.7657,
+        "start": [
+          0.4083,
+          1.7405
+        ],
+        "end": [
+          0.8901,
+          1.2289
+        ],
+        "events": [],
+        "vehicles": []
+      }
+    ]
+  }
+}

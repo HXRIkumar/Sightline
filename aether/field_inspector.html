@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Sightline • GPU frame inspector</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1014;color:#e7edf2;font:14px -apple-system,BlinkMacSystemFont,Arial,sans-serif;--accent:#78efc8;--border:#2c343b;color-scheme:dark}header,footer,.line,.stats{display:flex;align-items:center;gap:12px}header{height:60px;padding:0 18px;border-bottom:1px solid var(--border)}h1{font-size:19px;letter-spacing:-.5px;margin:0}b{font-weight:590}.muted,small{color:#a2b0be}.push{margin-left:auto}select,button,input{accent-color:var(--accent);font:inherit}select,button{padding:8px 10px;cursor:pointer;border:1px solid #37414b;border-radius:6px;background:#1b232b}button:hover,select:hover{background:#2a353e}button:focus-visible,select:focus-visible{outline:2px solid var(--accent)}button:disabled{opacity:.55}main{display:grid;grid-template-columns:minmax(0,1fr) 279px;height:calc(100dvh - 126px)}#screens{display:flex;min-width:0;align-items:center;justify-content:center;gap:9px;padding:10px;background:#06080b;overflow:hidden}.screen{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;align-items:center}.stats{height:35px;width:100%;font:12px Menlo,monospace;justify-content:center;white-space:nowrap}.stats b,#points{color:var(--accent)}canvas{display:block;object-fit:contain;flex:1;min-height:0;width:100%;cursor:crosshair}aside{background:#11171d;border-left:1px solid var(--border);padding:17px;overflow:auto}section+section{margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}p{line-height:1.44;margin:7px 0 0}h2{font-size:11px;color:#9aa9b8;letter-spacing:1.3px;font-weight:600;text-transform:uppercase;margin:0 0 11px}aside input[type=range]{width:100%;margin:13px 0 3px}label{display:flex;align-items:center;gap:7px;margin-top:8px}input[type=checkbox]{margin:0}#detail{font:12px/1.6 Menlo,monospace;margin:7px 0;min-height:58px}footer{height:66px;padding:0 18px;gap:8px;border-top:1px solid var(--border)}#play{background:var(--accent);color:#07221a;font-weight:600;min-width:78px}#seek{flex:1;min-width:100px}output,.nums{font:13px Menlo,monospace}#seekframe{width:76px;padding:7px;border:1px solid #35414c;border-radius:6px;background:#18242e}.list{display:grid;grid-template-columns:1fr 56px 56px;gap:7px 5px;line-height:1.5} .list span:not(:nth-child(3n+1)){text-align:right;font:13px Menlo,monospace}.list .sum{border-top:1px solid var(--border);padding-top:7px;font-weight:600}a{color:#b5c9d9;text-underline-offset:3px;font-size:12px}#msg{color:var(--accent);font-size:12px}#error{position:fixed;top:60px;left:0;background:#6b2926;color:white;font-size:16px}#sw{color:#8ca5b9}.legend{width:9px;height:9px;border-radius:3px;display:inline-block;margin-right:7px}
+@media(max-width:990px){.hide{display:none}main{grid-template-columns:minmax(0,1fr) 211px}aside{padding:11px}.stats{gap:3px;font-size:10px}header,footer{padding:0 7px;gap:5px}}
+@media(max-width:700px){main{display:flex;flex-direction:column;height:auto}#screens{height:64vh}aside{padding-bottom:75px}header{flex-wrap:wrap;height:auto;padding:8px}footer{position:fixed;bottom:0;width:100%;background:#101419}h1{font-size:15px}select,button{font-size:12px;padding:8px 5px}#play{min-width:45px}#seekframe{width:56px}.stats{font:10px Menlo}.stats .thin{display:none}}
+</style>
+<header><h1>Sightline</h1><span class="muted hide">GPU frame inspector</span><span id="msg" role="status"></span>
+<select id="clip" aria-label="Recording" class="push"></select>
+<select id="layout" aria-label="Detector size"></select>
+<select id="area" aria-label="Crop"><option value="road">Road crop</option><option value="all">Full frame</option><option value="near">Crossing zoom</option></select>
+</header><div id="error" role="alert"></div><video id="cam" muted playsinline preload="auto" hidden></video>
+<main><div id="screens"></div><aside>
+<section><h2>Detector output</h2><div class="line"><b>Min. confidence</b><output id="points" class="push"></output></div>
+<input type="range" min="14" max="95" step="1" value="40" id="score" aria-label="Minimum detector confidence">
+<div class="line"><small>0.14</small><small class="push">0.95</small></div>
+<label><input type="checkbox" id="boxes" checked>Show boxes</label>
+<label><input type="checkbox" id="tags" checked>Show scores</label>
+<label><input type="checkbox" id="masks">Show masks</label>
+</section><section><h2>Full frame · raw labels</h2><div id="list" class="list"></div></section>
+<section><h2>Inspect a detection</h2><div id="detail">Click a box to pause and see its exact score and coordinates.</div>
+<p class="muted">“Person” includes riders. Autos can be tagged car, bus or truck. A score is model confidence in a detection, never a crash probability.</p></section>
+<section><h2 id="gpu"></h2><small id="perf"></small><p><small>Gpkp · Subedar Chatram Road, Bengaluru, 2024. Cropped, muted and annotated.</small></p><p><a id="ref" target="_blank" rel="noreferrer">Source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a></p></section>
+</aside></main>
+<footer><button id="play" disabled>Play</button><button id="prev" title="Previous frame (←)" aria-label="Previous frame">←</button><button id="next" title="Next frame (→)" aria-label="Next frame">→</button>
+<output id="clock" class="hide"></output><input id="seek" type="range" value="0" min="0" aria-label="Frame slider">
+<span class="muted hide">Frame</span><input type="number" min="0" class="nums" id="seekframe" aria-label="Frame number"><small id="max" class="hide"></small>
+<select id="speed" aria-label="Playback speed"><option value=".25">0.25×</option><option selected value=".5">0.5×</option><option value="1">1×</option><option value="1.5">1.5×</option></select></footer>
+<script>
+const data=/*RUN_DATA*/{}, $=id=>document.getElementById(id),cam=$('cam'),names=['Person','Bicycle','Car','Motorcycle','','Bus','','Truck'],palette=['#63ffd1','#ffd85b','#7bcfff','#ffd85b','','#c5a5ff','','#ffad77'];
+let key,meta,sides,loaded={},current=-1,panels=[],pick=null,busy=0,token=0;
+function error(m){$('error').textContent=String(m);cam.pause()}
+window.addEventListener('error',e=>error(e.message));window.addEventListener('unhandledrejection',e=>error(e.reason));
+const clamp=n=>Math.min(meta.count-1,Math.max(0,Math.round(n)));
+function crop(){return {road:[0,400,1080,1150],all:[0,0,1080,1920],near:[145,716,765,760]}[$('area').value]}
+function focus(d,side){pick={d,side};draw(current)}
+function build(){
+ $('screens').replaceChildren();panels=[];pick=null;
+ for(const side of sides){if($('layout').value!=='both'&&Number($('layout').value)!==side)continue;
+ let node=document.createElement('div'),c=document.createElement('canvas'),label=document.createElement('div');node.className='screen';label.className='stats';node.append(label,c);$('screens').append(node);
+ const [x,y,w,h]=crop();c.width=w;c.height=h;let panel={side,c,label,x,y,w,h,visible:[]};panels.push(panel);
+ c.onclick=e=>{cam.pause();const r=c.getBoundingClientRect(),s=Math.min(r.width/w,r.height/h);
+ const px=(e.clientX-r.left-r.width/2)/s+w/2+x,py=(e.clientY-r.top-r.height/2)/s+h/2+y;
+ const area=a=>(a[3]-a[1])*(a[4]-a[2]);
+ let box=panel.visible.filter(a=>px>=a[1]&&px<=a[3]&&py>=a[2]&&py<=a[4]).sort((a,b)=>area(a)-area(b))[0];pick=box?{d:box,side}:null;draw(current)};
+ }
+ draw(current)
+}
+function display(panel,n,threshold){
+ const {c,label,x,y,w,h,side}=panel,ctx=c.getContext('2d'),row=loaded[side][n];
+ if(row[0]!==n)throw Error('Frame identity mismatch');
+ const shown=row[3].filter(d=>d[5]>=threshold),visible=shown.filter(([,a,b,u,v])=>a<x+w&&u>x&&b<y+h&&v>y);
+ panel.visible=visible;
+ label.innerHTML='<b>'+side+' px</b> <span>· '+row[1].toFixed(1)+' ms</span><span class="thin"> predict · '+shown.length+' boxes</span>';
+ ctx.drawImage(cam,x,y,w,h,0,0,w,h);ctx.save();ctx.translate(-x,-y);
+ let taken=[],z=Math.max(18,Math.round(h/46));ctx.font='bold '+z+'px Arial';ctx.textBaseline='top';
+ const chosen=pick&&pick.side===side?pick.d:null;
+ for(const row of visible){const [k,a,b,u,v,p,mask]=row,col=palette[k];
+ if(mask.length>=6&&($('masks').checked||chosen===row)){ctx.beginPath();ctx.moveTo(mask[0],mask[1]);for(let i=2;i<mask.length;i+=2)ctx.lineTo(mask[i],mask[i+1]);ctx.closePath();ctx.fillStyle=col+(chosen===row?'77':'38');ctx.fill();ctx.lineWidth=2;ctx.strokeStyle=col;ctx.stroke()}
+ if($('boxes').checked||chosen===row){ctx.lineWidth=chosen===row?7:Math.max(2,h/450);ctx.strokeStyle=chosen===row?'white':col;ctx.strokeRect(a,b,u-a,v-b)}}
+ if($('tags').checked)for(const row of [...visible].sort((a,b)=>b[5]-a[5])){let [k,a,b,u,v,p]=row,col=palette[k];
+ let lab=((v-b)>h/10?names[k]+' ':'')+p.toFixed(2),tw=Math.ceil(ctx.measureText(lab).width)+12,th=z+8;
+ for(let [l,t] of [[a,b-th],[a,b],[u-tw,v-th],[a,v],[u-tw,b-th]]){
+ l=Math.round(Math.max(x,Math.min(l,x+w-tw)));t=Math.round(t);
+ if(t<y||t+th>y+h||taken.some(([a,b,u,v])=>l<u&&a<l+tw&&t<v&&b<t+th))continue;
+ taken.push([l,t,l+tw,t+th]);ctx.fillStyle=col;ctx.fillRect(l,t,tw,th);ctx.fillStyle='#051219';ctx.fillText(lab,l+6,t+4);break}}
+ ctx.restore()
+}
+function draw(n){
+ if(n<0||busy||cam.readyState<2||cam.seeking)return;
+ if(n!==current)pick=null;current=n;
+ $('seek').value=n;if(document.activeElement!==$('seekframe'))$('seekframe').value=n;
+ $('clock').textContent=(n/meta.fps).toFixed(2)+' s';
+ const threshold=Number($('score').value)/100;$('points').textContent=threshold.toFixed(2);
+ for(const panel of panels)display(panel,n,threshold);
+ let markup='<span>Class</span>'+sides.map(s=>'<span>'+s+'</span>').join('');
+ for(const k of [0,1,2,3,5,7,-1]){let cls=k<0?'class="sum"':'';
+ markup+='<span '+cls+'>'+(k<0?'Total':'<i class="legend" style="background:'+palette[k]+'"></i>'+names[k])+'</span>';
+ for(const s of sides)markup+='<span '+cls+'>'+loaded[s][n][3].filter(d=>(k<0||k===d[0])&&d[5]>=threshold).length+'</span>'}
+ $('list').innerHTML=markup;
+ if(pick&&pick.d[5]<threshold)pick=null;
+ if(pick){const [k,a,b,u,v,p]=pick.d;$('detail').innerHTML='<b style="color:'+palette[k]+'">'+names[k]+' · '+p.toFixed(5)+'</b><br>'+pick.side+' px · frame '+n+'<br>('+[a,b].map(Math.round)+') → ('+[u,v].map(Math.round)+')'}
+ else $('detail').textContent='Click a box to pause and see its exact score and coordinates.';
+}
+function seek(n){if(busy||!Number.isFinite(n))return;cam.pause();current=clamp(n);pick=null;$('seekframe').value=$('seek').value=current;cam.currentTime=(current+.17)/meta.fps}
+function tick(_,frame){if(!busy&&!cam.seeking&&!cam.paused)draw(clamp(frame.mediaTime*meta.fps));cam.requestVideoFrameCallback(tick)}
+cam.requestVideoFrameCallback(tick);
+cam.onseeked=()=>draw(clamp(cam.currentTime*meta.fps));cam.onpause=()=>{$('play').textContent='Play'};cam.onplay=()=>{$('play').textContent='Pause';pick=null};
+cam.onended=()=>draw(meta.count-1);cam.onerror=()=>error('Unable to read the original WebM. Open this local file in Chrome with the project folder intact.');
+async function loadFrames(k,side,b64){
+ if(k!==key)return;
+ let id=token,bytes=Uint8Array.from(atob(b64),ch=>ch.charCodeAt(0));
+ const content=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+ if(id!==token)return;
+ loaded[side]=content;
+ if(!sides.every(s=>loaded[s]))return;
+ busy=0;$('play').disabled=false;$('msg').textContent='';build();seek(key==='blr15'?200:577)
+}
+function choose(){
+ busy=1;token++;cam.pause();current=-1;pick=null;$('screens').replaceChildren();$('play').disabled=true;$('msg').textContent='Loading frames…';
+ key=$('clip').value;meta=data[key];sides=Object.keys(meta.sides).map(Number).sort((a,b)=>b-a);loaded={};
+ $('layout').replaceChildren();if(sides.length>1)$('layout').add(new Option('Compare','both'));for(let s of sides)$('layout').add(new Option(s+' px',s));
+ $('seek').max=$('seekframe').max=meta.count-1;$('max').textContent='/ '+(meta.count-1);
+ $('ref').href='https://commons.wikimedia.org/wiki/File:Subedar_Chatram_Road,_Gandhi_Nagar,_Bangalore_(2024)_'+meta.part+'.webm';
+ $('gpu').textContent=meta.hardware+' · '+meta.precision;
+ $('perf').textContent=meta.model+' · '+meta.count+' frames at '+meta.fps+' fps. Throughput including decode and masks '+sides.map(s=>s+' px at '+meta.sides[s]+' fps').join(', ')+'.';
+ cam.src=meta.src;cam.onloadedmetadata=()=>{cam.playbackRate=Number($('speed').value);if(!busy)seek(key==='blr15'?200:577)};
+ for(let s of sides){let script=document.createElement('script');script.src=key+'-'+s+'.js';script.onerror=()=>error('Missing GPU frame data. Keep the inspector files together.');script.onload=()=>script.remove();document.body.append(script)}
+}
+$('clip').onchange=choose;for(let id of ['area','layout'])$(id).onchange=()=>{if(!busy)build()};
+for(let id of ['score','boxes','masks','tags'])$(id).oninput=()=>draw(current);
+$('speed').onchange=()=>cam.playbackRate=Number($('speed').value);
+$('seek').oninput=e=>seek(+e.target.value);$('seekframe').onchange=e=>seek(+e.target.value);
+$('prev').onclick=()=>seek(current-1);$('next').onclick=()=>seek(current+1);
+$('play').onclick=()=>{if(cam.paused)cam.play().catch(e=>{if(e.name!=='AbortError')error(e)});else cam.pause()};
+document.onkeydown=e=>{if(/INPUT|SELECT/.test(e.target.tagName))return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(current+(e.key==='ArrowLeft'?-1:1))}
+ if(e.code==='Space'){e.preventDefault();$('play').click()}};
+for(let k of Object.keys(data).sort((a,b)=>data[b].part.localeCompare(data[a].part)))$('clip').add(new Option('Bengaluru '+data[k].part,k));choose()
+</script></html>

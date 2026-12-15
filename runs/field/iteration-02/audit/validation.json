@@ -1,0 +1,331 @@
+{
+  "timing": {
+    "hardware": "Tesla T4",
+    "timing": "Sequential read to monitor output. Registration overlaps inference on the same frame. Wall time includes loop overhead. Excludes setup, warmup, logging and rendering.",
+    "remote_opencv": "4.14.0",
+    "local_opencv": "4.12.0",
+    "weights": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+    "runs": {
+      "blr3-768": {
+        "frames": 2581,
+        "fps": 13.366,
+        "total_ms_p50_p95": [
+          64.146,
+          120.386
+        ],
+        "remote": 18,
+        "local": 18,
+        "same_onset_and_ids": 2,
+        "same_onset": 17,
+        "remote_only_frames": [
+          1057
+        ],
+        "local_only_frames": [
+          1054
+        ]
+      },
+      "blr3-960": {
+        "frames": 2581,
+        "fps": 12.919,
+        "total_ms_p50_p95": [
+          66.489,
+          124.096
+        ],
+        "remote": 16,
+        "local": 17,
+        "same_onset_and_ids": 16,
+        "same_onset": 16,
+        "remote_only_frames": [],
+        "local_only_frames": [
+          1051
+        ]
+      },
+      "blr15-768": {
+        "frames": 1005,
+        "fps": 13.188,
+        "total_ms_p50_p95": [
+          65.681,
+          123.349
+        ],
+        "remote": 9,
+        "local": 9,
+        "same_onset_and_ids": 5,
+        "same_onset": 9,
+        "remote_only_frames": [],
+        "local_only_frames": []
+      },
+      "blr15-960": {
+        "frames": 1005,
+        "fps": 12.372,
+        "total_ms_p50_p95": [
+          69.356,
+          131.1
+        ],
+        "remote": 8,
+        "local": 7,
+        "same_onset_and_ids": 5,
+        "same_onset": 7,
+        "remote_only_frames": [
+          183
+        ],
+        "local_only_frames": []
+      }
+    },
+    "caution": "Exact onset frames ignore identity. Actor IDs are local to a replay. No remote camera transforms in the first speed test. Cause of discrepancies unresolved."
+  },
+  "external": {
+    "protocol": "TrafficMOT. Different sequence IDs may share cameras. Box-level Wilson intervals only. One-to-one IoU 0.50 and score 0.40. Seated riders grouped with two-wheelers.",
+    "sequences": 52,
+    "results": {
+      "middle": {
+        "full": {
+          "reference": 710,
+          "predictions": 347,
+          "matches": 271,
+          "recall": 0.3817,
+          "precision": 0.781,
+          "recall_95": [
+            0.3467,
+            0.418
+          ],
+          "precision_95": [
+            0.7345,
+            0.8213
+          ],
+          "score_file": "2cf4ac9abaa4637c41ee5a9c1e951c040a7ff71636a712b489ff4a65c0853a01",
+          "pedestrian": {
+            "reference": 64,
+            "predictions": 82,
+            "matches": 48,
+            "recall": 0.75,
+            "precision": 0.5854
+          }
+        },
+        "hybrid": {
+          "reference": 710,
+          "predictions": 490,
+          "matches": 375,
+          "recall": 0.5282,
+          "precision": 0.7653,
+          "recall_95": [
+            0.4914,
+            0.5646
+          ],
+          "precision_95": [
+            0.7258,
+            0.8007
+          ],
+          "score_file": "6b0693becc0c5cafd87642a2a51992ba27efd0bfc447ce0a3838025862dc4b64",
+          "pedestrian": {
+            "reference": 64,
+            "predictions": 108,
+            "matches": 58,
+            "recall": 0.9062,
+            "precision": 0.537
+          }
+        },
+        "fine": {
+          "reference": 710,
+          "predictions": 519,
+          "matches": 400,
+          "recall": 0.5634,
+          "precision": 0.7707,
+          "recall_95": [
+            0.5267,
+            0.5994
+          ],
+          "precision_95": [
+            0.7326,
+            0.8048
+          ],
+          "score_file": "338a120ca8ca9ddd5d849757377e69e05db348d7a705425468ae782f99cd63b6",
+          "pedestrian": {
+            "reference": 64,
+            "predictions": 109,
+            "matches": 60,
+            "recall": 0.9375,
+            "precision": 0.5505
+          }
+        }
+      },
+      "first": {
+        "full": {
+          "reference": 452,
+          "predictions": 225,
+          "matches": 177,
+          "recall": 0.3916,
+          "precision": 0.7867,
+          "recall_95": [
+            0.3477,
+            0.4373
+          ],
+          "precision_95": [
+            0.7286,
+            0.8351
+          ],
+          "score_file": "b499e9717ab26cc31cea96b73d54a31a5bec38773accb4391c238842a71256aa",
+          "pedestrian": {
+            "reference": 25,
+            "predictions": 41,
+            "matches": 17,
+            "recall": 0.68,
+            "precision": 0.4146
+          }
+        },
+        "hybrid": {
+          "reference": 452,
+          "predictions": 292,
+          "matches": 234,
+          "recall": 0.5177,
+          "precision": 0.8014,
+          "recall_95": [
+            0.4717,
+            0.5634
+          ],
+          "precision_95": [
+            0.7518,
+            0.8431
+          ],
+          "score_file": "db8ea8cdbd76f8cfb7de18ac77a7a0210bb805835f4e6fb4f7f84e248820ca61",
+          "pedestrian": {
+            "reference": 25,
+            "predictions": 49,
+            "matches": 19,
+            "recall": 0.76,
+            "precision": 0.3878
+          }
+        },
+        "fine": {
+          "reference": 452,
+          "predictions": 318,
+          "matches": 245,
+          "recall": 0.542,
+          "precision": 0.7704,
+          "recall_95": [
+            0.4959,
+            0.5874
+          ],
+          "precision_95": [
+            0.7212,
+            0.8133
+          ],
+          "score_file": "cc437591cc28ee100bd7167796698ce9c9376badb7b9b69821524dbd9c6504ef",
+          "pedestrian": {
+            "reference": 25,
+            "predictions": 59,
+            "matches": 21,
+            "recall": 0.84,
+            "precision": 0.3559
+          }
+        }
+      }
+    }
+  },
+  "queue": {
+    "original_seconds": 198.0,
+    "original_cases": 33,
+    "compact": {
+      "clips": 16,
+      "covered": 47,
+      "remaining_pairs": 47,
+      "seconds": 85.167,
+      "limited_by_source": 4
+    },
+    "visual_screen": {
+      "reject": 10,
+      "uncertain": 20,
+      "accept": 17
+    },
+    "limits": "AI screen only. Same actors within 0.5 seconds of baseline onset. No independent event labels.",
+    "variants": {
+      "rider-hold-v3": {
+        "cues": 44,
+        "cases": 31,
+        "episodes": 15,
+        "seconds": 81.467,
+        "retained": {
+          "uncertain": 20,
+          "reject": 7,
+          "accept": 17
+        },
+        "lost_provisional_accepts": []
+      },
+      "persistence-20": {
+        "cues": 41,
+        "cases": 31,
+        "episodes": 16,
+        "seconds": 81.833,
+        "retained": {
+          "uncertain": 19,
+          "reject": 6,
+          "accept": 15
+        },
+        "lost_provisional_accepts": [
+          [
+            "blr3",
+            "E007"
+          ],
+          [
+            "blr3",
+            "E025"
+          ]
+        ]
+      },
+      "persistence-26": {
+        "cues": 28,
+        "cases": 22,
+        "episodes": 13,
+        "seconds": 62.167,
+        "retained": {
+          "accept": 12,
+          "uncertain": 11,
+          "reject": 4
+        },
+        "lost_provisional_accepts": [
+          [
+            "blr3",
+            "E007"
+          ],
+          [
+            "blr3",
+            "E025"
+          ],
+          [
+            "blr3",
+            "E027"
+          ],
+          [
+            "blr15",
+            "E013"
+          ],
+          [
+            "blr15",
+            "E018"
+          ]
+        ]
+      }
+    },
+    "selected_band": {
+      "cues": 15,
+      "clips": [
+        "P001.mp4",
+        "P002.mp4",
+        "P003.mp4",
+        "P004.mp4",
+        "P007.mp4",
+        "P009.mp4"
+      ],
+      "screen": {
+        "reject": 2,
+        "accept": 8,
+        "uncertain": 5
+      }
+    }
+  },
+  "untested": [
+    "independent event precision and recall",
+    "lead time",
+    "false positives per hour",
+    "separate site, 60 minutes, 30 adjudicated encounters"
+  ]
+}

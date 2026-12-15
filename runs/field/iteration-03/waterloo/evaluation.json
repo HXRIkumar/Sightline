@@ -1,0 +1,777 @@
+{
+  "source": "https://wiselab.uwaterloo.ca/multi-agent-pedestrian-traffic/crosswalk_dbfiles.zip",
+  "sha256": "ff822934e4a614541bd0fc076070996280c9537dbb9f2604c6441311245b85a7",
+  "code": "2e4dd57971e26c5f12c5268cc3035e808e1679150ab7bca48a2e44406336d120",
+  "note": "One recorded site, discontinuous files. Uses supplied trajectories, never pixels. Both gates are a crossing proxy. No vehicle conflicts were labelled.",
+  "road": {
+    "origin": [
+      537329.8232872399,
+      4813191.319064806
+    ],
+    "axis": [
+      -0.1554238135755339,
+      0.9878478821021169
+    ],
+    "width": 8.06534559559077
+  },
+  "reference_midpoint": [
+    537332.315,
+    4813191.605
+  ],
+  "by_split": {
+    "first_8": {
+      "ids": [
+        591,
+        592,
+        593,
+        595,
+        596,
+        598,
+        599,
+        600
+      ],
+      "peak": {
+        "status": "candidate",
+        "depth": -0.08435000000000001,
+        "centre_m": [
+          537329.92902,
+          4813190.64702
+        ],
+        "passages": 345,
+        "support": 314,
+        "span_m": 4.0327,
+        "offset_along_m": 0.5755,
+        "euclidean_m": 2.5711
+      },
+      "minutes": 33.4167,
+      "pedestrians": 419,
+      "crossing": {
+        "tp": 334,
+        "fp": 11,
+        "fn": 1,
+        "precision": 0.96812,
+        "recall": 0.99701,
+        "descriptive_p95": [
+          0.9438,
+          0.9821
+        ],
+        "descriptive_r95": [
+          0.9833,
+          0.9995
+        ]
+      },
+      "spans_lanes": {
+        "tp": 333,
+        "fp": 7,
+        "fn": 2,
+        "precision": 0.97941,
+        "recall": 0.99403,
+        "descriptive_p95": [
+          0.9581,
+          0.99
+        ],
+        "descriptive_r95": [
+          0.9785,
+          0.9984
+        ]
+      },
+      "inside_gate_times": 334,
+      "file_candidates": 8,
+      "in_first_band": 310
+    },
+    "last_9": {
+      "ids": [
+        602,
+        603,
+        604,
+        605,
+        606,
+        607,
+        609,
+        610,
+        611
+      ],
+      "peak": {
+        "status": "candidate",
+        "depth": -0.0752,
+        "centre_m": [
+          537329.91755,
+          4813190.71992
+        ],
+        "passages": 604,
+        "support": 525,
+        "span_m": 4.0327,
+        "offset_along_m": 0.5017,
+        "euclidean_m": 2.5556
+      },
+      "minutes": 33.8282,
+      "pedestrians": 734,
+      "crossing": {
+        "tp": 591,
+        "fp": 13,
+        "fn": 0,
+        "precision": 0.97848,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.9635,
+          0.9874
+        ],
+        "descriptive_r95": [
+          0.9935,
+          1.0
+        ]
+      },
+      "spans_lanes": {
+        "tp": 591,
+        "fp": 10,
+        "fn": 0,
+        "precision": 0.98336,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.9696,
+          0.9909
+        ],
+        "descriptive_r95": [
+          0.9935,
+          1.0
+        ]
+      },
+      "inside_gate_times": 591,
+      "file_candidates": 9,
+      "in_first_band": 523
+    },
+    "all": {
+      "ids": [
+        591,
+        592,
+        593,
+        595,
+        596,
+        598,
+        599,
+        600,
+        602,
+        603,
+        604,
+        605,
+        606,
+        607,
+        609,
+        610,
+        611
+      ],
+      "peak": {
+        "status": "candidate",
+        "depth": -0.076,
+        "centre_m": [
+          537329.91856,
+          4813190.71355
+        ],
+        "passages": 949,
+        "support": 836,
+        "span_m": 4.0327,
+        "offset_along_m": 0.5082,
+        "euclidean_m": 2.5569
+      },
+      "minutes": 67.245,
+      "pedestrians": 1153,
+      "crossing": {
+        "tp": 925,
+        "fp": 24,
+        "fn": 1,
+        "precision": 0.97471,
+        "recall": 0.99892,
+        "descriptive_p95": [
+          0.9626,
+          0.9829
+        ],
+        "descriptive_r95": [
+          0.9939,
+          0.9998
+        ]
+      },
+      "spans_lanes": {
+        "tp": 924,
+        "fp": 17,
+        "fn": 2,
+        "precision": 0.98193,
+        "recall": 0.99784,
+        "descriptive_p95": [
+          0.9713,
+          0.9887
+        ],
+        "descriptive_r95": [
+          0.9922,
+          0.9994
+        ]
+      },
+      "inside_gate_times": 925,
+      "file_candidates": 17,
+      "in_first_band": 833
+    }
+  },
+  "by_file": {
+    "591": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.0738,
+        "centre_m": [
+          537329.9158,
+          4813190.73108
+        ],
+        "passages": 117,
+        "support": 108,
+        "span_m": 4.0327,
+        "offset_along_m": 0.4904,
+        "euclidean_m": 2.5534
+      },
+      "pedestrians": 131,
+      "vehicles": 22,
+      "seconds": 291.291,
+      "crossing": {
+        "tp": 116,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.99145,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.9532,
+          0.9985
+        ],
+        "descriptive_r95": [
+          0.9679,
+          1.0
+        ]
+      }
+    },
+    "592": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.07744999999999999,
+        "centre_m": [
+          537329.92037,
+          4813190.70199
+        ],
+        "passages": 50,
+        "support": 46,
+        "span_m": 4.0327,
+        "offset_along_m": 0.5199,
+        "euclidean_m": 2.5592
+      },
+      "pedestrians": 66,
+      "vehicles": 16,
+      "seconds": 291.291,
+      "crossing": {
+        "tp": 49,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.98,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.895,
+          0.9965
+        ],
+        "descriptive_r95": [
+          0.9273,
+          1.0
+        ]
+      }
+    },
+    "593": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.0482,
+        "centre_m": [
+          537329.88371,
+          4813190.93504
+        ],
+        "passages": 14,
+        "support": 14,
+        "span_m": 4.0327,
+        "offset_along_m": 0.2839,
+        "euclidean_m": 2.5219
+      },
+      "pedestrians": 17,
+      "vehicles": 15,
+      "seconds": 114.114,
+      "crossing": {
+        "tp": 13,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.92857,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.6853,
+          0.9873
+        ],
+        "descriptive_r95": [
+          0.7719,
+          1.0
+        ]
+      }
+    },
+    "595": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.157,
+        "centre_m": [
+          537330.02009,
+          4813190.06819
+        ],
+        "passages": 49,
+        "support": 47,
+        "span_m": 4.0327,
+        "offset_along_m": 1.1615,
+        "euclidean_m": 2.762
+      },
+      "pedestrians": 61,
+      "vehicles": 15,
+      "seconds": 290.7905,
+      "crossing": {
+        "tp": 48,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.97959,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.8931,
+          0.9964
+        ],
+        "descriptive_r95": [
+          0.9259,
+          1.0
+        ]
+      }
+    },
+    "596": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.0515,
+        "centre_m": [
+          537329.88784,
+          4813190.90875
+        ],
+        "passages": 49,
+        "support": 43,
+        "span_m": 4.0327,
+        "offset_along_m": 0.3106,
+        "euclidean_m": 2.525
+      },
+      "pedestrians": 60,
+      "vehicles": 16,
+      "seconds": 290.9573,
+      "crossing": {
+        "tp": 44,
+        "fp": 5,
+        "fn": 1,
+        "precision": 0.89796,
+        "recall": 0.97778,
+        "descriptive_p95": [
+          0.7824,
+          0.9556
+        ],
+        "descriptive_r95": [
+          0.8843,
+          0.9961
+        ]
+      }
+    },
+    "598": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.0559,
+        "centre_m": [
+          537329.89336,
+          4813190.87369
+        ],
+        "passages": 23,
+        "support": 21,
+        "span_m": 4.0327,
+        "offset_along_m": 0.346,
+        "euclidean_m": 2.5297
+      },
+      "pedestrians": 27,
+      "vehicles": 12,
+      "seconds": 290.7905,
+      "crossing": {
+        "tp": 23,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.8569,
+          1.0
+        ],
+        "descriptive_r95": [
+          0.8569,
+          1.0
+        ]
+      }
+    },
+    "599": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.087,
+        "centre_m": [
+          537329.93235,
+          4813190.62591
+        ],
+        "passages": 34,
+        "support": 32,
+        "span_m": 4.0327,
+        "offset_along_m": 0.5969,
+        "euclidean_m": 2.576
+      },
+      "pedestrians": 41,
+      "vehicles": 12,
+      "seconds": 290.7905,
+      "crossing": {
+        "tp": 33,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.97059,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.8508,
+          0.9948
+        ],
+        "descriptive_r95": [
+          0.8957,
+          1.0
+        ]
+      }
+    },
+    "600": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.1144,
+        "centre_m": [
+          537329.96669,
+          4813190.4076
+        ],
+        "passages": 9,
+        "support": 9,
+        "span_m": 4.0327,
+        "offset_along_m": 0.8179,
+        "euclidean_m": 2.636
+      },
+      "pedestrians": 16,
+      "vehicles": 7,
+      "seconds": 144.9782,
+      "crossing": {
+        "tp": 8,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.88889,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.565,
+          0.9801
+        ],
+        "descriptive_r95": [
+          0.6756,
+          1.0
+        ]
+      }
+    },
+    "602": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.0748,
+        "centre_m": [
+          537329.91705,
+          4813190.72311
+        ],
+        "passages": 102,
+        "support": 87,
+        "span_m": 4.0327,
+        "offset_along_m": 0.4985,
+        "euclidean_m": 2.555
+      },
+      "pedestrians": 111,
+      "vehicles": 14,
+      "seconds": 289.6227,
+      "crossing": {
+        "tp": 102,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.9637,
+          1.0
+        ],
+        "descriptive_r95": [
+          0.9637,
+          1.0
+        ]
+      }
+    },
+    "603": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.10794999999999999,
+        "centre_m": [
+          537329.95861,
+          4813190.45899
+        ],
+        "passages": 113,
+        "support": 104,
+        "span_m": 4.0327,
+        "offset_along_m": 0.7658,
+        "euclidean_m": 2.6203
+      },
+      "pedestrians": 150,
+      "vehicles": 15,
+      "seconds": 214.8813,
+      "crossing": {
+        "tp": 111,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.9823,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.9378,
+          0.9951
+        ],
+        "descriptive_r95": [
+          0.9665,
+          1.0
+        ]
+      }
+    },
+    "604": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.1407,
+        "centre_m": [
+          537329.99966,
+          4813190.19806
+        ],
+        "passages": 78,
+        "support": 61,
+        "span_m": 4.0327,
+        "offset_along_m": 1.03,
+        "euclidean_m": 2.7093
+      },
+      "pedestrians": 93,
+      "vehicles": 9,
+      "seconds": 209.5427,
+      "crossing": {
+        "tp": 75,
+        "fp": 3,
+        "fn": 0,
+        "precision": 0.96154,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.8929,
+          0.9868
+        ],
+        "descriptive_r95": [
+          0.9513,
+          1.0
+        ]
+      }
+    },
+    "605": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.09035,
+        "centre_m": [
+          537329.93655,
+          4813190.59922
+        ],
+        "passages": 46,
+        "support": 43,
+        "span_m": 4.0327,
+        "offset_along_m": 0.6239,
+        "euclidean_m": 2.5824
+      },
+      "pedestrians": 61,
+      "vehicles": 13,
+      "seconds": 244.5777,
+      "crossing": {
+        "tp": 45,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.97826,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.8866,
+          0.9962
+        ],
+        "descriptive_r95": [
+          0.9213,
+          1.0
+        ]
+      }
+    },
+    "606": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.06,
+        "centre_m": [
+          537329.8985,
+          4813190.84102
+        ],
+        "passages": 55,
+        "support": 47,
+        "span_m": 4.0327,
+        "offset_along_m": 0.3791,
+        "euclidean_m": 2.5344
+      },
+      "pedestrians": 70,
+      "vehicles": 17,
+      "seconds": 290.7905,
+      "crossing": {
+        "tp": 50,
+        "fp": 5,
+        "fn": 0,
+        "precision": 0.90909,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.8042,
+          0.9605
+        ],
+        "descriptive_r95": [
+          0.9287,
+          1.0
+        ]
+      }
+    },
+    "607": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.1121,
+        "centre_m": [
+          537329.96381,
+          4813190.42593
+        ],
+        "passages": 23,
+        "support": 21,
+        "span_m": 4.0327,
+        "offset_along_m": 0.7993,
+        "euclidean_m": 2.6303
+      },
+      "pedestrians": 33,
+      "vehicles": 10,
+      "seconds": 105.4387,
+      "crossing": {
+        "tp": 23,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.8569,
+          1.0
+        ],
+        "descriptive_r95": [
+          0.8569,
+          1.0
+        ]
+      }
+    },
+    "609": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.04375,
+        "centre_m": [
+          537329.87813,
+          4813190.97049
+        ],
+        "passages": 120,
+        "support": 108,
+        "span_m": 4.0327,
+        "offset_along_m": 0.2481,
+        "euclidean_m": 2.5181
+      },
+      "pedestrians": 136,
+      "vehicles": 21,
+      "seconds": 291.1242,
+      "crossing": {
+        "tp": 120,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.969,
+          1.0
+        ],
+        "descriptive_r95": [
+          0.969,
+          1.0
+        ]
+      }
+    },
+    "610": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.036875000000000005,
+        "centre_m": [
+          537329.86951,
+          4813191.02527
+        ],
+        "passages": 60,
+        "support": 54,
+        "span_m": 4.0327,
+        "offset_along_m": 0.1926,
+        "euclidean_m": 2.5133
+      },
+      "pedestrians": 68,
+      "vehicles": 23,
+      "seconds": 290.7905,
+      "crossing": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.9398,
+          1.0
+        ],
+        "descriptive_r95": [
+          0.9398,
+          1.0
+        ]
+      }
+    },
+    "611": {
+      "peak": {
+        "status": "candidate",
+        "depth": -0.0815,
+        "centre_m": [
+          537329.92545,
+          4813190.66973
+        ],
+        "passages": 7,
+        "support": 5,
+        "span_m": 4.0327,
+        "offset_along_m": 0.5525,
+        "euclidean_m": 2.5661
+      },
+      "pedestrians": 12,
+      "vehicles": 5,
+      "seconds": 92.9262,
+      "crossing": {
+        "tp": 5,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.71429,
+        "recall": 1.0,
+        "descriptive_p95": [
+          0.3589,
+          0.9178
+        ],
+        "descriptive_r95": [
+          0.5655,
+          1.0
+        ]
+      }
+    }
+  },
+  "passages_sha256": "23ab63980885faf287cfa98e5e42d48665b4785d7c438e8d78a7b57857ebfe67"
+}

@@ -1,0 +1,43 @@
+{
+  "video": "7a1fcbc50ffa041f5539d8db5b3c8c5a387263760f8c4ed45c6e9673b18a9f9a",
+  "frames": 790,
+  "fps": 30,
+  "decision": "f67c12bb6ae8021f86b24e0760f11bab0ec34c8eb29b42d60d859e1ad869f521",
+  "overview": "Both maps replay the beginning of recording 01 with aggregate paths from both clips.",
+  "examples": [
+    {
+      "recording": "blr3",
+      "cue": "E016",
+      "walker": 274,
+      "vehicle": 301,
+      "source_frames": [
+        860,
+        989
+      ],
+      "cue_frame": 905,
+      "matched": true,
+      "comparison": "58b5acde6d9a1b8f66b20ced3a6c0e681e02c28a82ca5c73e988ddcc320243da",
+      "start": 120,
+      "cue_output_frame": 210,
+      "stop": 380
+    },
+    {
+      "recording": "blr15",
+      "cue": "E015",
+      "walker": 207,
+      "vehicle": 239,
+      "source_frames": [
+        702,
+        831
+      ],
+      "cue_frame": 747,
+      "matched": false,
+      "comparison": "f94b4db1e6322e8acbeeb41c50bed9703605b28c048f94f7001438101bcb966b",
+      "start": 380,
+      "cue_output_frame": 470,
+      "stop": 640
+    }
+  ],
+  "sources": "Gpkp / https://commons.wikimedia.org/wiki/File:Subedar_Chatram_Road,_Gandhi_Nagar,_Bangalore_(2024)_01.webm / CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ / muted excerpt | Gpkp / https://commons.wikimedia.org/wiki/File:Subedar_Chatram_Road,_Gandhi_Nagar,_Bangalore_(2024)_02.webm / CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ / muted excerpt",
+  "usage": "Provisional review only. No driver visibility or safety conclusion."
+}

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f9f5">
+<title>Sightline — Can the next driver see you? · AETHER by Hari</title>
+<link rel="icon" href="sightline/assets/mark.svg">
+<link rel="stylesheet" href="sightline/style.css">
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="i-play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M6 4a1.4 1.4 0 0 1 2.1-1.2l13 8a1.4 1.4 0 0 1 0 2.4l-13 8A1.4 1.4 0 0 1 6 20z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3h5v18H5zM14 3h5v18h-5z"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M3 9V3m0 6h6M3 9a9 9 0 1 1 0 6"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M4 12h16M14 5l7 7-7 7"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+<symbol id="i-export" viewBox="0 0 24 24"><path d="M4 16v4h16v-4M12 3v12m-5-5 5 5 5-5"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+<symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.8"/><circle cx="12" cy="12" r="2"/><path d="M2.5 10q9.5-4 19 0m-19 2q8 0 8 9.5m11-9.5q-8 0-8 9.5"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12q11-16 22 0-11 16-22 0Z"/><circle cx="12" cy="12" r="3.5"/></symbol>
+<symbol id="i-hide" viewBox="0 0 24 24"><path d="M3 3l18 18M9 4.5q8-2 14 7.5l-4 4M5 7q-3 3-4 5 6 10 15 7m-7-9a3.5 3.5 0 0 0 5 5"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m16 10 6-4v12l-6-4"/></symbol>
+<symbol id="i-car" viewBox="0 0 24 24"><path d="M2 16v-4l2-2 2-6h12l2 6 2 2v4l-1 1v3h-3v-3H6v3H3v-3zM4 10h16M5 13.5h3m8 0h3"/></symbol>
+<symbol id="i-bike" viewBox="0 0 24 24"><circle cx="5" cy="16.7" r="3.5"/><circle cx="19" cy="16.7" r="3.5"/><path d="m19 16.7-3.8-11h-3m4 3-4.6 6.8h-1.3L7.5 10H4m4.4 2h5.1"/></symbol>
+<symbol id="i-light" viewBox="0 0 24 24"><rect x="6" y="1" width="12" height="22" rx="5"/><circle cx="12" cy="6.5" r="1.45" fill="currentColor"/><path d="M11 12h2m-2 5h2"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><path d="M2 3h20v18H2zM10 3v18M2 11h20M17 11v10"/></symbol>
+<symbol id="i-film" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path fill="currentColor" stroke="none" d="M9 8v8l7-4z"/></symbol>
+<symbol id="i-van" viewBox="0 0 28 24"><path d="M1.5 17V5h15v12h-6m-5 0h-4m15 0h2m5 0h3v-6L22 7h-5.5m1 5H26"/><circle cx="8" cy="17.5" r="2.6"/><circle cx="21" cy="17.5" r="2.6"/></symbol>
+</defs></svg>
+<header class="mast">
+  <div class="wrap topbar">
+    <a class="wordmark" href="#replay" aria-label="Sightline home"><img alt="" src="sightline/assets/mark.svg" width="40" height="40"><strong>Sightline</strong><span>by Hari</span></a>
+    <nav aria-label="Studies">
+      <a href="#replay" aria-current="page">Crossing lab</a><a href="#cameras">Camera study</a><a href="#evidence">Evidence</a>
+    </nav>
+    <button class="watch primary" id="watch"><svg><use href="#i-play"/></svg>Watch film</button>
+  </div>
+</header>
+<noscript>Enable JavaScript to run the linked views. The <a href="#evidence">crash data</a> and <a href="sightline/Sightline.mp4">film</a> are also available separately.</noscript>
+<main class="wrap">
+<section class="tab" id="replay" aria-labelledby="main-title">
+  <div class="heading">
+    <div>
+      <div class="eyebrow"><span class="crossing"></span> Street simulation <span class="dot"></span> Chennai, India</div>
+      <h1 id="main-title">One driver stops. <span>Can the next see you?</span></h1>
+    </div>
+    <div class="modes segment" role="group" aria-label="Traffic scenario">
+      <button data-mode="yield" aria-pressed="true"><svg><use href="#i-car"/></svg>Car</button>
+      <button data-mode="bike" aria-pressed="false"><svg><use href="#i-bike"/></svg>Two-wheeler</button>
+      <button data-mode="red" aria-pressed="false"><svg><use href="#i-light"/></svg>Red light</button>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="views">
+      <div class="streetpanel">
+        <canvas id="street" width="1000" height="520" role="img" aria-label="Overhead crossing with a van, a walking pedestrian and an approaching car"></canvas>
+        <div id="grip" aria-hidden="true" hidden><span>↔ Drag van</span></div>
+        <div class="lens"><svg><use href="#i-layers"/></svg><span id="lensName">Street view</span></div>
+        <div class="floating" id="angles">
+          <button id="plan" aria-pressed="false"><svg><use href="#i-grid"/></svg><span>Plan view</span></button>
+        </div>
+        <div class="legend" id="streetLegend"><span class="key"><i></i>Hidden area</span><span class="key"><i></i>Sightline</span></div>
+      </div>
+      <div class="observer">
+        <div class="eyephoto">
+          <canvas id="eye" width="640" height="360" role="img" aria-label="The road from the adjacent lane"></canvas>
+          <div class="lens"><svg><use href="#i-wheel"/></svg><span id="cameraName">Driver’s view</span></div>
+        </div>
+        <div class="observation" id="observation">
+          <div class="iris"><svg><use id="iris" href="#i-hide"/></svg></div>
+          <div class="reading">
+            <strong id="visibility">Hidden by the van</strong>
+            <small id="firstVisible">Torso clears at 1.80 s</small>
+          </div>
+          <div class="percent" id="percentBox"><strong id="percent">0%</strong><small>body in view</small></div>
+        </div>
+      </div>
+    </div>
+    <div class="transport" role="group" aria-label="Replay controls">
+      <button class="round" id="play" aria-label="Play simulation" title="Play or pause (space)"><svg><use href="#i-play"/></svg></button>
+      <button class="ghost" id="restart" aria-label="Restart simulation" title="Restart"><svg><use href="#i-back"/></svg></button>
+      <span class="clock"><b id="current">1.40</b><span> / 2.50 s</span></span>
+      <div class="seek"><div class="track"><div class="played"></div><i id="tick"></i></div>
+        <input aria-label="Time from curb in seconds" id="time" type="range" min="0" max="2.5" step="0.001" value="1.4">
+      </div>
+      <button class="speed" id="speed" aria-label="Playback speed">0.5×</button>
+    </div>
+  </div>
+  <div class="experiment">
+    <div class="setback">
+      <div class="controlTitle"><h2>Where does the van stop?</h2><output for="gap" id="gapValue">2.0 m</output></div>
+      <div class="rail">
+        <div class="gapbar" id="gapbar"><input id="gap" type="range" step="0.1" min="2" max="12" value="2" aria-label="Van front to crossing centre in metres"></div>
+        <div class="scale"><span>2 m</span><span>4</span><span>6</span><span>8</span><span>10</span><span>12 m</span></div>
+      </div>
+      <div class="compareActions">
+        <button id="move" class="primary"><svg><use href="#i-van"/></svg><span>Move van to 10 m</span><svg><use href="#i-next"/></svg></button>
+        <button class="minor" id="reset">Reset</button>
+      </div>
+    </div>
+    <div class="result">
+      <div class="resultHead"><h2 id="impact">When the torso comes into view</h2><b id="delta"></b></div>
+      <div class="bars" id="bars">
+        <div><label>At 2 m</label><span class="bar"><i id="baseline"></i></span><b id="referenceTime">1.80 s</b></div>
+        <div><label id="chosen">At 10 m</label><span class="bar"><i id="changed"></i></span><b id="changedTime">0.77 s</b></div>
+      </div>
+      <p class="insight" id="insight"></p>
+    </div>
+  </div>
+  <div class="explain">
+    <div class="lead"><span class="lineIcon"><svg><use href="#i-light"/></svg></span><div><h2 id="scenarioTitle">Why would the next lane still move?</h2>
+    <p id="scenarioText">This crossing has no signal. The van yields to someone walking. A car in the next lane can approach without seeing who the van stopped for.</p>
+    <a class="inline" href="#evidence">See the Indian rules and crash data <svg><use href="#i-next"/></svg></a></div></div>
+    <details id="method">
+      <summary>How we measure visibility <svg><use href="#i-chevron"/></svg></summary>
+      <div class="copy">
+        <p>The timer starts at the curb. We trace a line from the adjacent vehicle’s viewpoint to a point on the walker’s torso, 1.18 m high. The orange area shows the van’s shadow on that line of sight, clipped to the road near the crossing. The amber tick on the playback bar marks when the point first clears the van.</p>
+        <p id="parameters"></p>
+        <p id="pixels"></p>
+        <p id="sensitivity"></p>
+        <p>“Earlier” compares unrounded times. The replay ends at the lane boundary. It cannot establish attention, braking distance or a prevented collision. The street is an illustration inspired by Chennai. The distances are experimental choices, with no engineering recommendation implied.</p>
+      </div>
+    </details>
+  </div>
+</section>
+<section class="tab" id="cameras" aria-labelledby="cameraTitle" hidden>
+  <div class="heading"><div><div class="eyebrow"><span class="crossing"></span> Recorded footage <span class="dot"></span> Review desk</div>
+    <h1 id="cameraTitle">What did the <span>camera miss?</span></h1></div>
+    <div class="segment" role="group" aria-label="Recording">
+      <button data-study="pair" aria-pressed="true">Three views</button><button data-study="local" aria-pressed="false">Chennai</button><button data-study="bench" aria-pressed="false">Benchmark</button>
+    </div>
+  </div>
+  <div id="desk"></div>
+</section>
+<section class="tab" id="evidence" aria-labelledby="evidenceTitle" hidden>
+  <div class="heading"><div><div class="eyebrow"><span class="crossing"></span> India <span class="dot"></span> Road safety data</div>
+    <h1 id="evidenceTitle">How big is the <span>blind spot?</span></h1></div></div>
+  <div class="statStory">
+    <div class="fraction">
+      <span class="kicker">Chennai · 2024</span>
+      <div class="big">1 in 3</div>
+      <div class="ratio" aria-hidden="true"><i></i></div>
+      <p>186 of the 542 people killed on Chennai roads were pedestrians. <a href="https://morth.gov.in/backend/documents/uploaded/Road%20Accidents%20in%20India%20-%202024.pdf#page=240">MoRTH, Annexure 46</a></p>
+    </div>
+    <div class="why"><h2>How many were hidden by a stopped vehicle?</h2>
+      <p><b>We don’t have an Indian count for that sequence.</b> The published tables identify the road user and the striking vehicle. They don’t tell us whether another vehicle yielded and screened the person from view.</p>
+      <p>One US study found the two-lane sequence in <b>33 of 188</b> pedestrian crashes at the marked crossings it studied. This 17.6% describes those sites alone. Even a matching sequence cannot prove where a driver looked. <a href="https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-04-100.pdf#page=51">Read the FHWA study</a></p>
+    </div>
+  </div>
+  <article class="longread">
+    <h2>What about red lights?</h2>
+    <p>Most pedestrian crashes in one large Tamil Nadu study were recorded away from junctions. A signal can protect a crossing it controls. It cannot stop traffic at every crossing between junctions.</p>
+    <div class="historical">
+      <div><i style="--share:82.66%"></i><b>82.66%</b><span>129,682 cases away from a junction</span></div>
+      <div><i style="--share:2.98%"></i><b>2.98%</b><span>4,682 cases coded “traffic signals”</span></div>
+      <div><i style="--share:26.67%"></i><b>26.67%</b><span>41,839 cases with the person crossing the road</span></div>
+    </div>
+    <p class="source">IIT Madras researchers analysed 156,886 pedestrian–vehicle crash records in Tamil Nadu, 2009–2017. These are historical figures. The first two rows describe traffic conditions. The third is a separate behaviour field and may overlap either row. A non-junction site can still have a signal. This table does not tell us who had a green light or whether a vehicle blocked the view. <a href="https://www.researchgate.net/publication/337165931_Investigation_of_pedestrian_crashes_using_multiple_correspondence_analysis_in_India">Table 2</a> · <a href="https://coers.iitm.ac.in/investigation-of-pedestrian-accidents-and-its-causes-in-tamil-nadu/">IIT Madras study</a></p>
+    <h2 class="newBlock">The local numbers</h2>
+    <p>These 2024 counts use the same annual report. Each larger area includes the smaller ones. The last column divides pedestrian deaths by all road deaths.</p>
+    <div class="hscroll" role="region" aria-label="2024 crash data" tabindex="0">
+      <table><thead><tr><th scope="col">Area</th><th scope="col">All crashes</th><th scope="col">Pedestrian<br>crashes</th><th scope="col">Pedestrians<br>injured</th><th scope="col">Pedestrians<br>killed</th><th scope="col">All road<br>deaths</th><th scope="col">Share of<br>deaths</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Chennai</th><td>3,762</td><td>1,107</td><td>991</td><td>186</td><td>542</td><td>34.3%</td></tr>
+        <tr><th scope="row">Tamil Nadu</th><td>67,526</td><td>16,213</td><td>12,533</td><td>4,712</td><td>18,449</td><td>25.5%</td></tr>
+        <tr><th scope="row">India</th><td>487,707</td><td>94,780</td><td>70,100</td><td>36,526</td><td>177,175</td><td>20.6%</td></tr>
+      </tbody></table>
+    </div>
+    <p class="source">Ministry of Road Transport and Highways, Road Accidents in India 2024. <a href="https://morth.gov.in/backend/documents/uploaded/Road%20Accidents%20in%20India%20-%202024.pdf#page=203">Pedestrian data</a> · <a href="https://morth.gov.in/backend/documents/uploaded/Road%20Accidents%20in%20India%20-%202024.pdf#page=205">All road users</a> · <a href="https://morth.gov.in/backend/documents/uploaded/Road%20Accidents%20in%20India%20-%202024.pdf#page=240">City data</a>. Injuries combine minor and grievous injuries. The Ministry’s city boundary may differ from other police or municipal boundaries.</p>
+    <div class="twocol">
+      <div><h3>Why include the rider?</h3><p>In Tamil Nadu, two-wheelers were recorded as the impacting vehicle in <b>1,823 of 4,712</b> pedestrian deaths (38.7%). The data identify what struck the person. A different vehicle may have blocked the view. <a href="https://morth.gov.in/backend/documents/uploaded/Road%20Accidents%20in%20India%20-%202024.pdf#page=211">Annexure 29(a)</a></p>
+      <a class="inline" href="#replay" id="tryBike">Try the rider’s view <svg><use href="#i-next"/></svg></a></div>
+      <div><h3>What do people in Chennai report?</h3><p>In a study of 14 Chennai streets, 64% of women surveyed reported difficulty crossing. The audit also found about half as many crossing points as it assessed were needed. Neither measure is a crash rate. <a href="https://itdp.in/wp-content/uploads/2025/11/Situational-Analysis-Chennai-Final.pdf#page=29">ITDP India street audit</a></p></div>
+    </div>
+    <h2>Where the danger comes from</h2>
+    <div class="qa">
+      <details open><summary>Wouldn’t everyone stop at a red light? <svg><use href="#i-chevron"/></svg></summary>
+        <p>Yes, if both through lanes are stopped and stay stopped, the moving second vehicle is absent. The replay’s red-light case keeps that distinction even when the walker is hidden. A crossing between junctions may have no traffic light at all. A driver in one lane can stop for the walker while a driver or rider in the next lane continues.</p>
+        <p>At signals, a permitted turn, a person still clearing the crossing when the signal changes, or a red-light violation are separate situations. The replay does not assume a pedestrian crossed against a signal.</p>
+        <a class="inline" href="#replay" id="tryRed">Run the stationary control <svg><use href="#i-next"/></svg></a>
+      </details>
+      <details><summary>What do the Indian rules say? <svg><use href="#i-chevron"/></svg></summary>
+        <p>At an uncontrolled pedestrian crossing, drivers must slow down, stop and give way to people crossing. Overtaking at a pedestrian crossing is prohibited. A green signal still requires caution and giving way to people already crossing. <a href="https://morth.gov.in/backend/old_files/notifications_document/Motor-Vehicle-Driving-Regulation-2017-H-E.pdf#page=28">Regulation 39</a> · <a href="https://morth.gov.in/backend/old_files/notifications_document/Motor-Vehicle-Driving-Regulation-2017-H-E.pdf#page=22">14(5)(e)</a> · <a href="https://morth.gov.in/backend/old_files/notifications_document/Motor-Vehicle-Driving-Regulation-2017-H-E.pdf#page=21">12</a></p>
+      </details>
+      <details><summary>Is there evidence of blocked sight in India? <svg><use href="#i-chevron"/></svg></summary>
+        <p>A <a href="https://www.jpri.in/wp-content/uploads/pdf/Final_2018_Kolkata%20City%20Road%20accident%20report.pdf#page=43">Kolkata crash investigation</a> lists a median fence as an obstruction to a driver’s view. A <a href="https://www.casemine.com/judgement/in/56094e60e4b014971128105f/amp">Kerala judgment</a> discusses a fatal collision while a stationary bus was being overtaken. The barriers and circumstances differ. These examples do not establish the frequency of two-lane yielding crashes.</p>
+        <p>In Chepauk, residents described <a href="https://www.dtnext.in/news/chennai/chennai-citizen-connect-haphazard-parking-in-front-of-bells-road-bus-stop-endangers-commuters">vehicles obstructing access to a bus stop on Bells Road</a>. That’s a reason to inspect the location, without assuming a crash occurred there.</p>
+      </details>
+      <details><summary>Could changing where drivers stop help? <svg><use href="#i-chevron"/></svg></summary>
+        <p><a href="https://journals.sagepub.com/doi/10.3141/1818-18">Field research on advance yield markings and signs</a> found fewer conflicts and changes in yielding distances. Street engineers would need to measure actual stopping positions and exposure before and after any approved change, with similar untreated crossings for comparison. The 10 m setting is a thought experiment.</p>
+      </details>
+    </div>
+    <h2>How a city could measure this</h2>
+    <ol class="protocol">
+      <li><h3>Follow a crossing, once</h3><p>Synchronize an elevated camera with a second view and signal records. Calibrate road coordinates, estimate viewpoints and track one anonymous crossing at a time. Separate vehicles that yield from parked or queued vehicles.</p></li>
+      <li><h3>Check what was hidden</h3><p>Trace the moving viewpoint to the pedestrian through time. A second reviewer checks the order of events, the blocker and any gaps. Report unknown cases and detector misses separately. A late detection alone cannot prove occlusion.</p></li>
+      <li><h3>Compare like with like</h3><p>Report confirmed blocked encounters and blocked seconds per 100 eligible crossings with another approaching vehicle. For a crash percentage, review a separate representative sample of crash records with supporting footage or diagrams. Publish numerator, denominator and the share that could not be classified.</p></li>
+    </ol>
+    <p class="source">Sightline is an offline research prototype. It has no connection to traffic signals, vehicles, emergency dispatch or law enforcement. No frame or review is sent from this page.</p>
+  </article>
+</section>
+</main>
+<footer class="wrap"><span><b>AETHER</b> &nbsp; / &nbsp; Sightline by Hari</span><span>Offline research prototype &nbsp; · &nbsp; <button id="creditsLink">Credits &amp; sources</button></span></footer>
+<dialog id="filmPanel" aria-label="Sightline short film">
+  <button class="close" aria-label="Close film"><svg><use href="#i-close"/></svg></button>
+  <video controls playsinline preload="none" id="film" src="sightline/Sightline.mp4" aria-label="A film about hidden pedestrians"></video>
+  <div class="filmLinks"><span>Sightline · by Hari</span><a download href="sightline/Sightline.mp4"><svg><use href="#i-export"/></svg>Save film</a></div>
+</dialog>
+<dialog id="credits" aria-label="Credits and sources">
+  <button class="close" aria-label="Close credits"><svg><use href="#i-close"/></svg></button>
+  <div class="copy">
+    <h2>Credits &amp; sources</h2>
+    <p><b>Chennai Traffic Dataset</b> · Muni Srinivasulu B, Bijo Sebastian and Lelitha Vanajakshi, Department of Engineering Design, IIT Madras, 2026. <a href="https://zenodo.org/records/21545806">Zenodo v1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Frames resized and recompressed. The original dataset supplies anonymization and labels. Model results and review overlays added here.</p>
+    <p><b>Multi-perspective Traffic Video Recording</b> · Ramon Sanchez-Iborra, Rodrigo Asensio-Garriga, Gonzalo Alarcon-Hellin, Luis Bernal-Escobedo, Stylianos Trevlakis, Theodoros Tsiftsis and Antonio Skarmeta, 2026. <a href="https://zenodo.org/records/18375218">Zenodo v1</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Selected Murcia footage trimmed, resized, muted, aligned and annotated. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13061961/">Recording protocol</a>.</p>
+    <p>Original 3D scene and motion made for Sightline. <a href="sightline/assets/three.LICENSE.txt">Three.js</a> · <a href="sightline/assets/dmsans.OFL.txt">DM Sans</a> · <a href="sightline/assets/bricolagegrotesque.OFL.txt">Bricolage Grotesque</a>.</p>
+    <p>Road safety statistics and references are linked on the <a href="#evidence" id="toEvidence">Evidence page</a>.</p>
+  </div>
+</dialog>
+<script src="sightline/assets/three.min.js"></script>
+<script src="sightline/geometry.js"></script>
+<script src="sightline/street.js"></script>
+<script src="sightline/actors.js"></script>
+<script src="sightline/mask.js"></script>
+<script src="sightline/render.js"></script>
+<script src="sightline/measurements.js"></script>
+<script src="sightline/desk.js"></script>
+<script src="sightline/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3333 @@
+{
+  "reference": "AI visual review on raw images. No independent human validation.",
+  "hashes": {
+    "source": "08afacc5091f7e99dd702a4656abeea7eba77b3b9733d72a48c907c5b4d900b2",
+    "labels": "2b38929546155675c758cfedcaef58a9eb05c9eb27c1d8ca8d1c52ddd849c771"
+  },
+  "roi": [
+    222,
+    690,
+    836,
+    1284
+  ],
+  "min_height": 56,
+  "score": 0.4,
+  "iou": 0.5,
+  "model": "yolo26m-seg.pt",
+  "precision": "FP16",
+  "hardware": "Tesla T4",
+  "sample": "12 midpoint frames per clip. Box centre inside the focus area.",
+  "note": "Cars, buses, trucks, autos and two-wheelers share the vehicle category. Person includes riders. Metrics measure box correspondence only.",
+  "tests": {
+    "blr3-1536": {
+      "frames": 2581,
+      "step": 1,
+      "wall_s": 190.9303,
+      "processed_fps": 13.52,
+      "predict_ms": {
+        "p50": 55.912,
+        "p95": 68.962
+      },
+      "predict_and_contours_ms": {
+        "p50": 64.24,
+        "p95": 82.694
+      },
+      "peak_mib": 345.2,
+      "sample_frames": 12,
+      "all": {
+        "reference": 122,
+        "predictions": 104,
+        "matches": 74,
+        "recall": 0.6066,
+        "precision": 0.7115
+      },
+      "people": {
+        "reference": 89,
+        "predictions": 78,
+        "matches": 53,
+        "recall": 0.5955,
+        "precision": 0.6795
+      },
+      "vehicles": {
+        "reference": 33,
+        "predictions": 26,
+        "matches": 21,
+        "recall": 0.6364,
+        "precision": 0.8077
+      },
+      "detail": {
+        "108": {
+          "person": {
+            "n": 12,
+            "predicted": 10,
+            "correct": 7,
+            "matched": [
+              0,
+              1,
+              4,
+              7,
+              8,
+              9,
+              11
+            ],
+            "ious": [
+              0.6783,
+              0.7829,
+              0.5926,
+              0.8327,
+              0.6621,
+              0.8011,
+              0.7547
+            ],
+            "missed": [
+              2,
+              3,
+              5,
+              6,
+              10
+            ],
+            "kinds": [
+              "r",
+              "r",
+              "w",
+              "w",
+              "w",
+              "r",
+              "w",
+              "w",
+              "r",
+              "r",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 6,
+            "predicted": 5,
+            "correct": 5,
+            "matched": [
+              0,
+              2,
+              3,
+              4,
+              5
+            ],
+            "ious": [
+              0.6835,
+              0.962,
+              0.9184,
+              0.8227,
+              0.6576
+            ],
+            "missed": [
+              1
+            ],
+            "kinds": [
+              "b",
+              "b",
+              "v",
+              "v",
+              "b",
+              "b"
+            ]
+          }
+        },
+        "323": {
+          "person": {
+            "n": 6,
+            "predicted": 6,
+            "correct": 4,
+            "matched": [
+              0,
+              3,
+              4,
+              5
+            ],
+            "ious": [
+              0.5428,
+              0.837,
+              0.916,
+              0.7718
+            ],
+            "missed": [
+              1,
+              2
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 1,
+            "predicted": 2,
+            "correct": 1,
+            "matched": [
+              0
+            ],
+            "ious": [
+              0.941
+            ],
+            "missed": [],
+            "kinds": [
+              "v"
+            ]
+          }
+        },
+        "538": {
+          "person": {
+            "n": 8,
+            "predicted": 6,
+            "correct": 5,
+            "matched": [
+              0,
+              1,
+              2,
+              3,
+              6
+            ],
+            "ious": [
+              0.7757,
+              0.7093,
+              0.8601,
+              0.7566,
+              0.7085
+            ],
+            "missed": [
+              4,
+              5,
+              7
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 2,
+            "predicted": 2,
+            "correct": 1,
+            "matched": [
+              1
+            ],
+            "ious": [
+              0.8913
+            ],
+            "missed": [
+              0
+            ],
+            "kinds": [
+              "b",
+              "v"
+            ]
+          }
+        },
+        "753": {
+          "person": {
+            "n": 10,
+            "predicted": 12,
+            "correct": 9,
+            "matched": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "ious": [
+              0.8697,
+              0.5512,
+              0.6782,
+              0.7158,
+              0.7081,
+              0.5755,
+              0.509,
+              0.7307,
+              0.6987
+            ],
+            "missed": [
+              3
+            ],
+            "kinds": [
+              "w",
+              "r",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 7,
+            "predicted": 4,
+            "correct": 4,
+            "matched": [
+              1,
+              3,
+              4,
+              6
+            ],
+            "ious": [
+              0.8902,
+              0.9534,
+              0.8563,
+              0.9322
+            ],
+            "missed": [
+              0,
+              2,
+              5
+            ],
+            "kinds": [
+              "b",
+              "v",
+              "v",
+              "v",
+              "b",
+              "b",
+              "v"
+            ]
+          }
+        },
+        "968": {
+          "person": {
+            "n": 3,
+            "predicted": 3,
+            "correct": 3,
+            "matched": [
+              0,
+              1,
+              2
+            ],
+            "ious": [
+              0.8183,
+              0.8443,
+              0.6879
+            ],
+            "missed": [],
+            "kinds": [
+              "w",
+              "w",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 3,
+            "predicted": 4,
+            "correct": 3,
+            "matched": [
+              0,
+              1,
+              2
+            ],
+            "ious": [
+              0.9534,
+              0.9088,
+              0.9252
+            ],
+            "missed": [],
+            "kinds": [
+              "v",
+              "v",
+              "v"
+            ]
+          }
+        },
+        "1183": {
+          "person": {
+            "n": 11,
+            "predicted": 11,
+            "correct": 5,
+            "matched": [
+              2,
+              4,
+              5,
+              6,
+              10
+            ],
+            "ious": [
+              0.694,
+              0.7886,
+              0.7219,
+              0.7005,
+              0.6264
+            ],
+            "missed": [
+              0,
+              1,
+              3,
+              7,
+              8,
+              9
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 3,
+            "predicted": 1,
+            "correct": 1,
+            "matched": [
+              2
+            ],
+            "ious": [
+              0.9276
+            ],
+            "missed": [
+              0,
+              1
+            ],
+            "kinds": [
+              "v",
+              "b",
+              "v"
+            ]
+          }
+        },
+        "1398": {
+          "person": {
+            "n": 10,
+            "predicted": 5,
+            "correct": 4,
+            "matched": [
+              3,
+              4,
+              5,
+              7
+            ],
+            "ious": [
+              0.8481,
+              0.8979,
+              0.6923,
+              0.7748
+            ],
+            "missed": [
+              0,
+              1,
+              2,
+              6,
+              8,
+              9
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "r",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 2,
+            "predicted": 1,
+            "correct": 1,
+            "matched": [
+              1
+            ],
+            "ious": [
+              0.9524
+            ],
+            "missed": [
+              0
+            ],
+            "kinds": [
+              "b",
+              "v"
+            ]
+          }
+        },
+        "1613": {
+          "person": {
+            "n": 9,
+            "predicted": 3,
+            "correct": 2,
+            "matched": [
+              3,
+              8
+            ],
+            "ious": [
+              0.5613,
+              0.5716
+            ],
+            "missed": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 1,
+            "predicted": 1,
+            "correct": 1,
+            "matched": [
+              0
+            ],
+            "ious": [
+              0.6837
+            ],
+            "missed": [],
+            "kinds": [
+              "v"
+            ]
+          }
+        },
+        "1828": {
+          "person": {
+            "n": 5,
+            "predicted": 6,
+            "correct": 3,
+            "matched": [
+              1,
+              2,
+              3
+            ],
+            "ious": [
+              0.749,
+              0.7745,
+              0.6326
+            ],
+            "missed": [
+              0,
+              4
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 2,
+            "predicted": 1,
+            "correct": 0,
+            "matched": [],
+            "ious": [],
+            "missed": [
+              0,
+              1
+            ],
+            "kinds": [
+              "b",
+              "b"
+            ]
+          }
+        },
+        "2043": {
+          "person": {
+            "n": 6,
+            "predicted": 5,
+            "correct": 4,
+            "matched": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "ious": [
+              0.8317,
+              0.858,
+              0.5345,
+              0.8673
+            ],
+            "missed": [
+              0,
+              4
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 2,
+            "predicted": 2,
+            "correct": 2,
+            "matched": [
+              0,
+              1
+            ],
+            "ious": [
+              0.9593,
+              0.7197
+            ],
+            "missed": [],
+            "kinds": [
+              "v",
+              "b"
+            ]
+          }
+        },
+        "2258": {
+          "person": {
+            "n": 7,
+            "predicted": 8,
+            "correct": 7,
+            "matched": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "ious": [
+              0.8345,
+              0.7818,
+              0.8529,
+              0.7162,
+              0.8377,
+              0.7053,
+              0.847
+            ],
+            "missed": [],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 2,
+            "predicted": 2,
+            "correct": 1,
+            "matched": [
+              1
+            ],
+            "ious": [
+              0.6809
+            ],
+            "missed": [
+              0
+            ],
+            "kinds": [
+              "b",
+              "b"
+            ]
+          }
+        },
+        "2473": {
+          "person": {
+            "n": 2,
+            "predicted": 3,
+            "correct": 0,
+            "matched": [],
+            "ious": [],
+            "missed": [
+              0,
+              1
+            ],
+            "kinds": [
+              "w",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 2,
+            "predicted": 1,
+            "correct": 1,
+            "matched": [
+              0
+            ],
+            "ious": [
+              0.8713
+            ],
+            "missed": [
+              1
+            ],
+            "kinds": [
+              "v",
+              "b"
+            ]
+          }
+        }
+      },
+      "sweep": {
+        "0.25": {
+          "reference": 122,
+          "predictions": 127,
+          "matches": 82,
+          "recall": 0.6721,
+          "precision": 0.6457
+        },
+        "0.4": {
+          "reference": 122,
+          "predictions": 104,
+          "matches": 74,
+          "recall": 0.6066,
+          "precision": 0.7115
+        },
+        "0.55": {
+          "reference": 122,
+          "predictions": 66,
+          "matches": 47,
+          "recall": 0.3852,
+          "precision": 0.7121
+        },
+        "0.7": {
+          "reference": 122,
+          "predictions": 29,
+          "matches": 27,
+          "recall": 0.2213,
+          "precision": 0.931
+        }
+      }
+    },
+    "blr3-768": {
+      "frames": 2581,
+      "step": 1,
+      "wall_s": 117.407,
+      "processed_fps": 21.98,
+      "predict_ms": {
+        "p50": 29.616,
+        "p95": 53.448
+      },
+      "predict_and_contours_ms": {
+        "p50": 35.009,
+        "p95": 61.735
+      },
+      "peak_mib": 173.9,
+      "sample_frames": 12,
+      "all": {
+        "reference": 122,
+        "predictions": 56,
+        "matches": 47,
+        "recall": 0.3852,
+        "precision": 0.8393
+      },
+      "people": {
+        "reference": 89,
+        "predictions": 36,
+        "matches": 32,
+        "recall": 0.3596,
+        "precision": 0.8889
+      },
+      "vehicles": {
+        "reference": 33,
+        "predictions": 20,
+        "matches": 15,
+        "recall": 0.4545,
+        "precision": 0.75
+      },
+      "detail": {
+        "108": {
+          "person": {
+            "n": 12,
+            "predicted": 0,
+            "correct": 0,
+            "matched": [],
+            "ious": [],
+            "missed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "kinds": [
+              "r",
+              "r",
+              "w",
+              "w",
+              "w",
+              "r",
+              "w",
+              "w",
+              "r",
+              "r",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 6,
+            "predicted": 4,
+            "correct": 4,
+            "matched": [
+              0,
+              2,
+              3,
+              5
+            ],
+            "ious": [
+              0.7797,
+              0.9519,
+              0.9251,
+              0.7951
+            ],
+            "missed": [
+              1,
+              4
+            ],
+            "kinds": [
+              "b",
+              "b",
+              "v",
+              "v",
+              "b",
+              "b"
+            ]
+          }
+        },
+        "323": {
+          "person": {
+            "n": 6,
+            "predicted": 2,
+            "correct": 2,
+            "matched": [
+              4,
+              5
+            ],
+            "ious": [
+              0.9079,
+              0.7718
+            ],
+            "missed": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 1,
+            "predicted": 1,
+            "correct": 1,
+            "matched": [
+              0
+            ],
+            "ious": [
+              0.941
+            ],
+            "missed": [],
+            "kinds": [
+              "v"
+            ]
+          }
+        },
+        "538": {
+          "person": {
+            "n": 8,
+            "predicted": 5,
+            "correct": 4,
+            "matched": [
+              0,
+              1,
+              2,
+              6
+            ],
+            "ious": [
+              0.8339,
+              0.7445,
+              0.9025,
+              0.7126
+            ],
+            "missed": [
+              3,
+              4,
+              5,
+              7
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 2,
+            "predicted": 2,
+            "correct": 1,
+            "matched": [
+              1
+            ],
+            "ious": [
+              0.8956
+            ],
+            "missed": [
+              0
+            ],
+            "kinds": [
+              "b",
+              "v"
+            ]
+          }
+        },
+        "753": {
+          "person": {
+            "n": 10,
+            "predicted": 5,
+            "correct": 5,
+            "matched": [
+              0,
+              4,
+              5,
+              6,
+              7
+            ],
+            "ious": [
+              0.828,
+              0.7978,
+              0.7609,
+              0.5912,
+              0.5806
+            ],
+            "missed": [
+              1,
+              2,
+              3,
+              8,
+              9
+            ],
+            "kinds": [
+              "w",
+              "r",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 7,
+            "predicted": 1,
+            "correct": 1,
+            "matched": [
+              6
+            ],
+            "ious": [
+              0.9289
+            ],
+            "missed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "kinds": [
+              "b",
+              "v",
+              "v",
+              "v",
+              "b",
+              "b",
+              "v"
+            ]
+          }
+        },
+        "968": {
+          "person": {
+            "n": 3,
+            "predicted": 2,
+            "correct": 2,
+            "matched": [
+              0,
+              1
+            ],
+            "ious": [
+              0.8193,
+              0.8086
+            ],
+            "missed": [
+              2
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 3,
+            "predicted": 2,
+            "correct": 1,
+            "matched": [
+              0
+            ],
+            "ious": [
+              0.9528
+            ],
+            "missed": [
+              1,
+              2
+            ],
+            "kinds": [
+              "v",
+              "v",
+              "v"
+            ]
+          }
+        },
+        "1183": {
+          "person": {
+            "n": 11,
+            "predicted": 7,
+            "correct": 5,
+            "matched": [
+              2,
+              4,
+              5,
+              6,
+              10
+            ],
+            "ious": [
+              0.678,
+              0.8373,
+              0.6892,
+              0.7402,
+              0.6291
+            ],
+            "missed": [
+              0,
+              1,
+              3,
+              7,
+              8,
+              9
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 3,
+            "predicted": 2,
+            "correct": 2,
+            "matched": [
+              1,
+              2
+            ],
+            "ious": [
+              0.9092,
+              0.9367
+            ],
+            "missed": [
+              0
+            ],
+            "kinds": [
+              "v",
+              "b",
+              "v"
+            ]
+          }
+        },
+        "1398": {
+          "person": {
+            "n": 10,
+            "predicted": 2,
+            "correct": 2,
+            "matched": [
+              3,
+              7
+            ],
+            "ious": [
+              0.8964,
+              0.6708
+            ],
+            "missed": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              8,
+              9
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "r",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 2,
+            "predicted": 1,
+            "correct": 1,
+            "matched": [
+              1
+            ],
+            "ious": [
+              0.8941
+            ],
+            "missed": [
+              0
+            ],
+            "kinds": [
+              "b",
+              "v"
+            ]
+          }
+        },
+        "1613": {
+          "person": {
+            "n": 9,
+            "predicted": 1,
+            "correct": 1,
+            "matched": [
+              8
+            ],
+            "ious": [
+              0.5675
+            ],
+            "missed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 1,
+            "predicted": 0,
+            "correct": 0,
+            "matched": [],
+            "ious": [],
+            "missed": [
+              0
+            ],
+            "kinds": [
+              "v"
+            ]
+          }
+        },
+        "1828": {
+          "person": {
+            "n": 5,
+            "predicted": 3,
+            "correct": 3,
+            "matched": [
+              1,
+              3,
+              4
+            ],
+            "ious": [
+              0.6901,
+              0.5869,
+              0.6704
+            ],
+            "missed": [
+              0,
+              2
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 2,
+            "predicted": 1,
+            "correct": 0,
+            "matched": [],
+            "ious": [],
+            "missed": [
+              0,
+              1
+            ],
+            "kinds": [
+              "b",
+              "b"
+            ]
+          }
+        },
+        "2043": {
+          "person": {
+            "n": 6,
+            "predicted": 3,
+            "correct": 3,
+            "matched": [
+              1,
+              3,
+              5
+            ],
+            "ious": [
+              0.9006,
+              0.5584,
+              0.9233
+            ],
+            "missed": [
+              0,
+              2,
+              4
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 2,
+            "predicted": 2,
+            "correct": 2,
+            "matched": [
+              0,
+              1
+            ],
+            "ious": [
+              0.9545,
+              0.8387
+            ],
+            "missed": [],
+            "kinds": [
+              "v",
+              "b"
+            ]
+          }
+        },
+        "2258": {
+          "person": {
+            "n": 7,
+            "predicted": 5,
+            "correct": 5,
+            "matched": [
+              0,
+              2,
+              3,
+              4,
+              6
+            ],
+            "ious": [
+              0.832,
+              0.8603,
+              0.7239,
+              0.8473,
+              0.7564
+            ],
+            "missed": [
+              1,
+              5
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 2,
+            "predicted": 2,
+            "correct": 1,
+            "matched": [
+              1
+            ],
+            "ious": [
+              0.6822
+            ],
+            "missed": [
+              0
+            ],
+            "kinds": [
+              "b",
+              "b"
+            ]
+          }
+        },
+        "2473": {
+          "person": {
+            "n": 2,
+            "predicted": 1,
+            "correct": 0,
+            "matched": [],
+            "ious": [],
+            "missed": [
+              0,
+              1
+            ],
+            "kinds": [
+              "w",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 2,
+            "predicted": 2,
+            "correct": 1,
+            "matched": [
+              0
+            ],
+            "ious": [
+              0.8676
+            ],
+            "missed": [
+              1
+            ],
+            "kinds": [
+              "v",
+              "b"
+            ]
+          }
+        }
+      },
+      "sweep": {
+        "0.25": {
+          "reference": 122,
+          "predictions": 95,
+          "matches": 65,
+          "recall": 0.5328,
+          "precision": 0.6842
+        },
+        "0.4": {
+          "reference": 122,
+          "predictions": 56,
+          "matches": 47,
+          "recall": 0.3852,
+          "precision": 0.8393
+        },
+        "0.55": {
+          "reference": 122,
+          "predictions": 29,
+          "matches": 25,
+          "recall": 0.2049,
+          "precision": 0.8621
+        },
+        "0.7": {
+          "reference": 122,
+          "predictions": 10,
+          "matches": 8,
+          "recall": 0.0656,
+          "precision": 0.8
+        }
+      }
+    },
+    "blr15-1536": {
+      "frames": 1005,
+      "step": 1,
+      "wall_s": 77.7793,
+      "processed_fps": 12.92,
+      "predict_ms": {
+        "p50": 57.283,
+        "p95": 73.169
+      },
+      "predict_and_contours_ms": {
+        "p50": 67.132,
+        "p95": 88.568
+      },
+      "peak_mib": 347.3,
+      "sample_frames": 12,
+      "all": {
+        "reference": 210,
+        "predictions": 174,
+        "matches": 128,
+        "recall": 0.6095,
+        "precision": 0.7356
+      },
+      "people": {
+        "reference": 143,
+        "predictions": 104,
+        "matches": 73,
+        "recall": 0.5105,
+        "precision": 0.7019
+      },
+      "vehicles": {
+        "reference": 67,
+        "predictions": 70,
+        "matches": 55,
+        "recall": 0.8209,
+        "precision": 0.7857
+      },
+      "detail": {
+        "42": {
+          "person": {
+            "n": 11,
+            "predicted": 7,
+            "correct": 6,
+            "matched": [
+              0,
+              1,
+              3,
+              6,
+              7,
+              9
+            ],
+            "ious": [
+              0.5122,
+              0.8425,
+              0.6783,
+              0.8867,
+              0.9033,
+              0.8344
+            ],
+            "missed": [
+              2,
+              4,
+              5,
+              8,
+              10
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 5,
+            "predicted": 4,
+            "correct": 3,
+            "matched": [
+              0,
+              2,
+              3
+            ],
+            "ious": [
+              0.7221,
+              0.8742,
+              0.9527
+            ],
+            "missed": [
+              1,
+              4
+            ],
+            "kinds": [
+              "v",
+              "b",
+              "v",
+              "v",
+              "b"
+            ]
+          }
+        },
+        "126": {
+          "person": {
+            "n": 14,
+            "predicted": 8,
+            "correct": 6,
+            "matched": [
+              3,
+              8,
+              9,
+              10,
+              11,
+              13
+            ],
+            "ious": [
+              0.6768,
+              0.8053,
+              0.8187,
+              0.8066,
+              0.5828,
+              0.5422
+            ],
+            "missed": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              12
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 8,
+            "predicted": 6,
+            "correct": 6,
+            "matched": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              7
+            ],
+            "ious": [
+              0.863,
+              0.7068,
+              0.9779,
+              0.8555,
+              0.9463,
+              0.9004
+            ],
+            "missed": [
+              2,
+              6
+            ],
+            "kinds": [
+              "v",
+              "b",
+              "v",
+              "v",
+              "v",
+              "v",
+              "b",
+              "v"
+            ]
+          }
+        },
+        "209": {
+          "person": {
+            "n": 16,
+            "predicted": 8,
+            "correct": 6,
+            "matched": [
+              0,
+              3,
+              6,
+              7,
+              8,
+              14
+            ],
+            "ious": [
+              0.7306,
+              0.6889,
+              0.6228,
+              0.6681,
+              0.6832,
+              0.8933
+            ],
+            "missed": [
+              1,
+              2,
+              4,
+              5,
+              9,
+              10,
+              11,
+              12,
+              13,
+              15
+            ],
+            "kinds": [
+              "w",
+              "r",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "r",
+              "r",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 8,
+            "predicted": 6,
+            "correct": 6,
+            "matched": [
+              0,
+              2,
+              3,
+              4,
+              6,
+              7
+            ],
+            "ious": [
+              0.8592,
+              0.9354,
+              0.7917,
+              0.8459,
+              0.5947,
+              0.9372
+            ],
+            "missed": [
+              1,
+              5
+            ],
+            "kinds": [
+              "v",
+              "b",
+              "v",
+              "b",
+              "v",
+              "b",
+              "b",
+              "v"
+            ]
+          }
+        },
+        "293": {
+          "person": {
+            "n": 11,
+            "predicted": 9,
+            "correct": 6,
+            "matched": [
+              1,
+              4,
+              5,
+              7,
+              9,
+              10
+            ],
+            "ious": [
+              0.7225,
+              0.7173,
+              0.7625,
+              0.7616,
+              0.6291,
+              0.7562
+            ],
+            "missed": [
+              0,
+              2,
+              3,
+              6,
+              8
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "w",
+              "w",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 7,
+            "predicted": 7,
+            "correct": 6,
+            "matched": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "ious": [
+              0.888,
+              0.8857,
+              0.899,
+              0.8206,
+              0.8488,
+              0.8926
+            ],
+            "missed": [
+              1
+            ],
+            "kinds": [
+              "v",
+              "b",
+              "v",
+              "v",
+              "b",
+              "b",
+              "v"
+            ]
+          }
+        },
+        "377": {
+          "person": {
+            "n": 9,
+            "predicted": 9,
+            "correct": 8,
+            "matched": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "ious": [
+              0.8838,
+              0.6658,
+              0.6225,
+              0.572,
+              0.6849,
+              0.8766,
+              0.7267,
+              0.652
+            ],
+            "missed": [
+              1
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 6,
+            "predicted": 8,
+            "correct": 6,
+            "matched": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "ious": [
+              0.8036,
+              0.9129,
+              0.8791,
+              0.9096,
+              0.8987,
+              0.9409
+            ],
+            "missed": [],
+            "kinds": [
+              "v",
+              "v",
+              "b",
+              "v",
+              "v",
+              "v"
+            ]
+          }
+        },
+        "461": {
+          "person": {
+            "n": 10,
+            "predicted": 9,
+            "correct": 6,
+            "matched": [
+              1,
+              3,
+              4,
+              5,
+              7,
+              9
+            ],
+            "ious": [
+              0.7815,
+              0.7569,
+              0.8852,
+              0.643,
+              0.5595,
+              0.6832
+            ],
+            "missed": [
+              0,
+              2,
+              6,
+              8
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 7,
+            "predicted": 6,
+            "correct": 5,
+            "matched": [
+              0,
+              1,
+              2,
+              3,
+              5
+            ],
+            "ious": [
+              0.8508,
+              0.9331,
+              0.6589,
+              0.7022,
+              0.8633
+            ],
+            "missed": [
+              4,
+              6
+            ],
+            "kinds": [
+              "v",
+              "v",
+              "b",
+              "v",
+              "b",
+              "v",
+              "v"
+            ]
+          }
+        },
+        "544": {
+          "person": {
+            "n": 12,
+            "predicted": 8,
+            "correct": 7,
+            "matched": [
+              0,
+              1,
+              5,
+              6,
+              9,
+              10,
+              11
+            ],
+            "ious": [
+              0.8861,
+              0.8725,
+              0.7572,
+              0.7496,
+              0.7457,
+              0.5221,
+              0.9172
+            ],
+            "missed": [
+              2,
+              3,
+              4,
+              7,
+              8
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "r",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 5,
+            "predicted": 7,
+            "correct": 5,
+            "matched": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "ious": [
+              0.5474,
+              0.9316,
+              0.8745,
+              0.8583,
+              0.9056
+            ],
+            "missed": [],
+            "kinds": [
+              "b",
+              "v",
+              "v",
+              "v",
+              "v"
+            ]
+          }
+        },
+        "628": {
+          "person": {
+            "n": 12,
+            "predicted": 9,
+            "correct": 6,
+            "matched": [
+              0,
+              1,
+              2,
+              6,
+              9,
+              11
+            ],
+            "ious": [
+              0.7616,
+              0.7233,
+              0.7505,
+              0.7425,
+              0.575,
+              0.8902
+            ],
+            "missed": [
+              3,
+              4,
+              5,
+              7,
+              8,
+              10
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 4,
+            "predicted": 4,
+            "correct": 4,
+            "matched": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "ious": [
+              0.9066,
+              0.806,
+              0.9708,
+              0.9465
+            ],
+            "missed": [],
+            "kinds": [
+              "v",
+              "v",
+              "v",
+              "v"
+            ]
+          }
+        },
+        "712": {
+          "person": {
+            "n": 12,
+            "predicted": 13,
+            "correct": 7,
+            "matched": [
+              0,
+              2,
+              5,
+              8,
+              9,
+              10,
+              11
+            ],
+            "ious": [
+              0.6771,
+              0.5945,
+              0.7625,
+              0.8159,
+              0.796,
+              0.6163,
+              0.9174
+            ],
+            "missed": [
+              1,
+              3,
+              4,
+              6,
+              7
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 5,
+            "predicted": 5,
+            "correct": 4,
+            "matched": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "ious": [
+              0.9603,
+              0.8378,
+              0.8,
+              0.9642
+            ],
+            "missed": [
+              0
+            ],
+            "kinds": [
+              "v",
+              "v",
+              "v",
+              "v",
+              "v"
+            ]
+          }
+        },
+        "796": {
+          "person": {
+            "n": 14,
+            "predicted": 10,
+            "correct": 8,
+            "matched": [
+              0,
+              1,
+              2,
+              5,
+              9,
+              11,
+              12,
+              13
+            ],
+            "ious": [
+              0.7703,
+              0.64,
+              0.5471,
+              0.8435,
+              0.7615,
+              0.7832,
+              0.8364,
+              0.696
+            ],
+            "missed": [
+              3,
+              4,
+              6,
+              7,
+              8,
+              10
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 4,
+            "predicted": 5,
+            "correct": 4,
+            "matched": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "ious": [
+              0.879,
+              0.8229,
+              0.8922,
+              0.9129
+            ],
+            "missed": [],
+            "kinds": [
+              "v",
+              "b",
+              "v",
+              "v"
+            ]
+          }
+        },
+        "879": {
+          "person": {
+            "n": 10,
+            "predicted": 8,
+            "correct": 4,
+            "matched": [
+              2,
+              3,
+              4,
+              8
+            ],
+            "ious": [
+              0.8301,
+              0.6371,
+              0.558,
+              0.7383
+            ],
+            "missed": [
+              0,
+              1,
+              5,
+              6,
+              7,
+              9
+            ],
+            "kinds": [
+              "w",
+              "r",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 5,
+            "predicted": 7,
+            "correct": 4,
+            "matched": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "ious": [
+              0.7243,
+              0.8927,
+              0.8303,
+              0.8211
+            ],
+            "missed": [
+              0
+            ],
+            "kinds": [
+              "b",
+              "v",
+              "v",
+              "v",
+              "b"
+            ]
+          }
+        },
+        "963": {
+          "person": {
+            "n": 12,
+            "predicted": 6,
+            "correct": 3,
+            "matched": [
+              7,
+              8,
+              11
+            ],
+            "ious": [
+              0.7718,
+              0.7648,
+              0.7626
+            ],
+            "missed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              9,
+              10
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 3,
+            "predicted": 5,
+            "correct": 2,
+            "matched": [
+              0,
+              2
+            ],
+            "ious": [
+              0.9743,
+              0.944
+            ],
+            "missed": [
+              1
+            ],
+            "kinds": [
+              "v",
+              "b",
+              "b"
+            ]
+          }
+        }
+      },
+      "sweep": {
+        "0.25": {
+          "reference": 210,
+          "predictions": 234,
+          "matches": 149,
+          "recall": 0.7095,
+          "precision": 0.6368
+        },
+        "0.4": {
+          "reference": 210,
+          "predictions": 174,
+          "matches": 128,
+          "recall": 0.6095,
+          "precision": 0.7356
+        },
+        "0.55": {
+          "reference": 210,
+          "predictions": 89,
+          "matches": 75,
+          "recall": 0.3571,
+          "precision": 0.8427
+        },
+        "0.7": {
+          "reference": 210,
+          "predictions": 40,
+          "matches": 37,
+          "recall": 0.1762,
+          "precision": 0.925
+        }
+      }
+    },
+    "blr15-768": {
+      "frames": 1005,
+      "step": 1,
+      "wall_s": 46.7795,
+      "processed_fps": 21.48,
+      "predict_ms": {
+        "p50": 29.947,
+        "p95": 54.032
+      },
+      "predict_and_contours_ms": {
+        "p50": 35.646,
+        "p95": 63.397
+      },
+      "peak_mib": 173.7,
+      "sample_frames": 12,
+      "all": {
+        "reference": 210,
+        "predictions": 65,
+        "matches": 57,
+        "recall": 0.2714,
+        "precision": 0.8769
+      },
+      "people": {
+        "reference": 143,
+        "predictions": 27,
+        "matches": 22,
+        "recall": 0.1538,
+        "precision": 0.8148
+      },
+      "vehicles": {
+        "reference": 67,
+        "predictions": 38,
+        "matches": 35,
+        "recall": 0.5224,
+        "precision": 0.9211
+      },
+      "detail": {
+        "42": {
+          "person": {
+            "n": 11,
+            "predicted": 1,
+            "correct": 1,
+            "matched": [
+              6
+            ],
+            "ious": [
+              0.8569
+            ],
+            "missed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9,
+              10
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 5,
+            "predicted": 3,
+            "correct": 3,
+            "matched": [
+              0,
+              3,
+              4
+            ],
+            "ious": [
+              0.8589,
+              0.9567,
+              0.7691
+            ],
+            "missed": [
+              1,
+              2
+            ],
+            "kinds": [
+              "v",
+              "b",
+              "v",
+              "v",
+              "b"
+            ]
+          }
+        },
+        "126": {
+          "person": {
+            "n": 14,
+            "predicted": 0,
+            "correct": 0,
+            "matched": [],
+            "ious": [],
+            "missed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 8,
+            "predicted": 4,
+            "correct": 4,
+            "matched": [
+              0,
+              3,
+              5,
+              7
+            ],
+            "ious": [
+              0.8452,
+              0.9804,
+              0.9348,
+              0.9001
+            ],
+            "missed": [
+              1,
+              2,
+              4,
+              6
+            ],
+            "kinds": [
+              "v",
+              "b",
+              "v",
+              "v",
+              "v",
+              "v",
+              "b",
+              "v"
+            ]
+          }
+        },
+        "209": {
+          "person": {
+            "n": 16,
+            "predicted": 1,
+            "correct": 1,
+            "matched": [
+              14
+            ],
+            "ious": [
+              0.887
+            ],
+            "missed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              15
+            ],
+            "kinds": [
+              "w",
+              "r",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "r",
+              "r",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 8,
+            "predicted": 3,
+            "correct": 3,
+            "matched": [
+              0,
+              6,
+              7
+            ],
+            "ious": [
+              0.8719,
+              0.6076,
+              0.9431
+            ],
+            "missed": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "kinds": [
+              "v",
+              "b",
+              "v",
+              "b",
+              "v",
+              "b",
+              "b",
+              "v"
+            ]
+          }
+        },
+        "293": {
+          "person": {
+            "n": 11,
+            "predicted": 3,
+            "correct": 3,
+            "matched": [
+              7,
+              9,
+              10
+            ],
+            "ious": [
+              0.6763,
+              0.6936,
+              0.6987
+            ],
+            "missed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "w",
+              "w",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 7,
+            "predicted": 4,
+            "correct": 4,
+            "matched": [
+              0,
+              2,
+              4,
+              5
+            ],
+            "ious": [
+              0.8665,
+              0.894,
+              0.7966,
+              0.8162
+            ],
+            "missed": [
+              1,
+              3,
+              6
+            ],
+            "kinds": [
+              "v",
+              "b",
+              "v",
+              "v",
+              "b",
+              "b",
+              "v"
+            ]
+          }
+        },
+        "377": {
+          "person": {
+            "n": 9,
+            "predicted": 4,
+            "correct": 3,
+            "matched": [
+              0,
+              6,
+              7
+            ],
+            "ious": [
+              0.8265,
+              0.907,
+              0.7165
+            ],
+            "missed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              8
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 6,
+            "predicted": 4,
+            "correct": 3,
+            "matched": [
+              0,
+              4,
+              5
+            ],
+            "ious": [
+              0.8517,
+              0.8989,
+              0.9409
+            ],
+            "missed": [
+              1,
+              2,
+              3
+            ],
+            "kinds": [
+              "v",
+              "v",
+              "b",
+              "v",
+              "v",
+              "v"
+            ]
+          }
+        },
+        "461": {
+          "person": {
+            "n": 10,
+            "predicted": 3,
+            "correct": 3,
+            "matched": [
+              1,
+              3,
+              4
+            ],
+            "ious": [
+              0.7738,
+              0.8136,
+              0.8789
+            ],
+            "missed": [
+              0,
+              2,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 7,
+            "predicted": 3,
+            "correct": 3,
+            "matched": [
+              1,
+              2,
+              4
+            ],
+            "ious": [
+              0.929,
+              0.5546,
+              0.7996
+            ],
+            "missed": [
+              0,
+              3,
+              5,
+              6
+            ],
+            "kinds": [
+              "v",
+              "v",
+              "b",
+              "v",
+              "b",
+              "v",
+              "v"
+            ]
+          }
+        },
+        "544": {
+          "person": {
+            "n": 12,
+            "predicted": 5,
+            "correct": 4,
+            "matched": [
+              0,
+              6,
+              9,
+              11
+            ],
+            "ious": [
+              0.9047,
+              0.712,
+              0.6704,
+              0.8725
+            ],
+            "missed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              10
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "r",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 5,
+            "predicted": 3,
+            "correct": 3,
+            "matched": [
+              1,
+              2,
+              4
+            ],
+            "ious": [
+              0.9228,
+              0.909,
+              0.8899
+            ],
+            "missed": [
+              0,
+              3
+            ],
+            "kinds": [
+              "b",
+              "v",
+              "v",
+              "v",
+              "v"
+            ]
+          }
+        },
+        "628": {
+          "person": {
+            "n": 12,
+            "predicted": 4,
+            "correct": 2,
+            "matched": [
+              0,
+              11
+            ],
+            "ious": [
+              0.8032,
+              0.8664
+            ],
+            "missed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 4,
+            "predicted": 1,
+            "correct": 1,
+            "matched": [
+              2
+            ],
+            "ious": [
+              0.9195
+            ],
+            "missed": [
+              0,
+              1,
+              3
+            ],
+            "kinds": [
+              "v",
+              "v",
+              "v",
+              "v"
+            ]
+          }
+        },
+        "712": {
+          "person": {
+            "n": 12,
+            "predicted": 1,
+            "correct": 1,
+            "matched": [
+              11
+            ],
+            "ious": [
+              0.9192
+            ],
+            "missed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 5,
+            "predicted": 3,
+            "correct": 3,
+            "matched": [
+              1,
+              2,
+              4
+            ],
+            "ious": [
+              0.9523,
+              0.8411,
+              0.9662
+            ],
+            "missed": [
+              0,
+              3
+            ],
+            "kinds": [
+              "v",
+              "v",
+              "v",
+              "v",
+              "v"
+            ]
+          }
+        },
+        "796": {
+          "person": {
+            "n": 14,
+            "predicted": 3,
+            "correct": 3,
+            "matched": [
+              1,
+              12,
+              13
+            ],
+            "ious": [
+              0.6026,
+              0.8059,
+              0.7147
+            ],
+            "missed": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 4,
+            "predicted": 3,
+            "correct": 2,
+            "matched": [
+              0,
+              3
+            ],
+            "ious": [
+              0.889,
+              0.9069
+            ],
+            "missed": [
+              1,
+              2
+            ],
+            "kinds": [
+              "v",
+              "b",
+              "v",
+              "v"
+            ]
+          }
+        },
+        "879": {
+          "person": {
+            "n": 10,
+            "predicted": 1,
+            "correct": 0,
+            "matched": [],
+            "ious": [],
+            "missed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "kinds": [
+              "w",
+              "r",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "w"
+            ]
+          },
+          "vehicle": {
+            "n": 5,
+            "predicted": 5,
+            "correct": 4,
+            "matched": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "ious": [
+              0.7378,
+              0.9043,
+              0.8352,
+              0.8033
+            ],
+            "missed": [
+              0
+            ],
+            "kinds": [
+              "b",
+              "v",
+              "v",
+              "v",
+              "b"
+            ]
+          }
+        },
+        "963": {
+          "person": {
+            "n": 12,
+            "predicted": 1,
+            "correct": 1,
+            "matched": [
+              8
+            ],
+            "ious": [
+              0.8227
+            ],
+            "missed": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11
+            ],
+            "kinds": [
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "w",
+              "r",
+              "r",
+              "r"
+            ]
+          },
+          "vehicle": {
+            "n": 3,
+            "predicted": 2,
+            "correct": 2,
+            "matched": [
+              0,
+              2
+            ],
+            "ious": [
+              0.9661,
+              0.9347
+            ],
+            "missed": [
+              1
+            ],
+            "kinds": [
+              "v",
+              "b",
+              "b"
+            ]
+          }
+        }
+      },
+      "sweep": {
+        "0.25": {
+          "reference": 210,
+          "predictions": 121,
+          "matches": 96,
+          "recall": 0.4571,
+          "precision": 0.7934
+        },
+        "0.4": {
+          "reference": 210,
+          "predictions": 65,
+          "matches": 57,
+          "recall": 0.2714,
+          "precision": 0.8769
+        },
+        "0.55": {
+          "reference": 210,
+          "predictions": 39,
+          "matches": 37,
+          "recall": 0.1762,
+          "precision": 0.9487
+        },
+        "0.7": {
+          "reference": 210,
+          "predictions": 19,
+          "matches": 18,
+          "recall": 0.0857,
+          "precision": 0.9474
+        }
+      }
+    }
+  },
+  "summary": {
+    "1536": {
+      "all": {
+        "reference": 332,
+        "predictions": 278,
+        "matches": 202,
+        "recall": 0.6084,
+        "precision": 0.7266
+      },
+      "people": {
+        "reference": 232,
+        "predictions": 182,
+        "matches": 126,
+        "recall": 0.5431,
+        "precision": 0.6923
+      },
+      "vehicles": {
+        "reference": 100,
+        "predictions": 96,
+        "matches": 76,
+        "recall": 0.76,
+        "precision": 0.7917
+      },
+      "frames": 3586,
+      "processed_fps": 13.35,
+      "on_foot": [
+        101,
+        184
+      ],
+      "riders": [
+        25,
+        48
+      ],
+      "large_vehicle": [
+        59,
+        64
+      ],
+      "two_wheelers": [
+        17,
+        36
+      ]
+    },
+    "768": {
+      "all": {
+        "reference": 332,
+        "predictions": 121,
+        "matches": 104,
+        "recall": 0.3133,
+        "precision": 0.8595
+      },
+      "people": {
+        "reference": 232,
+        "predictions": 63,
+        "matches": 54,
+        "recall": 0.2328,
+        "precision": 0.8571
+      },
+      "vehicles": {
+        "reference": 100,
+        "predictions": 58,
+        "matches": 50,
+        "recall": 0.5,
+        "precision": 0.8621
+      },
+      "frames": 3586,
+      "processed_fps": 21.84,
+      "on_foot": [
+        47,
+        184
+      ],
+      "riders": [
+        7,
+        48
+      ],
+      "large_vehicle": [
+        37,
+        64
+      ],
+      "two_wheelers": [
+        13,
+        36
+      ]
+    }
+  }
+}
